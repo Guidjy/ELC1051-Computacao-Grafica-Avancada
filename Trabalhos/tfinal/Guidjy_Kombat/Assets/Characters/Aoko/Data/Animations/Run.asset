@@ -184,5 +184,5 @@ MonoBehaviour:
     strikeInvuln: 0
     throwInvuln: 0
   loop: 1
-  loopFrom: 0
+  loopFrom: 4
   handEdited: 0

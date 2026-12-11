@@ -59,10 +59,14 @@ MonoBehaviour:
       w: 100
       h: 44
     hitboxes:
-    - x: 161
-      y: 144
-      w: 36
-      h: 30
+    - x: 144
+      y: 154
+      w: 25
+      h: 12
+    - x: 169
+      y: 161
+      w: 11
+      h: 5
     hitIndex: 0
     setVelocityX: 0
     velocityX: 0
@@ -71,19 +75,31 @@ MonoBehaviour:
   - sprite: {fileID: 21300000, guid: b72d44a6ebcb984499ea089771f459a2, type: 3}
     ticks: 1
     hurtboxes:
-    - x: 123
-      y: 140
-      w: 72
-      h: 30
-    - x: 84
-      y: 172
-      w: 109
-      h: 39
-    hitboxes:
+    - x: 111
+      y: 130
+      w: 40
+      h: 66
+    - x: 93
+      y: 167
+      w: 18
+      h: 38
+    - x: 151
+      y: 141
+      w: 13
+      h: 28
     - x: 164
-      y: 150
-      w: 36
-      h: 27
+      y: 141
+      w: 14
+      h: 10
+    hitboxes:
+    - x: 144
+      y: 154
+      w: 25
+      h: 12
+    - x: 169
+      y: 161
+      w: 11
+      h: 5
     hitIndex: 0
     setVelocityX: 0
     velocityX: 0
@@ -101,10 +117,14 @@ MonoBehaviour:
       w: 113
       h: 38
     hitboxes:
-    - x: 164
-      y: 152
-      w: 36
-      h: 27
+    - x: 144
+      y: 154
+      w: 25
+      h: 12
+    - x: 169
+      y: 161
+      w: 11
+      h: 5
     hitIndex: 0
     setVelocityX: 0
     velocityX: 0

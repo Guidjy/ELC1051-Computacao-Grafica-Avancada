@@ -335,7 +335,7 @@ MonoBehaviour:
     hitstun: 22
     blockstun: 18
     pushback: 6.5
-    launch: {x: 1, y: 8}
+    launch: {x: 1.5, y: 11}
     knockdown: 1
     proration: 0.35
   chainLevel: 3

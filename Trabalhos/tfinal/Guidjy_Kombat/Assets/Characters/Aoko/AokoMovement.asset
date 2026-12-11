@@ -12,30 +12,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a5761e21426049ea9ca24f0cdbb4266f, type: 3}
   m_Name: AokoMovement
   m_EditorClassIdentifier: Assembly-CSharp::Characters.Movement.MovementProfile
-  walkForwardSpeed: 3
-  walkBackSpeed: 2.4
+  walkForwardSpeed: 3.2
+  walkBackSpeed: 2.6
   prejumpTicks: 4
-  jumpVelocity: 7
-  jumpForwardSpeed: 3
-  jumpBackSpeed: 3
-  runJumpForwardSpeed: 5.5
-  airJumpVelocity: 6
-  airJumpHorizontalSpeed: 3
+  jumpVelocity: 10.8
+  jumpForwardSpeed: 3.6
+  jumpBackSpeed: 3.2
+  runJumpForwardSpeed: 6
+  airJumpVelocity: 9.3
+  airJumpHorizontalSpeed: 3.4
   maxAirJumps: 1
-  runSpeed: 6.5
-  runAccelTicks: 6
+  runSpeed: 7
+  runAccelTicks: 4
   runMinTicks: 8
   runBrakeTicks: 8
   backdashSpeed: 7
   backdashTicks: 12
   backdashRecoveryTicks: 6
-  airDashSpeed: 8
+  airDashSpeed: 8.5
   airDashTicks: 12
-  backAirDashSpeed: 6
+  backAirDashSpeed: 6.5
   backAirDashTicks: 10
   airDashMomentumKept: 0.4
   maxAirDashes: 1
   airDashMinTicksAfterTakeoff: 8
-  gravity: 14
-  maxFallSpeed: 12
+  gravity: 31
+  maxFallSpeed: 16
   landingTicks: 3

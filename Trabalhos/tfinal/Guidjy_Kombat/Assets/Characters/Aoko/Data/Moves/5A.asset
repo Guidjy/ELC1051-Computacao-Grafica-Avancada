@@ -34,18 +34,18 @@ MonoBehaviour:
     ticks: 2
     hurtboxes:
     - x: 121
-      y: 130
-      w: 60
-      h: 38
-    - x: 129
-      y: 170
-      w: 52
-      h: 49
+      y: 121
+      w: 34
+      h: 100
+    - x: 155
+      y: 153
+      w: 27
+      h: 46
     hitboxes:
-    - x: 150
-      y: 148
-      w: 36
-      h: 40
+    - x: 134
+      y: 160
+      w: 42
+      h: 34
     hitIndex: 0
     setVelocityX: 0
     velocityX: 0
@@ -63,10 +63,10 @@ MonoBehaviour:
       w: 52
       h: 49
     hitboxes:
-    - x: 151
-      y: 149
-      w: 36
-      h: 38
+    - x: 134
+      y: 160
+      w: 42
+      h: 34
     hitIndex: 0
     setVelocityX: 0
     velocityX: 0

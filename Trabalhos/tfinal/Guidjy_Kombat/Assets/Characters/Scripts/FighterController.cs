@@ -42,14 +42,21 @@ namespace Characters.Movement
         [Tooltip("Pushback speed (units/s) lost per tick.")]
         [SerializeField] private float pushbackDecay = 0.4f;
         [Tooltip("Velocity of a defender hit in the air by a move without its own launch (x = away).")]
-        [SerializeField] private Vector2 defaultAirLaunch = new(1.5f, 4.5f);
+        [SerializeField] private Vector2 defaultAirLaunch = new(1.5f, 7f);
         [Tooltip("Velocity of a grounded defender knocked down by a move without its own launch (sweeps).")]
-        [SerializeField] private Vector2 knockdownPop = new(1f, 3f);
+        [SerializeField] private Vector2 knockdownPop = new(1.5f, 5.5f);
         [Tooltip("Extra gravity per air hit in a combo, so juggles end.")]
         [SerializeField] private float juggleGravityPerHit = 0.06f;
         [SerializeField] private int counterHitBonusStun = 8;
         [Tooltip("Distance kept between a fighter's centre and the stage walls.")]
         [SerializeField] private float wallMargin = 0.35f;
+
+        [Header("Pushbox (keeps fighters apart; they don't collide physically)")]
+        [SerializeField] private float pushboxWidth = 0.55f;
+        [SerializeField] private float standingPushboxHeight = 1.7f;
+        [SerializeField] private float crouchingPushboxHeight = 1.2f;
+        [SerializeField] private float airPushboxHeight = 1.3f;
+        [SerializeField] private float downPushboxHeight = 0.5f;
 
         private static readonly Predicate<CommandMatch> IsDashCommand =
             m => m.Id == CommandId.DashForward || m.Id == CommandId.DashBack;
@@ -102,6 +109,7 @@ namespace Characters.Movement
         // Stage
         private float minX = float.NegativeInfinity;
         private float maxX = float.PositiveInfinity;
+        private float footOffset;
 
         public FighterState State { get; private set; } = FighterState.Airborne;
         /// <summary>Ticks since the current state was entered.</summary>
@@ -117,6 +125,11 @@ namespace Characters.Movement
         public MovementProfile Profile => profile;
         public CharacterData Character => character;
         public SpriteAnimator Animator => animator;
+        public Rigidbody Body => rigidBody;
+        public Collider BodyCollider => characterCollider;
+        /// <summary>Allowed x range of the fighter's centre (the stage walls), or infinite without a stage.</summary>
+        public float MinX => minX;
+        public float MaxX => maxX;
         public FighterHealth Health => health;
 
         public MoveData CurrentMove => State == FighterState.Attack ? currentMove : null;
@@ -184,7 +197,22 @@ namespace Characters.Movement
             rigidBody.constraints |= RigidbodyConstraints.FreezeRotation | RigidbodyConstraints.FreezePositionZ;
 
             landingTicks = profile.landingTicks;
+            footOffset = characterCollider.bounds.min.y - transform.position.y;
             ResetAirActions();
+        }
+
+        /// <summary>
+        /// The fighter's pushbox if its centre were at <paramref name="pivot"/>: a box standing on the feet whose
+        /// height depends on stance. <see cref="CombatSystem"/> keeps the two fighters' pushboxes apart.
+        /// </summary>
+        public Rect PushboxAt(Vector2 pivot)
+        {
+            float height = State is FighterState.Knockdown ? downPushboxHeight
+                         : airborne ? airPushboxHeight
+                         : IsCrouching || State == FighterState.Wakeup ? crouchingPushboxHeight
+                         : standingPushboxHeight;
+            float feet = pivot.y + footOffset;
+            return new Rect(pivot.x - pushboxWidth * 0.5f, feet, pushboxWidth, height);
         }
 
         private void Start()
@@ -757,7 +785,7 @@ namespace Characters.Movement
             if (airborne)
             {
                 push = 0f;
-                resume = new Vector2(away * 1.5f, Mathf.Min(resume.y, 2f));
+                resume = new Vector2(away * 1.5f, Mathf.Min(resume.y, 3f));
             }
             else
             {

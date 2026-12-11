@@ -52,8 +52,8 @@ def frames(group, *ranges):
 # name -> (AnimationSet field, sprites, ticks per frame, loop, loopFrom)
 ANIMATIONS = {
     "Idle":           ("idle",           frames(0, (0, 15)),         6, True, 0),
-    "WalkForward":    ("walkForward",    frames(26, (0, 9)),         5, True, 0),
-    "WalkBack":       ("walkBack",       frames(27, (0, 9)),         5, True, 0),
+    "WalkForward":    ("walkForward",    frames(26, (0, 9)),         5, True, 3),
+    "WalkBack":       ("walkBack",       frames(27, (0, 9)),         5, True, 3),
     "CrouchDown":     ("crouchDown",     frames(19, (0, 2)),         2, False, 0),
     "Crouch":         ("crouch",         frames(4, (0, 4)),          8, True, 0),
     "StandUp":        ("standUp",        frames(19, (2, 0)),         2, False, 0),
@@ -62,7 +62,7 @@ ANIMATIONS = {
     "JumpFall":       ("jumpFall",       frames(17, (8, 14)),        4, False, 0),
     "AirJump":        ("airJump",        frames(81, (0, 6)),         3, False, 0),
     "Landing":        ("landing",        frames(17, (15, 17)),       1, False, 0),
-    "Run":            ("run",            frames(13, (0, 9)),         3, True, 0),
+    "Run":            ("run",            frames(13, (0, 9)),         3, True, 4),
     "RunBrake":       ("runBrake",       frames(13, (10, 17)),       1, False, 0),
     "Backdash":       ("backdash",       frames(14, (0, 12)),        [2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1], False, 0),
     "AirDashForward": ("airDashForward", frames(31, (0, 5)),         2, False, 0),
@@ -98,10 +98,10 @@ NORMALS = {
                startup=frames(47, 0), active=frames(47, (1, 3)), recovery=frames(47, (4, 6))),
     "2C": dict(wiki=("2C", 0), button=HEAVY, stance=CROUCH,
                startup=frames(6, (0, 3)), active=frames(6, (4, 6)), recovery=frames(6, (7, 9)),
-               velocity={"startup": 3.0}, knockdown=True, launch=(1.0, 3.0)),
+               velocity={"startup": 3.0}, knockdown=True, launch=(1.5, 5.5)),
     "3C": dict(wiki=("3C", 0), button=HEAVY, stance=CROUCH, commandDir=3,
                startup=frames(40, (0, 3)), active=frames(40, 4, 5), recovery=frames(40, (6, 10)),
-               velocity={"startup": 2.0}, launch=(1.5, 9.0)),
+               velocity={"startup": 2.0}, launch=(1.5, 12.5)),
     "4C": dict(wiki=("4C", 0), button=HEAVY, stance=STAND, commandDir=4,
                startup=frames(43, (0, 3)), active=frames(43, 4), recovery=frames(43, (5, 9)),
                charged="4[C]", chargeHold=10),
@@ -115,10 +115,10 @@ NORMALS = {
                 startup=frames(46, 0, 1), active=frames(46, (2, 4)), recovery=frames(46, 5, 6)),
     "Throw": dict(wiki=("Ground_Throw", 0), button=HEAVY, stance=STAND, isThrow=True,
                   startup=frames(70, 0), active=frames(70, 1), recovery=frames(70, (2, 17)),
-                  launch=(1.0, 8.0), knockdown=True),
+                  launch=(1.5, 11.0), knockdown=True),
     "AirThrow": dict(wiki=("Air_Throw", 0), button=HEAVY, stance=AIR, isThrow=True,
                      startup=frames(71, 0), active=frames(71, 1), recovery=frames(71, (2, 8)),
-                     launch=(0.5, -6.0), knockdown=True),
+                     launch=(0.5, -10.0), knockdown=True),
 }
 
 HITSTOP = {LIGHT: 7, MEDIUM: 9, HEAVY: 11}
@@ -330,6 +330,12 @@ def build_move(name, spec, wiki_moves):
     }
 
     velocity = spec.get("velocity", {})
+    wiki_box = WIKI_BOXES.get(name)
+    if wiki_box and (wiki_box["score"] < MIN_BOX_SCORE or not wiki_box["inMappedGroup"]):
+        wiki_box = None
+    if wiki_box:   # drop slivers left over from the box outlines
+        wiki_box = {**wiki_box, **{k: [b for b in wiki_box[k] if min(b["w"], b["h"]) >= 4]
+                                   for k in ("hitboxes", "hurtboxes")}}
     out_frames = []
     for phase, sprites, ticks, hit_index in (
         ("startup", spec["startup"], first_active - 1, -1),
@@ -340,6 +346,12 @@ def build_move(name, spec, wiki_moves):
             f = frame(s, t, stance, hit_index, velocity.get(phase))
             if is_throw and hit_index >= 0:
                 f["hitboxes"] = []   # throws use a range check, not boxes
+            elif hit_index >= 0 and wiki_box:
+                # Boxes read from the wiki's hitbox image: its hitboxes on every active frame, and its hurtboxes
+                # on the frame the image shows.
+                f["hitboxes"] = wiki_box["hitboxes"] or f["hitboxes"]
+                if s == wiki_box["sprite"]:
+                    f["hurtboxes"] = wiki_box["hurtboxes"] or f["hurtboxes"]
             out_frames.append(f)
 
     c = cancels(v["cancel"]) if not is_throw else dict(
@@ -373,7 +385,19 @@ def build_move(name, spec, wiki_moves):
     return move
 
 
+# Boxes extracted from the wiki images by wiki_boxes.py; only alignments with a silhouette IoU this high are used
+# (the rest show a pose that doesn't match our sprites closely enough, so their boxes keep being generated).
+BOXES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "aoko_boxes.json")
+MIN_BOX_SCORE = 0.85
+WIKI_BOXES = {}
+
+
 def main():
+    if os.path.exists(BOXES):
+        with open(BOXES, encoding="utf-8") as fh:
+            WIKI_BOXES.update(json.load(fh))
+        print("wiki boxes used for:", sorted(k for k, v in WIKI_BOXES.items()
+                                             if v["score"] >= MIN_BOX_SCORE and v["inMappedGroup"]))
     with open(WIKI, encoding="utf-8") as fh:
         wiki = json.load(fh)
     spec = {

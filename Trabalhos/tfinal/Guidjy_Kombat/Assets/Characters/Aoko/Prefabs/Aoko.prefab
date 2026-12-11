@@ -148,11 +148,16 @@ MonoBehaviour:
   proximityGuardRange: 3
   attackFrictionTicks: 10
   pushbackDecay: 0.4
-  defaultAirLaunch: {x: 1.5, y: 4.5}
-  knockdownPop: {x: 1, y: 3}
+  defaultAirLaunch: {x: 1.5, y: 7}
+  knockdownPop: {x: 1.5, y: 5.5}
   juggleGravityPerHit: 0.06
   counterHitBonusStun: 8
   wallMargin: 0.35
+  pushboxWidth: 0.55
+  standingPushboxHeight: 1.7
+  crouchingPushboxHeight: 1.2
+  airPushboxHeight: 1.3
+  downPushboxHeight: 0.5
 --- !u!136 &2185791789463472507
 CapsuleCollider:
   m_ObjectHideFlags: 0
