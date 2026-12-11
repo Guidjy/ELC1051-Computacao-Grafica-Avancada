@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31c21061912faa344ae92b191707e330, type: 3}
+  m_Name: Blue Fire
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.ProjectileData
+  frames:
+  - sprite: {fileID: 21300000, guid: 9a95cc468c57ceb4eac0f7b88290e2bb, type: 3}
+    ticks: 1
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: a889243a101eb58429e2b7f7c81028e6, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 34
+      y: 83
+      w: 166
+      h: 158
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 882f8ee2188ee5b4e86c5f5ef8ec0dc0, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 35
+      y: 58
+      w: 173
+      h: 181
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: bf55b79021d6ff548be1b7ed74e82932, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 36
+      y: 32
+      w: 181
+      h: 205
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 8e9e98bd21fea97469700275d86a851d, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 36
+      y: 32
+      w: 181
+      h: 205
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: ae68ffb67857b714eb149afb2a203a6a, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 36
+      y: 32
+      w: 181
+      h: 205
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 86749b35b797eb444abd8b6068aa204e, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 36
+      y: 32
+      w: 181
+      h: 205
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 054dbc5bfc8daa748a34db106921fa36, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 36
+      y: 32
+      w: 183
+      h: 205
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 5dcf47d4e2aaf28458fe1750560d0fb2, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 36
+      y: 32
+      w: 183
+      h: 205
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f390fc6c3d0f2a941bbd966e230e258d, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 37
+      y: 32
+      w: 180
+      h: 205
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 5f9b01f95db1cb9418ccc00aab82378f, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 42
+      y: 32
+      w: 174
+      h: 205
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 26712b591d7e5f947869e3c6e53d55b7, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: e48a4d3afc51fef44a6d93b05eb1bd24, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: Blue Fire
+  hits:
+  - damage: 300
+    guard: 0
+    airGuardable: 1
+    hitstop: 4
+    hitstun: 22
+    blockstun: 18
+    pushback: 4
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 0.7
+    meterGain: -1
+  maxHits: 3
+  hitInterval: 5
+  destroyWhenSpent: 1
+  strength: 2
+  velocity: {x: 0, y: 0}
+  lifetimeTicks: 0
+  followOwner: 0
+  vanishWhenOwnerHit: 0
+  maxPerOwner: 0
+  detonateInto: {fileID: 0}
+  detectRadius: 0
+  detonateDelay: 8
+  detectAfterTicks: 0
+  detonateOnExpire: 0
+  heldDormant: 0
+  maxHoldTicks: 0
+  minDetonateAge: 0
+  pushWhileHeld: 0
+  pushVelocity: {x: 0, y: 0}
+  child: {fileID: 0}
+  childDelay: 0
+  childInterval: 10
+  childCount: 0
+  childOffset: {x: 0, y: 0}
+  canvasFromSprite: 1
+  scale: 1.3
+  sortingOffset: 1

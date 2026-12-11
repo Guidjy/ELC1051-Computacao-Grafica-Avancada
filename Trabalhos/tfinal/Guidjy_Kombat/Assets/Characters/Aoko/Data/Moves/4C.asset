@@ -28,6 +28,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 57c058b4d42aa084ba952724294b477e, type: 3}
@@ -45,6 +48,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: fab0f35a5da0c094a8efb04e1615fab9, type: 3}
@@ -62,6 +68,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: c1b31b835d7ce574597fa0a5ebd5af84, type: 3}
@@ -79,6 +88,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 49ceac3db22271842850da4ee45e7246, type: 3}
@@ -100,6 +112,9 @@ MonoBehaviour:
     hitIndex: 0
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 625134438201bb54cb08e9c3e7e416bc, type: 3}
@@ -117,6 +132,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 8d1a6baa94ecd3345b8bbc99bfadc57c, type: 3}
@@ -134,6 +152,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 7635dc5fd1610d34383e1ac4cacc496a, type: 3}
@@ -151,6 +172,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 2e5398e02001eed4db34026ff8c14106, type: 3}
@@ -168,6 +192,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 94dae601fed5e854db84c24a789944e5, type: 3}
@@ -185,6 +212,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   loop: 0
@@ -195,6 +225,16 @@ MonoBehaviour:
   stance: 0
   commandDir: 4
   isThrow: 0
+  kind: 0
+  motion: 0
+  meterCost: 0
+  fallback: {fileID: 0}
+  superflashAtTick: -1
+  superflashTicks: 0
+  spawns: []
+  continueOnLanding: 0
+  branchIfNoHit: {fileID: 0}
+  branchAtTick: -1
   hits:
   - damage: 1000
     guard: 0
@@ -206,12 +246,14 @@ MonoBehaviour:
     launch: {x: 0, y: 0}
     knockdown: 0
     proration: 0.7
+    meterGain: 9
   chainLevel: 3
   normalCancel: 0
   selfChain: 0
   whiffCancel: 0
   jumpCancelOnHit: 0
   specialCancel: 1
+  exCancel: 1
   alsoCancelInto: []
   neverCancelInto: []
   recoveryUntilLanding: 0

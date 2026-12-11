@@ -28,6 +28,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 39c65eff628143b41919eeb78ad12a6e, type: 3}
@@ -45,6 +48,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: f13b974e4569f164783a3823653033c4, type: 3}
@@ -62,6 +68,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 7eae69bb1430cc0489947bff8bdc8c61, type: 3}
@@ -79,6 +88,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 3ff2d9a053f2ea549b6c68d639c43128, type: 3}
@@ -96,6 +108,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 73a14344a34e0a641a9813a3e3c7f229, type: 3}
@@ -113,6 +128,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   - sprite: {fileID: 21300000, guid: 8a9c2d206f3082c42ae5c09bdfc7e128, type: 3}
@@ -130,6 +148,9 @@ MonoBehaviour:
     hitIndex: -1
     setVelocityX: 0
     velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
     strikeInvuln: 0
     throwInvuln: 0
   loop: 0

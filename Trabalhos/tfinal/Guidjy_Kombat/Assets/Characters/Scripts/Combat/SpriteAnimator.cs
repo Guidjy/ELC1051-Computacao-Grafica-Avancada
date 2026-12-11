@@ -30,10 +30,23 @@ namespace Characters.Combat
         /// fixed rather than read from the sprite, because a few frames are larger images (e.g. aok2416 is
         /// 256x512) whose pivot still sits at the canvas centre.
         /// </summary>
-        public Vector2 CanvasSize => canvasSize;
+        public Vector2 CanvasSize
+        {
+            get
+            {
+                if (!CanvasFromSprite) return canvasSize;
+                Sprite s = CurrentFrame?.sprite != null ? CurrentFrame.sprite : spriteRenderer.sprite;
+                return s != null ? s.rect.size : canvasSize;
+            }
+        }
+
+        /// <summary>Use each sprite's own image size as its canvas (effect images, which have centre pivots).</summary>
+        public bool CanvasFromSprite { get; set; }
 
         [SerializeField, Tooltip("Shared sprite canvas in pixels; the pivot is its centre.")]
         private Vector2 canvasSize = new Vector2(256, 256);
+
+        public SpriteRenderer Renderer => spriteRenderer;
 
         /// <summary>World units per canvas pixel.</summary>
         public float UnitsPerPixel
@@ -50,6 +63,9 @@ namespace Characters.Combat
         {
             if (spriteRenderer == null) spriteRenderer = GetComponent<SpriteRenderer>();
         }
+
+        /// <summary>For components added at runtime (projectiles), where Awake may run before the renderer exists.</summary>
+        public void SetRenderer(SpriteRenderer renderer) => spriteRenderer = renderer;
 
         /// <summary>
         /// Starts a sequence. Does nothing if it is already playing, unless <paramref name="restart"/> is set.

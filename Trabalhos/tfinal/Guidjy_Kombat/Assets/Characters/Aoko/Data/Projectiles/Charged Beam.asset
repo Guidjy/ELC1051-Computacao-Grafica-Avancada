@@ -1,0 +1,251 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31c21061912faa344ae92b191707e330, type: 3}
+  m_Name: Charged Beam
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.ProjectileData
+  frames:
+  - sprite: {fileID: 21300000, guid: 796796dae6aa54d4ab4f2c5bf54486c3, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 0c62bf2c417d97d458cc0bd3761c5ac7, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9e98d73dd59d50f45b24f07b8b40c241, type: 3}
+    ticks: 3
+    hurtboxes: []
+    hitboxes:
+    - x: 39
+      y: 61
+      w: 430
+      h: 149
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 031b1d3c22312574aaf0ff4446be29af, type: 3}
+    ticks: 3
+    hurtboxes: []
+    hitboxes:
+    - x: 38
+      y: 56
+      w: 431
+      h: 161
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 8d71735f33b547f4a90c50b6880e9545, type: 3}
+    ticks: 3
+    hurtboxes: []
+    hitboxes:
+    - x: 38
+      y: 52
+      w: 431
+      h: 166
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: cc79fb6dbb87d174d92bc202f65fffe0, type: 3}
+    ticks: 3
+    hurtboxes: []
+    hitboxes:
+    - x: 37
+      y: 49
+      w: 430
+      h: 173
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9a7b88488a163a14ab56ab43cf232d0f, type: 3}
+    ticks: 3
+    hurtboxes: []
+    hitboxes:
+    - x: 41
+      y: 51
+      w: 426
+      h: 168
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: b13d20cf14994e94d83de4e22f05d3ff, type: 3}
+    ticks: 3
+    hurtboxes: []
+    hitboxes:
+    - x: 42
+      y: 52
+      w: 428
+      h: 166
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d83c390c526f3b640bfcbdec6f280b9a, type: 3}
+    ticks: 3
+    hurtboxes: []
+    hitboxes:
+    - x: 54
+      y: 85
+      w: 413
+      h: 105
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 3d3858f2323d3f447b80bedc385dde42, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: b61e833497535b44092243b7d2524ea1, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: Charged Beam
+  hits:
+  - damage: 400
+    guard: 0
+    airGuardable: 1
+    hitstop: 5
+    hitstun: 28
+    blockstun: 24
+    pushback: 4
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 1
+    meterGain: 3.6
+  - damage: 400
+    guard: 0
+    airGuardable: 1
+    hitstop: 5
+    hitstun: 28
+    blockstun: 24
+    pushback: 4
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 0.5
+    meterGain: 3.6
+  - damage: 400
+    guard: 0
+    airGuardable: 1
+    hitstop: 5
+    hitstun: 28
+    blockstun: 24
+    pushback: 4
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 1
+    meterGain: 3.6
+  - damage: 700
+    guard: 0
+    airGuardable: 1
+    hitstop: 5
+    hitstun: 28
+    blockstun: 39
+    pushback: 4
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 1
+    meterGain: 6.3
+  maxHits: 4
+  hitInterval: 4
+  destroyWhenSpent: 1
+  strength: 3
+  velocity: {x: 0, y: 0}
+  lifetimeTicks: 0
+  followOwner: 0
+  vanishWhenOwnerHit: 0
+  maxPerOwner: 0
+  detonateInto: {fileID: 0}
+  detectRadius: 0
+  detonateDelay: 8
+  detectAfterTicks: 0
+  detonateOnExpire: 0
+  heldDormant: 0
+  maxHoldTicks: 0
+  minDetonateAge: 0
+  pushWhileHeld: 0
+  pushVelocity: {x: 0, y: 0}
+  child: {fileID: 0}
+  childDelay: 0
+  childInterval: 10
+  childCount: 0
+  childOffset: {x: 0, y: 0}
+  canvasFromSprite: 1
+  scale: 1
+  sortingOffset: 1

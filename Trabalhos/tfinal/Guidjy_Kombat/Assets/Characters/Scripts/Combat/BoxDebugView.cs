@@ -8,7 +8,8 @@ namespace Characters.Combat
 {
     /// <summary>
     /// Training overlay. F1 toggles hurtboxes (green), hitboxes (red) and throw range (yellow) in the game view;
-    /// F2 toggles the HUD: health bars, combo counter, state, and the current move with its frame number.
+    /// F2 toggles the HUD: health and meter bars, combo counter, state, and the current move with its frame
+    /// number. F3 fills both fighters' meter.
     /// Key presses are detected by comparing with the previous frame, because input events are processed in
     /// FixedUpdate and wasPressedThisFrame isn't reliable in Update/OnGUI.
     /// </summary>
@@ -25,6 +26,7 @@ namespace Characters.Combat
         private readonly List<Rect> rects = new();
         private bool f1WasDown;
         private bool f2WasDown;
+        private bool f3WasDown;
         private GUIStyle style;
         private string lastEvent = "";
         private float lastEventTime = -10f;
@@ -70,8 +72,14 @@ namespace Characters.Combat
             bool f2 = keyboard.f2Key.isPressed;
             if (f1 && !f1WasDown) showBoxes = !showBoxes;
             if (f2 && !f2WasDown) showHud = !showHud;
+            bool f3 = keyboard.f3Key.isPressed;
+            if (f3 && !f3WasDown && CombatSystem.Instance != null)
+            {
+                foreach (FighterController f in CombatSystem.Instance.Fighters) f?.Meter?.Fill();
+            }
             f1WasDown = f1;
             f2WasDown = f2;
+            f3WasDown = f3;
         }
 
         private void OnGUI()
@@ -85,6 +93,15 @@ namespace Characters.Combat
             {
                 if (fighter == null) continue;
                 if (showBoxes && cam != null) DrawBoxes(cam, fighter);
+            }
+            if (showBoxes && cam != null)
+            {
+                foreach (Projectile p in combat.Projectiles)
+                {
+                    if (!p.Alive) continue;
+                    CombatSystem.GetHitboxes(p, rects);
+                    foreach (Rect r in rects) DrawWorldRect(cam, r, p.transform.position.z, HitColor);
+                }
             }
             if (showHud) DrawHud(combat.Fighters);
         }
@@ -162,6 +179,9 @@ namespace Characters.Combat
                 GUI.DrawTexture(new Rect(left ? x + barWidth - w : x, margin, w, barHeight), Texture2D.whiteTexture);
                 GUI.color = old;
 
+                FighterMeter meter = fighter.Meter;
+                if (meter != null) DrawMeter(meter, x, margin + barHeight + 2f, barWidth, left);
+
                 string text = $"{SlotName(fighter)}  {health?.Current ?? 0}/{health?.Max ?? 0}   {fighter.State}";
                 MoveData move = fighter.CurrentMove;
                 if (move != null) text += $"  {move.displayName} f{fighter.MoveTick + 1}{Phase(move, fighter.MoveTick)}";
@@ -169,7 +189,7 @@ namespace Characters.Combat
                 else if (fighter.LastComboHits > 0) text += $"\nlast combo: {fighter.LastComboHits} hits {fighter.LastComboDamage} dmg";
 
                 style.alignment = left ? TextAnchor.UpperLeft : TextAnchor.UpperRight;
-                GUI.Label(new Rect(x, margin + barHeight + 2f, barWidth, 44f), text, style);
+                GUI.Label(new Rect(x, margin + barHeight + 12f, barWidth, 44f), text, style);
             }
 
             if (Time.unscaledTime - lastEventTime < 1.5f)
@@ -178,6 +198,36 @@ namespace Characters.Combat
                 GUI.Label(new Rect(0f, margin + barHeight + 2f, Screen.width, 24f), lastEvent, style);
             }
             style.alignment = TextAnchor.UpperLeft;
+        }
+
+        /// <summary>A thin bar with a mark every 100 (one Arc Drive) and the value.</summary>
+        private void DrawMeter(FighterMeter meter, float x, float y, float width, bool left)
+        {
+            const float height = 7f;
+            float barWidth = width * 0.6f;
+            float bx = left ? x : x + width - barWidth;
+            float fill = Mathf.Clamp01(meter.Current / meter.Max);
+
+            Color old = GUI.color;
+            GUI.color = new Color(0f, 0f, 0f, 0.6f);
+            GUI.DrawTexture(new Rect(bx, y, barWidth, height), Texture2D.whiteTexture);
+            GUI.color = meter.Current >= 100f ? new Color(0.35f, 0.75f, 1f) : new Color(0.25f, 0.45f, 0.8f);
+            float w = barWidth * fill;
+            GUI.DrawTexture(new Rect(left ? bx : bx + barWidth - w, y, w, height), Texture2D.whiteTexture);
+            GUI.color = new Color(1f, 1f, 1f, 0.7f);
+            for (int mark = 100; mark < meter.Max; mark += 100)
+            {
+                float mx = barWidth * mark / meter.Max;
+                GUI.DrawTexture(new Rect(left ? bx + mx : bx + barWidth - mx, y, 1f, height), Texture2D.whiteTexture);
+            }
+            GUI.color = old;
+
+            int saved = style.fontSize;
+            style.fontSize = Mathf.Max(9, fontSize - 4);
+            style.alignment = left ? TextAnchor.MiddleLeft : TextAnchor.MiddleRight;
+            float labelX = left ? bx + barWidth + 6f : bx - 66f;
+            GUI.Label(new Rect(labelX, y - 4f, 60f, 14f), $"{meter.Current:0}%", style);
+            style.fontSize = saved;
         }
 
         private static string Phase(MoveData move, int tick)

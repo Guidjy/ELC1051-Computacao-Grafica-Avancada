@@ -42,6 +42,7 @@ namespace Characters.Combat
     {
         public string displayName = "Aoko";
         public MovementProfile movement;
+        public MeterProfile meter;
         public int maxHealth = 11400;
         [Tooltip("Max horizontal distance between fighters for a throw to connect.")]
         public float throwRange = 1.3f;

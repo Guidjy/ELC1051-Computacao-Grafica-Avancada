@@ -1,0 +1,246 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31c21061912faa344ae92b191707e330, type: 3}
+  m_Name: Orb Explosion
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.ProjectileData
+  frames:
+  - sprite: {fileID: 21300000, guid: 164090f26966d814b8c9e6a5bac40a83, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 110
+      y: 110
+      w: 34
+      h: 34
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 8c08ea41d4b1e9f45b8e1e2cb2bed5a1, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 107
+      y: 107
+      w: 41
+      h: 41
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 2d6d1a1816efb09469ffa8a2f5cf5421, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 102
+      y: 102
+      w: 51
+      h: 51
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 4b9aaad2b47f28f4e8acc9b2b4acab53, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 100
+      y: 100
+      w: 55
+      h: 55
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f42cea42f083d704cb2bbddf288f17ef, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 99
+      y: 99
+      w: 57
+      h: 57
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: c936fd80b1303e84bb8b8676b0f41c89, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 98
+      y: 98
+      w: 58
+      h: 58
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 3658d9478505eb844bbf7d1a02600ab0, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 98
+      y: 98
+      w: 58
+      h: 58
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: b40bb5959ee6cdc4a8e9c2f6e42439ea, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 97
+      y: 97
+      w: 60
+      h: 60
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 78d2f84fb59fed04bb2b14fabfdc9db3, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 0865192c1197ba84ca54fdb616e80eff, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9cc9138c553a32c48874a202a118fedc, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9b9ae3a0e9d7b3a4293900d65cf2772d, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d72d07840437a654086aeaf217593f66, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: Orb Explosion
+  hits:
+  - damage: 800
+    guard: 0
+    airGuardable: 1
+    hitstop: 10
+    hitstun: 24
+    blockstun: 20
+    pushback: 4
+    launch: {x: 1.5, y: 7}
+    knockdown: 0
+    proration: 0.7
+    meterGain: 8
+  maxHits: 1
+  hitInterval: 6
+  destroyWhenSpent: 1
+  strength: 2
+  velocity: {x: 0, y: 0}
+  lifetimeTicks: 0
+  followOwner: 0
+  vanishWhenOwnerHit: 0
+  maxPerOwner: 0
+  detonateInto: {fileID: 0}
+  detectRadius: 0
+  detonateDelay: 8
+  detectAfterTicks: 0
+  detonateOnExpire: 0
+  heldDormant: 0
+  maxHoldTicks: 0
+  minDetonateAge: 0
+  pushWhileHeld: 0
+  pushVelocity: {x: 0, y: 0}
+  child: {fileID: 0}
+  childDelay: 0
+  childInterval: 10
+  childCount: 0
+  childOffset: {x: 0, y: 0}
+  canvasFromSprite: 1
+  scale: 2.6
+  sortingOffset: 1

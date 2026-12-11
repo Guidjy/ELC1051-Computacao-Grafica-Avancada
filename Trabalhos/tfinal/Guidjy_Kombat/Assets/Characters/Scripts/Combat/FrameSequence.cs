@@ -21,6 +21,12 @@ namespace Characters.Combat
         [Tooltip("If set, horizontal velocity (units/s, positive = forward) while this frame is shown.")]
         public bool setVelocityX;
         public float velocityX;
+        [Tooltip("If set, vertical velocity (units/s) given once when this frame starts (hops, rising kicks).")]
+        public bool setVelocityY;
+        public float velocityY;
+
+        [Tooltip("Index into the move's spawns list, created when this frame starts, or -1.")]
+        public int spawn = -1;
 
         public bool strikeInvuln;
         public bool throwInvuln;

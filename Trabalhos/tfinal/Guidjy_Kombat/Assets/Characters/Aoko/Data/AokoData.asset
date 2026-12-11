@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.CharacterData
   displayName: Aoko
   movement: {fileID: 11400000, guid: b1e382c59894441ba94774441f7b2218, type: 2}
+  meter: {fileID: 11400000, guid: 4b320b84ee79d9b4c94097d5af21baa8, type: 2}
   maxHealth: 11400
   throwRange: 1.3
   knockdownTicks: 30
@@ -58,3 +59,30 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8b3408a9ab70dfd43a77fb67593e3bf6, type: 2}
   - {fileID: 11400000, guid: a16128755a78aa844bd4ef253d4b7270, type: 2}
   - {fileID: 11400000, guid: 8a9a398d8d23bcd46a6514889705db2e, type: 2}
+  - {fileID: 11400000, guid: ac950832eb4cc0249a641ddfecc4a71b, type: 2}
+  - {fileID: 11400000, guid: a31c58f27b490fa4097974421e62d41c, type: 2}
+  - {fileID: 11400000, guid: 1939bb3946e11ca49b4ab147af9310dd, type: 2}
+  - {fileID: 11400000, guid: 5f2777b53b3026b4485fc630fc21f653, type: 2}
+  - {fileID: 11400000, guid: fba6b1fa372521246a2779d4ca4fe1d0, type: 2}
+  - {fileID: 11400000, guid: 2e8ab549ef1a2eb4aaa56ace5389c6ff, type: 2}
+  - {fileID: 11400000, guid: 43feebbcc5dcd7e439fbb115ea0b0a04, type: 2}
+  - {fileID: 11400000, guid: b5b504f9207744848a395308b42b87a2, type: 2}
+  - {fileID: 11400000, guid: a504865ddaf54374f9d2d62f2fcc8726, type: 2}
+  - {fileID: 11400000, guid: 1412a3f461b71d34a957658d8eedf5c7, type: 2}
+  - {fileID: 11400000, guid: d47360958bc99b946b2c9f5811c02093, type: 2}
+  - {fileID: 11400000, guid: 079726ff1bf9afd4485f3937e2bab530, type: 2}
+  - {fileID: 11400000, guid: 17eb8fac80abf534da356a472874f536, type: 2}
+  - {fileID: 11400000, guid: 638dc8e1cf7a3544ea38b5d073705d4a, type: 2}
+  - {fileID: 11400000, guid: da33f6a8f87b025478fe5ee4ee871d4d, type: 2}
+  - {fileID: 11400000, guid: 37e5c7011c6bfe64f800a3829b2a7403, type: 2}
+  - {fileID: 11400000, guid: e0dda6e1d8374aa4aaa55fc717797060, type: 2}
+  - {fileID: 11400000, guid: 2e9c022bb6f275b49ab0430575bfa043, type: 2}
+  - {fileID: 11400000, guid: a0350971743916f4a98f0443b6a82ac8, type: 2}
+  - {fileID: 11400000, guid: 41dcdc82c4780aa4580145cc480d2744, type: 2}
+  - {fileID: 11400000, guid: 91f4523f7413dde40a8709594651104a, type: 2}
+  - {fileID: 11400000, guid: 8bf86dc10a375404b8f432faf13180da, type: 2}
+  - {fileID: 11400000, guid: 3128cc0e1d59fa34cb69e0222ca389c8, type: 2}
+  - {fileID: 11400000, guid: 1e46cb3c501c6c74c8fd4844c6b8c1c7, type: 2}
+  - {fileID: 11400000, guid: 93bce6386295bd84d8d7f5dfe2086bae, type: 2}
+  - {fileID: 11400000, guid: 158fdc28d50ec1a49bc1532eacffb6d7, type: 2}
+  - {fileID: 11400000, guid: a8a5eeba56333ed4cbd83443ee90c9ee, type: 2}

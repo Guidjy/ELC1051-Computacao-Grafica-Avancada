@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36aefb22a6763ac4ba340e72654bea24, type: 3}
+  m_Name: AokoMeter
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MeterProfile
+  maxMeter: 300
+  exCost: 50
+  arcDriveCost: 100
+  defaultHitGain: 4
+  attackerBlockedFactor: 0.5
+  defenderHitFactor: 0.4
+  defenderBlockFactor: 0.25
+  walkForwardPerTick: 0.1

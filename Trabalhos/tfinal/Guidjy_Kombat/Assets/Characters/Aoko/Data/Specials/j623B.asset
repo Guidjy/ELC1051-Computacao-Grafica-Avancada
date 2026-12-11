@@ -1,0 +1,308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: j623B
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: bf49a4460e284fb4e98b9e43ea419634, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 112
+      y: 133
+      w: 32
+      h: 37
+    - x: 118
+      y: 172
+      w: 25
+      h: 46
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 99437527a5bb07c4bb3348328cf1c3bf, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 116
+      y: 134
+      w: 38
+      h: 37
+    - x: 102
+      y: 173
+      w: 46
+      h: 46
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 820564dc37d09fc45983d11c638ae44d, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 114
+      y: 159
+      w: 59
+      h: 24
+    - x: 100
+      y: 185
+      w: 73
+      h: 31
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: b0bb42b9d3a7be24694154f9f264d1cc, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 116
+      y: 135
+      w: 64
+      h: 38
+    - x: 103
+      y: 175
+      w: 77
+      h: 49
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 71cc23412d13a2b4b98780a690071d3c, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 87
+      y: 134
+      w: 75
+      h: 43
+    - x: 104
+      y: 179
+      w: 32
+      h: 53
+    hitboxes:
+    - x: 124
+      y: 108
+      w: 62
+      h: 97
+    hitIndex: 0
+    setVelocityX: 1
+    velocityX: 2
+    setVelocityY: 1
+    velocityY: 8
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 71cc23412d13a2b4b98780a690071d3c, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 87
+      y: 134
+      w: 75
+      h: 43
+    - x: 104
+      y: 179
+      w: 32
+      h: 53
+    hitboxes:
+    - x: 124
+      y: 108
+      w: 62
+      h: 97
+    hitIndex: 1
+    setVelocityX: 1
+    velocityX: 2
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 64e9cda9c397a3640803983534818916, type: 3}
+    ticks: 5
+    hurtboxes:
+    - x: 87
+      y: 134
+      w: 75
+      h: 43
+    - x: 104
+      y: 179
+      w: 32
+      h: 53
+    hitboxes:
+    - x: 124
+      y: 108
+      w: 62
+      h: 97
+    hitIndex: 1
+    setVelocityX: 1
+    velocityX: 2
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 784bea27f455abe4dad2c754d9d5c134, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 126
+      y: 111
+      w: 15
+      h: 48
+    - x: 89
+      y: 161
+      w: 64
+      h: 60
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 927d1b0018704764abd3e286c3c7be4e, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 100
+      y: 123
+      w: 78
+      h: 37
+    - x: 108
+      y: 162
+      w: 71
+      h: 47
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: ef92d3e456020684db4e21a35f6d9f45, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 119
+      y: 134
+      w: 62
+      h: 34
+    - x: 111
+      y: 170
+      w: 27
+      h: 44
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 2123e18dea6cf5d4a98d2525ca738fd3, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 109
+      y: 123
+      w: 52
+      h: 43
+    - x: 118
+      y: 168
+      w: 30
+      h: 54
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: j.623B
+  button: 2
+  stance: 2
+  commandDir: 0
+  isThrow: 0
+  kind: 1
+  motion: 5
+  meterCost: 0
+  fallback: {fileID: 0}
+  superflashAtTick: -1
+  superflashTicks: 0
+  spawns: []
+  continueOnLanding: 0
+  branchIfNoHit: {fileID: 0}
+  branchAtTick: -1
+  hits:
+  - damage: 500
+    guard: 0
+    airGuardable: 1
+    hitstop: 9
+    hitstun: 20
+    blockstun: 1
+    pushback: 5.5
+    launch: {x: 1.5, y: 10}
+    knockdown: 1
+    proration: 0.9
+    meterGain: 5.85
+  - damage: 1000
+    guard: 0
+    airGuardable: 1
+    hitstop: 9
+    hitstun: 5
+    blockstun: 1
+    pushback: 5.5
+    launch: {x: 1.5, y: 10}
+    knockdown: 1
+    proration: 1
+    meterGain: 5.85
+  chainLevel: 4
+  normalCancel: 0
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 0
+  specialCancel: 0
+  exCancel: 0
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 1
+  landingRecovery: 9
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 5
+  wikiActive: 4, 6
+  wikiRecovery: Until Landing+9
+  wikiAdvantage: -29 (TK)
+  wikiCancel: '-'
+  wikiGuard: LHA
+  notes: damage 500, 1000 (1226); proration 90% (O); circuit 11.7%; invuln High 1-4

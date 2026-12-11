@@ -53,13 +53,39 @@ Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` 
 - `CombatSystem`: created automatically after scene load (with a `BoxDebugView`). Plain AABB tests of the attacker's hitboxes against the defender's hurtboxes, both directions computed before either is applied (trades). Guard: lever back in a guardable state; Low needs crouching, High needs standing, air guard only if `airGuardable`. Counter hit if the defender is in Attack. Damage scaling = combo proration × max(0.3, 1 − 0.08 × hits).
 - Pushboxes: the fighters' colliders ignore each other (`Physics.IgnoreCollision`, so PhysX depenetration can't launch anyone). `CombatSystem.ResolvePushboxes` separates them each tick instead, using `FighterController.PushboxAt` (width and per-stance heights are fields on the controller), predicted positions, and the stage walls; it moves positions directly, never velocity.
 - `FighterHealth`: refills when a combo ends while `trainingRefill` is on (the default).
-- `BoxDebugView`: F1 toggles boxes (green hurt, red hit, yellow throw range); F2 toggles the HUD (health, state, move + frame, combo).
+- Meter: `FighterMeter` (required by the controller) with rules in a `MeterProfile` (`Aoko/AokoMeter.asset`, set on `CharacterData.meter`). Units match MBAACC's Circuit %: cap 300, EX costs 50, Arc Drive 100.
+  - Gain per hit = `HitData.meterGain` (the wiki's Circuit value), or the profile default when negative. The attacker gets 50% of it on block; the defender gets 40% on hit and 25% on block. Walking forward gives 0.1 per tick.
+  - Moves with a `meterCost` give no gain.
+- Specials (`MoveData.kind` Special/EX/ArcDrive, `motion` = a `CommandId`):
+  - `MoveSelector.SelectSpecial` matches motion + button + air/ground. It follows `fallback` while meter is short (41236C → 236C → 236B; each EX → its B version). Charged and branch versions are never picked directly.
+  - When no special matches (e.g. 41236A), `TryConsume` falls back to the next-priority reading (236A).
+  - Cancels: normal → special needs `specialCancel`; → EX/Arc Drive needs `exCancel`; special → EX/Arc Drive needs `exCancel`.
+  - Frame events (`SequenceFrame`): `setVelocityY`/`velocityY` (hops; > 0 lifts off), and `spawn` (an index into `MoveData.spawns`).
+  - `continueOnLanding` lets grounded moves that hop keep playing on landing.
+  - `branchIfNoHit` at `branchAtTick` switches to another version if there has been no contact (a whiffed Arc Drive fires only one beam).
+- Superflash: at `superflashAtTick`, `CombatSystem.Superflash` calls `Freeze` on both fighters (like hitstop; input keeps buffering) and pauses projectiles. `SuperflashOverlay` dims the screen with OnGUI.
+  - A wiki startup of "a+b" means the flash is on tick a−1 and the first active tick is a+b−1, counted in move time (the owner is frozen during the flash).
+- Projectiles: `ProjectileData : FrameSequence` and pooled `Projectile` objects, ticked by `CombatSystem` before hit detection.
+  - Effect sprites use their own image as the box canvas (`canvasFromSprite`) and have a per-projectile `scale`. The PS2 effects are drawn at about half Aoko's pixel size.
+  - Behaviours: multi-hit (`maxHits`, `hitInterval`), clashes (`strength`), `followOwner` + `vanishWhenOwnerHit` (beams), children (the 236C circle), and orbs:
+    - `detectRadius` → `detonateInto` after `detonateDelay`;
+    - `pushWhileHeld` (hold to push the 214 orb);
+    - `heldDormant` (421: harmless while any attack is held, explodes on release, but not before `minDetonateAge`).
+  - Projectile pushback follows the projectile's facing.
+  - `SpawnData.offset` is in the owner's canvas pixels (x forward, y up) to the effect image's centre; `count`/`interval`/`step` make waves.
 
 ### Character data pipeline
 - `Tools/wiki_moves.py <saved wiki html> Tools/out/aoko_moves.json`: parses the locally saved Mizuumi page (kept in `Reference/`, git-ignored).
 - `Tools/wiki_boxes.py` → `Tools/out/aoko_boxes.json`: reads the wiki's hitbox images (from the saved page's `_files` folder), aligns our sprite by silhouette IoU (the images have transparent backgrounds and translucent box fills), and un-blends the box colours into canvas-pixel boxes. Check images go to `Tools/out/boxcheck/`.
 - `Tools/build_aoko_spec.py`: uses those wiki boxes on active frames when the alignment IoU is ≥ 0.85 and the matched sprite is in the move's mapped group; otherwise boxes are generated as below. the sprite mapping (which `aokGGFF` frames each animation/normal uses) plus the wiki frame data → `Aoko/Data/aoko_spec.json`. Boxes are generated from sprite alpha: two hurtboxes (upper/lower body, hair excluded by colour), and on active frames a hitbox around the limb tip that sticks out past a reference pose. Run with `python -I`.
-- `Tools > Guidjy Kombat > Import Aoko Data` (`Scripts/Editor/AokoDataImporter.cs`): reimports the sprite folder as single centre-pivot sprites (except `aok0000`), writes `Aoko/Data/Animations/*.asset`, `Aoko/Data/Moves/*.asset` and `AokoData.asset`, and wires the prefab. Assets with `handEdited` set are skipped.
+- `build_aoko_spec.py` also builds the specials (`SPECIALS`, one per version) and projectiles (`projectile_specs`).
+  - Specials are laid out tick by tick from the wiki's startup ("a+b" = superflash), active segments ("2, 2, 5" = three hits; "1 (10) 8" = a hit, a gap, a hit), recovery and invulnerability ("Full 1-11").
+  - Damage, proration and Circuit strings are split per hit. Proration only applies to the hits it lists.
+  - `place()` computes spawn offsets from where the effect's visible content should land.
+  - The Arc Drive's wiki row is hardcoded (`ARC_DRIVE_WIKI`), since `wiki_moves.py` skips the Arc Drive sections.
+  - Specials whose generated hitbox is wrong get a `hitbox=` override (the Moonsault and sweep boxes).
+- `Tools/sprite_sheets.py <sprite folder> <out dir> [group ...]`: contact sheets of sprite groups, used to map frames to moves.
+- `Tools > Guidjy Kombat > Import Aoko Data` (`Scripts/Editor/AokoDataImporter.cs`): reimports the sprite folder as single centre-pivot sprites (except `aok0000`), writes `Aoko/Data/Animations/*.asset`, `Moves/*.asset`, `Specials/*.asset`, `Projectiles/*.asset`, `AokoData.asset` and `Aoko/AokoMeter.asset`, and wires the prefab (adding `FighterMeter`). Assets with `handEdited` set are skipped. Run `AssetDatabase.Refresh()` first when calling it from script eval, or it reads a stale `aoko_spec.json`.
 - `Tools > Guidjy Kombat > Box Editor` (`Scripts/Editor/FrameSequenceEditorWindow.cs`): edit boxes, ticks and frame flags; edits set `handEdited`.
 
 ### Stage (`Assets/Stages/TohnoMansion/`). See its `README.md`

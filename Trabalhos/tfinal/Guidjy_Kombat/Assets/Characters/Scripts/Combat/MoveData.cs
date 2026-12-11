@@ -12,6 +12,16 @@ namespace Characters.Combat
         Air,
     }
 
+    public enum MoveKind
+    {
+        Normal,
+        Special,
+        /// <summary>EX special: costs meter (MeterProfile.exCost).</summary>
+        EX,
+        /// <summary>Super: costs meter (MeterProfile.arcDriveCost).</summary>
+        ArcDrive,
+    }
+
     public enum GuardType
     {
         /// <summary>Blockable standing or crouching.</summary>
@@ -46,6 +56,24 @@ namespace Characters.Combat
 
         [Tooltip("Combo correction set by this hit (0.75 = later hits do at most 75%).")]
         [Range(0.1f, 1f)] public float proration = 1f;
+
+        [Tooltip("Meter the attacker gains when this hit connects (wiki 'Circuit'). Negative = the profile's default.")]
+        public float meterGain = -1f;
+    }
+
+    /// <summary>A projectile (or group of them) created when a move reaches a frame with spawn >= 0.</summary>
+    [Serializable]
+    public class SpawnData
+    {
+        public ProjectileData projectile;
+        [Tooltip("Where the projectile's anchor appears, in canvas pixels from the fighter's pivot (x forward, y up).")]
+        public Vector2 offset;
+        [Tooltip("How many to create.")]
+        [Min(1)] public int count = 1;
+        [Tooltip("Ticks between consecutive ones.")]
+        public int interval;
+        [Tooltip("Offset added for each consecutive one, in canvas pixels (x forward, y up).")]
+        public Vector2 step;
     }
 
     /// <summary>
@@ -63,6 +91,25 @@ namespace Characters.Combat
         public int commandDir;
         public bool isThrow;
 
+        [Header("Special")]
+        public MoveKind kind = MoveKind.Normal;
+        [Tooltip("Motion that performs this move (None for normals).")]
+        public CommandId motion = CommandId.None;
+        [Tooltip("Meter spent when the move starts.")]
+        public int meterCost;
+        [Tooltip("Played instead when there isn't enough meter for this move (e.g. 236C -> 236B).")]
+        public MoveData fallback;
+        [Tooltip("Tick (from the move's start) at which the superflash freezes both fighters, or -1 for none.")]
+        public int superflashAtTick = -1;
+        public int superflashTicks;
+        [Tooltip("Projectiles this move creates; frames refer to them by index (SequenceFrame.spawn).")]
+        public List<SpawnData> spawns = new();
+        [Tooltip("Landing during the move doesn't end it (grounded moves that hop, e.g. the Moonsault).")]
+        public bool continueOnLanding;
+        [Tooltip("If the move hasn't made contact (hit or block) by branchAtTick, it continues as this version from the same tick (e.g. a whiffed Arc Drive only fires one beam).")]
+        public MoveData branchIfNoHit;
+        public int branchAtTick = -1;
+
         [Header("Hits")]
         public List<HitData> hits = new();
 
@@ -77,8 +124,10 @@ namespace Characters.Combat
         public bool whiffCancel;
         [Tooltip("Jump cancelable on hit (wiki '(J)').")]
         public bool jumpCancelOnHit;
-        [Tooltip("Special cancelable (wiki 'SP'). Stored for when specials exist.")]
+        [Tooltip("Can cancel into specials (wiki 'SP').")]
         public bool specialCancel;
+        [Tooltip("Can cancel into EX specials and Arc Drives (wiki 'EX').")]
+        public bool exCancel;
         public List<MoveData> alsoCancelInto = new();
         public List<MoveData> neverCancelInto = new();
 
@@ -102,6 +151,8 @@ namespace Characters.Combat
         public string wikiGuard;
         [TextArea(2, 6)] public string notes;
 
+        public bool IsSpecial => kind != MoveKind.Normal;
+
         /// <summary>Tick (0-based, from the start of the move) of the first frame with a hitbox, or -1.</summary>
         public int FirstActiveTick
         {
@@ -111,6 +162,24 @@ namespace Characters.Combat
                 foreach (SequenceFrame f in frames)
                 {
                     if (f.HasHit) return tick;
+                    tick += Mathf.Max(1, f.ticks);
+                }
+                return -1;
+            }
+        }
+
+        /// <summary>
+        /// Tick from which a whiff-cancelable move can be cancelled: its first active frame, or for moves whose
+        /// attack is a projectile, the frame that fires it. -1 if neither.
+        /// </summary>
+        public int CancelWindowTick
+        {
+            get
+            {
+                int tick = 0;
+                foreach (SequenceFrame f in frames)
+                {
+                    if (f.HasHit || f.spawn >= 0) return tick;
                     tick += Mathf.Max(1, f.ticks);
                 }
                 return -1;

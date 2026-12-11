@@ -24,7 +24,7 @@ namespace Characters.Movement
     /// All lever reads are relative to facing: 6 is forward, 4 is back.
     /// </summary>
     [RequireComponent(typeof(Rigidbody), typeof(FighterInput), typeof(MotionInput))]
-    [RequireComponent(typeof(SpriteAnimator), typeof(FighterHealth))]
+    [RequireComponent(typeof(SpriteAnimator), typeof(FighterHealth), typeof(FighterMeter))]
     public class FighterController : MonoBehaviour
     {
         [SerializeField] private CharacterData character;
@@ -69,6 +69,7 @@ namespace Characters.Movement
         private MotionInput motion;
         private SpriteAnimator animator;
         private FighterHealth health;
+        private FighterMeter meter;
 
         // Per-tick physics state
         private Vector2 velocity;
@@ -93,6 +94,13 @@ namespace Characters.Movement
         private int hitsLandedMask;
         private bool chargeBroken;
         private readonly List<MoveData> chainUsed = new();
+        private FrameSequence lastEventSequence;
+        private int lastEventFrame = -1;
+        private bool superflashDone;
+
+        // Freezes requested while this fighter is mid-tick (superflash), applied at the end of the tick.
+        private bool inTick;
+        private int pendingFreeze;
 
         // Hitstop
         private int hitstop;
@@ -131,6 +139,7 @@ namespace Characters.Movement
         public float MinX => minX;
         public float MaxX => maxX;
         public FighterHealth Health => health;
+        public FighterMeter Meter => meter;
 
         public MoveData CurrentMove => State == FighterState.Attack ? currentMove : null;
         /// <summary>Ticks since the current move started (0 on its first tick).</summary>
@@ -177,6 +186,7 @@ namespace Characters.Movement
             motion = GetComponent<MotionInput>();
             animator = GetComponent<SpriteAnimator>();
             health = GetComponent<FighterHealth>();
+            meter = GetComponent<FighterMeter>();
 
             if (character != null && character.movement != null) profile = character.movement;
             if (profile == null)
@@ -191,6 +201,7 @@ namespace Characters.Movement
             else
             {
                 health.SetMax(character.maxHealth);
+                if (character.meter != null) meter.SetMax(character.meter.maxMeter);
             }
 
             rigidBody.useGravity = false;
@@ -253,6 +264,7 @@ namespace Characters.Movement
                 return;
             }
 
+            inTick = true;
             velocity = resumeVelocity ?? (Vector2)rigidBody.linearVelocity;
             resumeVelocity = null;
             velocity.x -= lastPushApplied;
@@ -295,6 +307,21 @@ namespace Characters.Movement
             ClampToStage();
             rigidBody.linearVelocity = velocity;
             UpdateAnimation();
+
+            inTick = false;
+            if (pendingFreeze > 0)
+            {
+                SetHitstop(pendingFreeze, velocity);
+                pendingFreeze = 0;
+            }
+        }
+
+        /// <summary>Freezes this fighter for the given ticks like hitstop (superflash), keeping its momentum.</summary>
+        public void Freeze(int ticks)
+        {
+            if (ticks <= 0) return;
+            if (inTick) pendingFreeze = Mathf.Max(pendingFreeze, ticks);
+            else SetHitstop(ticks, null);
         }
 
         // ---------------------------------------------------------------- ground states
@@ -333,6 +360,7 @@ namespace Characters.Movement
             }
 
             int x = Numpad.X(dir);
+            if (x > 0 && character != null && character.meter != null) meter.Gain(character.meter.walkForwardPerTick);
             velocity.x = x > 0 ? profile.walkForwardSpeed * Facing
                        : x < 0 ? -profile.walkBackSpeed * Facing
                        : 0f;
@@ -580,6 +608,13 @@ namespace Characters.Movement
         {
             bool grounded = !airborne;
 
+            // Motions (236, 623, 41236...) pick a special, or nothing (then a lower-priority reading of the same
+            // input, e.g. the plain normal, is used instead).
+            if (command.Id != CommandId.Normal)
+            {
+                return MoveSelector.SelectSpecial(character, command.Id, command.Button, grounded, meter.Current);
+            }
+
             // Throws: C with forward or back, close to a throwable opponent. Not available as a cancel.
             int x = Numpad.X(command.RelDir);
             if (command.Button == Buttons.Heavy && x != 0 && Numpad.Y(command.RelDir) == 0 && State != FighterState.Attack)
@@ -588,7 +623,6 @@ namespace Characters.Movement
                 if (throwMove != null && ThrowReaches(throwMove)) return throwMove;
             }
 
-            // Specials aren't implemented yet: their motions come out as the normal for the final direction.
             return MoveSelector.Select(character, command.Button, command.RelDir, grounded);
         }
 
@@ -612,12 +646,29 @@ namespace Characters.Movement
             MoveData cur = currentMove;
             if (cur == null || cur.isThrow || next.isThrow) return false;
 
-            bool window = moveContacted || (cur.whiffCancel && MoveTick >= cur.FirstActiveTick && cur.FirstActiveTick >= 0);
+            int whiffFrom = cur.CancelWindowTick;
+            bool window = moveContacted || (cur.whiffCancel && whiffFrom >= 0 && MoveTick >= whiffFrom);
             if (!window) return false;
-            if ((cur.stance == Stance.Air) != (next.stance == Stance.Air)) return false;
+            if ((next.stance == Stance.Air) != airborne) return false;
             if (cur.neverCancelInto.Contains(next)) return false;
             if (cur.alsoCancelInto.Contains(next)) return true;
+
+            // Specials: normals with SP cancel into specials; normals and specials with EX cancel into EX moves and
+            // Arc Drives. Nothing cancels out of an EX move or Arc Drive except by its own explicit rules.
+            if (next.IsSpecial)
+            {
+                if (chainUsed.Contains(next)) return false;
+                bool super = next.kind is MoveKind.EX or MoveKind.ArcDrive;
+                return cur.kind switch
+                {
+                    MoveKind.Normal => super ? cur.exCancel : cur.specialCancel,
+                    MoveKind.Special => super && cur.exCancel,
+                    _ => false,
+                };
+            }
+
             if (!cur.normalCancel) return false;
+            if (cur.IsSpecial) return true;   // e.g. the EX Floor Sweep's kick into air normals
 
             if (cur.selfChain && next.selfChain) return true;
             return next.chainLevel >= cur.chainLevel && !chainUsed.Contains(next);
@@ -633,11 +684,53 @@ namespace Characters.Movement
             moveHit = false;
             hitsLandedMask = 0;
             chargeBroken = move.chargedVersion == null;
+            superflashDone = false;
+            lastEventSequence = null;
+            lastEventFrame = -1;
+            if (move.meterCost > 0) meter.Spend(move.meterCost);
 
             Enter(FighterState.Attack);
             animator.Play(move, restart: true, startTick);
             restartAnimation = false;
+            ProcessFrameEvents();
             ApplyFrameVelocity();
+        }
+
+        /// <summary>
+        /// Things that happen when a move reaches a frame: a vertical impulse, projectiles, and the superflash.
+        /// Each frame's events happen once, on the tick the frame starts.
+        /// </summary>
+        private void ProcessFrameEvents()
+        {
+            MoveData move = currentMove;
+            SequenceFrame frame = animator.CurrentFrame;
+            if (move == null || frame == null) return;
+
+            if (animator.Sequence != lastEventSequence || animator.FrameIndex != lastEventFrame)
+            {
+                lastEventSequence = animator.Sequence;
+                lastEventFrame = animator.FrameIndex;
+
+                if (frame.setVelocityY)
+                {
+                    velocity.y = frame.velocityY;
+                    if (frame.velocityY > 0f && !airborne)
+                    {
+                        airborne = true;
+                        ticksSinceTakeoff = 0;
+                    }
+                }
+                if (frame.spawn >= 0 && frame.spawn < move.spawns.Count)
+                {
+                    CombatSystem.Instance?.Spawn(this, move.spawns[frame.spawn], move);
+                }
+            }
+
+            if (!superflashDone && move.superflashAtTick >= 0 && MoveTick >= move.superflashAtTick)
+            {
+                superflashDone = true;
+                CombatSystem.Instance?.Superflash(this, move.superflashTicks);
+            }
         }
 
         private void Attack()
@@ -648,10 +741,19 @@ namespace Characters.Movement
                 return;
             }
 
-            if (airborne && touchingGround && velocity.y <= 0f)
+            if (airborne && touchingGround && velocity.y <= 0f && ticksSinceTakeoff > 1)
             {
-                Land(currentMove.landingRecovery >= 0 ? currentMove.landingRecovery : profile.landingTicks);
-                return;
+                if (currentMove.continueOnLanding)
+                {
+                    airborne = false;
+                    velocity.y = 0f;
+                    ResetAirActions();
+                }
+                else
+                {
+                    Land(currentMove.landingRecovery >= 0 ? currentMove.landingRecovery : profile.landingTicks);
+                    return;
+                }
             }
             if (!airborne && !touchingGround)
             {
@@ -676,9 +778,18 @@ namespace Characters.Movement
                 }
             }
 
+            // A move that whiffs (no hit or block yet) can turn into a shorter version (a whiffed Arc Drive only fires one beam).
+            if (currentMove.branchIfNoHit != null && !moveContacted && MoveTick == currentMove.branchAtTick)
+            {
+                MoveData branch = currentMove.branchIfNoHit;
+                currentMove = branch;
+                animator.Play(branch, restart: true, MoveTick);
+            }
+
             if (TryJumpCancel()) return;
             if (TryStartAttack()) return;
 
+            ProcessFrameEvents();
             ApplyFrameVelocity();
 
             if (!animator.IsFinished) return;
@@ -747,6 +858,17 @@ namespace Characters.Movement
             SetHitstop(hitstopTicks, null);
         }
 
+        /// <summary>
+        /// Called on the owner when one of its projectiles connects. If the move that fired it is still going,
+        /// it counts as that move's contact (so 236A can be EX-cancelled when the fireball hits).
+        /// </summary>
+        public void OnProjectileContact(MoveData source, bool hit)
+        {
+            if (State != FighterState.Attack || source == null || currentMove != source) return;
+            moveContacted = true;
+            moveHit |= hit;
+        }
+
         /// <summary>Whether this fighter blocks the hit right now (lever back, right stance, guardable state).</summary>
         public bool CanBlock(HitData hit)
         {
@@ -773,9 +895,10 @@ namespace Characters.Movement
             };
         }
 
-        public void TakeBlock(HitData hit, FighterController attacker, int hitstopTicks)
+        /// <param name="fromX">World x the hit comes from (the attacker, or a projectile); pushback is away from it.</param>
+        public void TakeBlock(HitData hit, FighterController attacker, int hitstopTicks, float? fromX = null)
         {
-            int away = AwayFrom(attacker);
+            int away = AwayFrom(fromX ?? attacker.transform.position.x);
             currentMove = null;
             crouching = !airborne && Numpad.In(Numpad.Down, motion.CurrentRelDir);
             stunTicks = Mathf.Max(1, hit.blockstun);
@@ -799,10 +922,12 @@ namespace Characters.Movement
             if (a != null) PlayNow(airborne ? a.guardAir : crouching ? a.guardCrouch : a.guardStand);
         }
 
-        public void TakeHit(HitData hit, int damage, FighterController attacker, bool counterHit, int hitstopTicks)
+        public void TakeHit(HitData hit, int damage, FighterController attacker, bool counterHit, int hitstopTicks,
+            float? fromX = null)
         {
-            int away = AwayFrom(attacker);
+            int away = AwayFrom(fromX ?? attacker.transform.position.x);
             currentMove = null;
+            CombatSystem.Instance?.OnFighterHit(this);
             FacingRight = away < 0;
             ApplyFacingVisual();
 
@@ -857,8 +982,7 @@ namespace Characters.Movement
             return side > 0 ? x >= maxX - 0.05f : x <= minX + 0.05f;
         }
 
-        private int AwayFrom(FighterController attacker) =>
-            attacker.transform.position.x <= transform.position.x ? 1 : -1;
+        private int AwayFrom(float sourceX) => sourceX <= transform.position.x ? 1 : -1;
 
         private void SetHitstop(int ticks, Vector2? resume)
         {
