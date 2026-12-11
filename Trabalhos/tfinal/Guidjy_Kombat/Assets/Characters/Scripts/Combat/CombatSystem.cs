@@ -345,6 +345,14 @@ namespace Characters.Combat
             }
         }
 
+        /// <summary>Clears projectiles and any superflash in progress (a new round).</summary>
+        public void ResetForRound()
+        {
+            ClearProjectiles();
+            SuperflashTicks = 0;
+            SuperflashOwner = null;
+        }
+
         public void ClearProjectiles()
         {
             foreach (Projectile p in projectiles) p.Kill();

@@ -40,6 +40,9 @@ namespace Menus
             Load(FightScene);
         }
 
+        /// <summary>Plays the same match again: same mode, players, devices and palettes.</summary>
+        public static void Rematch() => Load(FightScene);
+
         public static void Quit()
         {
 #if UNITY_EDITOR

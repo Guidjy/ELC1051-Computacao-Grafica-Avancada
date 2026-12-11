@@ -162,10 +162,16 @@ namespace Characters.Movement
         public bool IsAttackThreat => State == FighterState.Attack && currentMove != null && !currentMove.isThrow &&
                                       MoveTick < currentMove.LastActiveTickExclusive;
 
-        public bool IsStrikeInvulnerable =>
+        /// <summary>Knocked out in a match (see <see cref="FighterHealth.IsDefeated"/>): can't be hit and stays down.</summary>
+        public bool IsDefeated => health.IsDefeated;
+
+        /// <summary>While set, the fighter gets neutral input (round intro, after a KO). Input is still read.</summary>
+        public bool InputLocked { get; set; }
+
+        public bool IsStrikeInvulnerable => IsDefeated ||
             State is FighterState.Knockdown or FighterState.Wakeup || (animator.CurrentFrame?.strikeInvuln ?? false);
 
-        public bool IsThrowInvulnerable =>
+        public bool IsThrowInvulnerable => IsDefeated ||
             State is FighterState.Knockdown or FighterState.Wakeup or FighterState.Hitstun or FighterState.AirHitstun
                 or FighterState.Blockstun or FighterState.PreJump ||
             InHitstop || (animator.CurrentFrame?.throwInvuln ?? false);
@@ -255,7 +261,8 @@ namespace Characters.Movement
             if (!frozen && CanTurn) UpdateFacing();
 
             // Input is recorded even in hitstop, so attacks pressed during it are buffered for cancels.
-            motion.Tick(fighterInput.Sample(), FacingRight);
+            InputFrame input = fighterInput.Sample();
+            motion.Tick(InputLocked ? InputFrame.Neutral : input, FacingRight);
 
             if (frozen)
             {
@@ -941,7 +948,8 @@ namespace Characters.Movement
             stun = Mathf.Max(hit.hitstun / 2, stun - (ComboHits - 1) / 2);
 
             Vector2 resume;
-            bool launched = airborne || hit.launch != Vector2.zero || hit.knockdown;
+            // A knockout always knocks down, so the loser ends up lying on the floor.
+            bool launched = airborne || hit.launch != Vector2.zero || hit.knockdown || IsDefeated;
             if (launched)
             {
                 Vector2 launch = hit.launch != Vector2.zero ? hit.launch : airborne ? defaultAirLaunch : knockdownPop;
@@ -991,6 +999,43 @@ namespace Characters.Movement
             hitstop = Mathf.Max(hitstop, ticks);
             if (hitstop > 0) rigidBody.linearVelocity = Vector3.zero;
             else rigidBody.linearVelocity = resumeVelocity.Value + Vector2.right * lastPushApplied;
+        }
+
+        /// <summary>
+        /// Puts the fighter back at <paramref name="position"/>, standing and idle, with full health, for a new
+        /// round. Meter is kept. Pending commands and the combo are cleared.
+        /// </summary>
+        public void ResetForRound(Vector3 position, bool facingRight)
+        {
+            hitstop = 0;
+            pendingFreeze = 0;
+            resumeVelocity = null;
+            push = 0f;
+            lastPushApplied = 0f;
+            velocity = Vector2.zero;
+            currentMove = null;
+            stunTicks = 0;
+            chainUsed.Clear();
+            ComboHits = 0;
+            ComboDamage = 0;
+            ComboProration = 1f;
+            airHitCount = 0;
+            LastComboHits = 0;
+            LastComboDamage = 0;
+
+            rigidBody.position = position;
+            transform.position = position;
+            rigidBody.linearVelocity = Vector3.zero;
+            airborne = false;
+            crouching = false;
+            ResetAirActions();
+            motion.ClearPending();
+            health.Refill();
+
+            FacingRight = facingRight;
+            ApplyFacingVisual();
+            Enter(FighterState.Idle);
+            UpdateAnimation();
         }
 
         // ---------------------------------------------------------------- reaction states
@@ -1045,6 +1090,7 @@ namespace Characters.Movement
         private void Knockdown()
         {
             velocity.x = 0f;
+            if (IsDefeated) return; // knocked out: stays down
             int lie = character != null ? character.knockdownTicks : 30;
             if (StateTicks >= lie) Enter(FighterState.Wakeup);
         }

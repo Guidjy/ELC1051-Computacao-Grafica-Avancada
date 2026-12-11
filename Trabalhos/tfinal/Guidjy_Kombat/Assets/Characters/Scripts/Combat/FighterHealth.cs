@@ -14,6 +14,8 @@ namespace Characters.Combat
         public int Max => max;
         public int Current { get; private set; }
         public bool IsKO => Current <= 0;
+        /// <summary>Knocked out for real: at 0 with training refill off (matches). The fighter stays down.</summary>
+        public bool IsDefeated => IsKO && !trainingRefill;
         public bool TrainingRefill { get => trainingRefill; set => trainingRefill = value; }
 
         public event Action<FighterHealth> Changed;

@@ -8,7 +8,7 @@ namespace Menus
 {
     /// <summary>
     /// Lives across scenes (DontDestroyOnLoad) and owns everything that pops up over any screen: the
-    /// EventSystem, the Settings window, the pause menu and confirmation dialogs. Created on first use.
+    /// EventSystem, the Settings window, the pause menu, the match results and confirmation dialogs. Created on first use.
     ///
     /// Menu navigation has its own fixed bindings (separate from the remappable fight controls):
     /// arrows/WASD/stick/d-pad to move; Enter, Space, J, Numpad 1, comma, gamepad South/West to confirm;
@@ -35,6 +35,7 @@ namespace Menus
 
         public SettingsWindow Settings { get; private set; }
         public PauseMenu Pause { get; private set; }
+        public MatchResults Results { get; private set; }
         public ConfirmDialog Confirm { get; private set; }
 
         private InputActionAsset uiActions;
@@ -45,6 +46,7 @@ namespace Menus
             BuildEventSystem();
 
             Canvas canvas = MenuUI.Canvas("OverlayCanvas", 100, transform);
+            Results = MatchResults.Create(canvas.transform);
             Pause = PauseMenu.Create(canvas.transform);
             Settings = SettingsWindow.Create(canvas.transform);
             Confirm = ConfirmDialog.Create(canvas.transform);
@@ -127,6 +129,7 @@ namespace Menus
             Settings.CloseImmediate();
             Confirm.CloseImmediate();
             Pause.CloseImmediate();
+            Results.CloseImmediate();
             MenuPanel.CloseAll();
         }
 

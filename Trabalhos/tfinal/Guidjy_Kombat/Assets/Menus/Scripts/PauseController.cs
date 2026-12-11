@@ -38,8 +38,9 @@ namespace Menus
 
         private void FixedUpdate()
         {
-            PauseMenu pause = MenuOverlay.Instance.Pause;
-            if (pause.IsPaused) return;
+            MenuOverlay overlay = MenuOverlay.Instance;
+            PauseMenu pause = overlay.Pause;
+            if (pause.IsPaused || overlay.Results.IsOpen) return; // no pausing once the match is over
             int slot = PausingSlot();
             if (slot != int.MinValue) pause.Open(slot);
         }
