@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: 5A
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: bf385defcc287fe4f982ac670219b73e, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 109
+      y: 127
+      w: 27
+      h: 40
+    - x: 111
+      y: 169
+      w: 25
+      h: 50
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 60839a5a06a44ce448873ab134ed072a, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 121
+      y: 130
+      w: 60
+      h: 38
+    - x: 129
+      y: 170
+      w: 52
+      h: 49
+    hitboxes:
+    - x: 150
+      y: 148
+      w: 36
+      h: 40
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: abf757057862f574b8df8bda3a83b9c7, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 121
+      y: 130
+      w: 61
+      h: 38
+    - x: 129
+      y: 170
+      w: 52
+      h: 49
+    hitboxes:
+    - x: 151
+      y: 149
+      w: 36
+      h: 38
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: afb2c13939efd60429ebf8e08c1940f5, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 122
+      y: 126
+      w: 33
+      h: 40
+    - x: 126
+      y: 168
+      w: 38
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 4a7f6d160a6b3d0478ac8e6699e1f957, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 120
+      y: 124
+      w: 22
+      h: 41
+    - x: 122
+      y: 167
+      w: 27
+      h: 52
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: 5A
+  button: 1
+  stance: 0
+  commandDir: 0
+  isThrow: 0
+  hits:
+  - damage: 350
+    guard: 0
+    airGuardable: 0
+    hitstop: 7
+    hitstun: 16
+    blockstun: 12
+    pushback: 4.5
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 0.75
+  chainLevel: 1
+  normalCancel: 1
+  selfChain: 1
+  whiffCancel: 1
+  jumpCancelOnHit: 1
+  specialCancel: 1
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 0
+  landingRecovery: -1
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 5
+  wikiActive: 4
+  wikiRecovery: 5
+  wikiAdvantage: 3
+  wikiCancel: -SE-,-N-,-SP-,-EX-, (J)
+  wikiGuard: LH
+  notes: A very short-ranged knee strike that's only a frame slower than 2A. It's just as plus, but it doesn't have nearly as much range and can be blocked standing. has uses as a VERY situational anti-air.

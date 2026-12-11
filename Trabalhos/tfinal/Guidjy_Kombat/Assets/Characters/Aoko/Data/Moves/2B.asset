@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: 2B
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: 179f85d327fa6104ba34d88813707da0, type: 3}
+    ticks: 6
+    hurtboxes:
+    - x: 118
+      y: 169
+      w: 46
+      h: 22
+    - x: 118
+      y: 193
+      w: 64
+      h: 28
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 87908a939a1c6284599f393df45d35b3, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 134
+      y: 164
+      w: 67
+      h: 24
+    - x: 117
+      y: 190
+      w: 73
+      h: 31
+    hitboxes:
+    - x: 170
+      y: 170
+      w: 36
+      h: 53
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 6c5e10ab893468f42ae6a449fdf9c05e, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 146
+      y: 163
+      w: 56
+      h: 25
+    - x: 117
+      y: 190
+      w: 76
+      h: 31
+    hitboxes:
+    - x: 171
+      y: 168
+      w: 36
+      h: 55
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 8aef1871fa7d0484e8cfd26a025b0c23, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 146
+      y: 164
+      w: 58
+      h: 24
+    - x: 117
+      y: 190
+      w: 76
+      h: 30
+    hitboxes:
+    - x: 173
+      y: 168
+      w: 36
+      h: 55
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 24fd890f4f7ed234aa71a3ac106273dd, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 130
+      y: 167
+      w: 38
+      h: 23
+    - x: 116
+      y: 192
+      w: 47
+      h: 29
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: cbf843aa3a031a54db061cc2d8fd4585, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 122
+      y: 168
+      w: 30
+      h: 22
+    - x: 117
+      y: 192
+      w: 35
+      h: 29
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 8a8845303eaa4e4468159a7b4af5fc27, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 115
+      y: 169
+      w: 35
+      h: 22
+    - x: 118
+      y: 193
+      w: 31
+      h: 28
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: 2B
+  button: 2
+  stance: 1
+  commandDir: 0
+  isThrow: 0
+  hits:
+  - damage: 700
+    guard: 0
+    airGuardable: 0
+    hitstop: 9
+    hitstun: 19
+    blockstun: 15
+    pushback: 5.5
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 1
+  chainLevel: 2
+  normalCancel: 1
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 1
+  specialCancel: 1
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 0
+  landingRecovery: -1
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 7
+  wikiActive: 4
+  wikiRecovery: 9
+  wikiAdvantage: 2
+  wikiCancel: N, SP, EX, (J)
+  wikiGuard: LH
+  notes: A crouching punch that hits mid. It's +2 on block, meaning it's your best option for frame traps (into 2A/5B for example) or for tick throws. Its hurtbox also retracts a good bit after the active frames, making it even more safe. At only 20 frames of total duration, there's an argument to be made for this button being just as good as (or even better than) 5B for poking / preemptive button pressing

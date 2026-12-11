@@ -1,0 +1,193 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: jB
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: 5028dc1f2437d59429ad9c110ddfa3d7, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 119
+      y: 132
+      w: 51
+      h: 33
+    - x: 90
+      y: 167
+      w: 69
+      h: 41
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f068123e251563a4a89aa1bd8d211887, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 120
+      y: 118
+      w: 52
+      h: 35
+    - x: 98
+      y: 155
+      w: 57
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d9608a8d37bc89d458c35dcc4d1c48f0, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 103
+      y: 104
+      w: 81
+      h: 44
+    - x: 100
+      y: 150
+      w: 52
+      h: 56
+    hitboxes:
+    - x: 153
+      y: 100
+      w: 36
+      h: 44
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 0c2b6f557f2554f46806bf5fc33e7d74, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 85
+      y: 118
+      w: 84
+      h: 39
+    - x: 85
+      y: 159
+      w: 65
+      h: 49
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f80c300e71f121b46acebd4a752f3dc4, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 86
+      y: 119
+      w: 83
+      h: 38
+    - x: 86
+      y: 159
+      w: 64
+      h: 48
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 376fcd997f07899458a1542998e6e3c0, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 91
+      y: 130
+      w: 82
+      h: 33
+    - x: 120
+      y: 165
+      w: 30
+      h: 41
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 347e9f75935e43348a821142c5405f6d, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 103
+      y: 135
+      w: 49
+      h: 29
+    - x: 120
+      y: 166
+      w: 50
+      h: 36
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f6c7c4edaaec94442a0aee99e9829962, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 107
+      y: 126
+      w: 50
+      h: 38
+    - x: 120
+      y: 166
+      w: 33
+      h: 49
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: j.B
+  button: 2
+  stance: 2
+  commandDir: 0
+  isThrow: 0
+  hits:
+  - damage: 700
+    guard: 2
+    airGuardable: 1
+    hitstop: 9
+    hitstun: 19
+    blockstun: 15
+    pushback: 5.5
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 0.9
+  chainLevel: 2
+  normalCancel: 1
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 1
+  specialCancel: 1
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 1
+  landingRecovery: 0
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 7
+  wikiActive: 4
+  wikiRecovery: Until Landing+0
+  wikiAdvantage: '-'
+  wikiCancel: N, SP, EX, (J)
+  wikiGuard: HA
+  notes: Another air-to-air button. It has more range than j.A, but is harder to confirm on reaction. It also has a lower hitbox than j.A, making it a better air-to-air against opponents that are underneath Aoko. The lower hitbox also makes it useful in IAD pressure.

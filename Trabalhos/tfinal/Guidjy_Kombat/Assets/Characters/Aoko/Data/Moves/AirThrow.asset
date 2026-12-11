@@ -1,0 +1,206 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: AirThrow
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: 041253a2ac50b64478fe954f91ca9fe6, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 94
+      y: 125
+      w: 83
+      h: 37
+    - x: 69
+      y: 164
+      w: 110
+      h: 47
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: cdda7ebe8e1f3ae47b097fc03b14c128, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 97
+      y: 125
+      w: 81
+      h: 38
+    - x: 78
+      y: 165
+      w: 98
+      h: 47
+    hitboxes: []
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 7bdf85afd135942439e4a39f70e93a59, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 98
+      y: 121
+      w: 78
+      h: 40
+    - x: 84
+      y: 163
+      w: 92
+      h: 50
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: a8f18d0270c8053488accedefdbb3b53, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 108
+      y: 134
+      w: 58
+      h: 34
+    - x: 104
+      y: 170
+      w: 49
+      h: 43
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: e259cda21bf32954ba0747ddce51629a, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 114
+      y: 132
+      w: 42
+      h: 35
+    - x: 119
+      y: 169
+      w: 41
+      h: 44
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9cb896acdd2b44a49b179d08a9914633, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 113
+      y: 131
+      w: 38
+      h: 35
+    - x: 120
+      y: 168
+      w: 41
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: b1d3f0b40b7c2a340b111da62f97ae6a, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 113
+      y: 131
+      w: 36
+      h: 35
+    - x: 121
+      y: 168
+      w: 41
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d97775e544b85b840800740084f6c1df, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 114
+      y: 131
+      w: 40
+      h: 33
+    - x: 114
+      y: 166
+      w: 26
+      h: 41
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 13262de6e2c672b45a63c10f66b68fe7, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 108
+      y: 124
+      w: 50
+      h: 41
+    - x: 120
+      y: 167
+      w: 28
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: AirThrow
+  button: 4
+  stance: 2
+  commandDir: 0
+  isThrow: 1
+  hits:
+  - damage: 1600
+    guard: 3
+    airGuardable: 0
+    hitstop: 12
+    hitstun: 22
+    blockstun: 18
+    pushback: 6.5
+    launch: {x: 0.5, y: -6}
+    knockdown: 1
+    proration: 0.3
+  chainLevel: 3
+  normalCancel: 0
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 0
+  specialCancel: 0
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 1
+  landingRecovery: 12
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 2
+  wikiActive: 1
+  wikiRecovery: Until Landing+12
+  wikiAdvantage: '-'
+  wikiCancel: (Any if Raw)
+  wikiGuard: U
+  notes: Aoko smacks her opponent to the ground. Ground bounces and pulls you toward the opponent when done raw, causes an untechable knockdown and pulls you away as a combo ender, leaving you with a bit of advantage.

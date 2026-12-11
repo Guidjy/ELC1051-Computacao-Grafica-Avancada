@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e045755570126c542959c026e21bf3e5, type: 3}
+  m_Name: PreJump
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.FrameSequence
+  frames:
+  - sprite: {fileID: 21300000, guid: 5a830f4ec3d22a34f8020062f9d92eab, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 114
+      y: 158
+      w: 35
+      h: 26
+    - x: 117
+      y: 186
+      w: 32
+      h: 34
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: bfa7daaed0d1d2e4d993ce88eb05d591, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 114
+      y: 162
+      w: 37
+      h: 25
+    - x: 119
+      y: 189
+      w: 33
+      h: 31
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0

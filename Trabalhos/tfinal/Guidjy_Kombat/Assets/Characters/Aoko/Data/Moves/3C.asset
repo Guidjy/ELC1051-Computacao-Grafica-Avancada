@@ -1,0 +1,251 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: 3C
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: 9a774d3d58aa6e24b88116460cbd4fab, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 125
+      y: 143
+      w: 29
+      h: 32
+    - x: 122
+      y: 177
+      w: 27
+      h: 41
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 1
+    velocityX: 2
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 0264a41da4bb4464cb407e6d82158d04, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 143
+      y: 154
+      w: 33
+      h: 27
+    - x: 128
+      y: 183
+      w: 60
+      h: 34
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 1
+    velocityX: 2
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 89c0ba976d59a93408ac8e1c4bdc1a83, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 144
+      y: 152
+      w: 33
+      h: 28
+    - x: 128
+      y: 182
+      w: 62
+      h: 35
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 1
+    velocityX: 2
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d5123cfbf4511c8458bf25e23a4bc289, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 153
+      y: 134
+      w: 43
+      h: 36
+    - x: 133
+      y: 172
+      w: 56
+      h: 46
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 1
+    velocityX: 2
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: cb4100deeeef75b4f95b0d6d0376046e, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 160
+      y: 102
+      w: 33
+      h: 51
+    - x: 138
+      y: 155
+      w: 54
+      h: 63
+    hitboxes:
+    - x: 162
+      y: 98
+      w: 36
+      h: 124
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 207671dc7b9fea843abe490b2eef7c07, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 160
+      y: 100
+      w: 24
+      h: 52
+    - x: 143
+      y: 154
+      w: 47
+      h: 64
+    hitboxes:
+    - x: 159
+      y: 96
+      w: 36
+      h: 126
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 0064ef45e58e7e049a3c606e93997cc8, type: 3}
+    ticks: 5
+    hurtboxes:
+    - x: 161
+      y: 99
+      w: 23
+      h: 52
+    - x: 144
+      y: 153
+      w: 46
+      h: 65
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: b2f651b8781509b4381d8b1b02c417bd, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 161
+      y: 99
+      w: 22
+      h: 52
+    - x: 145
+      y: 153
+      w: 45
+      h: 65
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: acbb21077ea4fb844b30ef440e4556de, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 140
+      y: 128
+      w: 33
+      h: 39
+    - x: 138
+      y: 169
+      w: 33
+      h: 49
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 4fb52e9942cb4dc4da872e9dc75034e5, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 122
+      y: 127
+      w: 23
+      h: 40
+    - x: 125
+      y: 169
+      w: 19
+      h: 50
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 42fc25e1f6dfcc049b53958889811269, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 120
+      y: 125
+      w: 19
+      h: 41
+    - x: 123
+      y: 168
+      w: 20
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: 3C
+  button: 4
+  stance: 1
+  commandDir: 3
+  isThrow: 0
+  hits:
+  - damage: 800
+    guard: 0
+    airGuardable: 0
+    hitstop: 11
+    hitstun: 22
+    blockstun: 18
+    pushback: 6.5
+    launch: {x: 1.5, y: 9}
+    knockdown: 0
+    proration: 0.65
+  chainLevel: 3
+  normalCancel: 0
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 1
+  specialCancel: 1
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 0
+  landingRecovery: -1
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 10
+  wikiActive: 3
+  wikiRecovery: 21
+  wikiAdvantage: -6
+  wikiCancel: SP, EX, (J)
+  wikiGuard: LH
+  notes: 'Aoko''s launcher, and one of her few anti-air options. Moves her forward a small distance, and the pushback on block makes it safe, even if you lose your turn. Also has a clash hitbox near the top. Has some use in air-unblockable setups, as its taller hitbox can hit higher opponents than 5B. This move is more for catching people trying to escape by jumping than anti-air.
+
+
+    Can hit OR clash but not b'

@@ -151,6 +151,15 @@ namespace Characters.InputHandling
         public void ClearPending() => pending.Clear();
 
         /// <summary>
+        /// Drops every pending command made by the button press in <paramref name="match"/> (e.g. the plain
+        /// normal that was detected alongside a 236 motion), so one press can't start two attacks.
+        /// </summary>
+        public void ConsumePress(CommandMatch match)
+        {
+            pending.RemoveAll(m => m.Tick == match.Tick && m.Button == match.Button);
+        }
+
+        /// <summary>
         /// True if the lever entered an up direction (7/8/9) within the last <paramref name="withinTicks"/>
         /// ticks and that entry hasn't been consumed yet. Used for buffered jumps and double jumps.
         /// </summary>

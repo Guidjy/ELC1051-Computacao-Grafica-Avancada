@@ -16,6 +16,8 @@ GameObject:
   - component: {fileID: 8416032751934410101}
   - component: {fileID: 8416032751934410102}
   - component: {fileID: 8416032751934410103}
+  - component: {fileID: 3914243506223558381}
+  - component: {fileID: 5411810632585112610}
   m_Layer: 0
   m_Name: Aoko
   m_TagString: Untagged
@@ -137,11 +139,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb71943ad4485b44d98e2e0ea67c421a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Characters.Movement.FighterController
+  character: {fileID: 11400000, guid: d490223ad8a56e647b44c93fbf482f11, type: 2}
   profile: {fileID: 11400000, guid: b1e382c59894441ba94774441f7b2218, type: 2}
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
   spriteFacesLeft: 0
+  proximityGuardRange: 3
+  attackFrictionTicks: 10
+  pushbackDecay: 0.4
+  defaultAirLaunch: {x: 1.5, y: 4.5}
+  knockdownPop: {x: 1, y: 3}
+  juggleGravityPerHit: 0.06
+  counterHitBonusStun: 8
+  wallMargin: 0.35
 --- !u!136 &2185791789463472507
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -209,3 +220,30 @@ MonoBehaviour:
   maxRows: 16
   commandRows: 4
   fontSize: 14
+--- !u!114 &3914243506223558381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6938253470464175146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f961a6f154c9284c95e6684d185e6fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.SpriteAnimator
+  spriteRenderer: {fileID: 0}
+--- !u!114 &5411810632585112610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6938253470464175146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75af8c2e2ac8acb4595e394ff8d0649b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.FighterHealth
+  max: 11400
+  trainingRefill: 1

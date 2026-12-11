@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dd424d3751df474e823cee5b98d186c, type: 3}
+  m_Name: AokoData
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.CharacterData
+  displayName: Aoko
+  movement: {fileID: 11400000, guid: b1e382c59894441ba94774441f7b2218, type: 2}
+  maxHealth: 11400
+  throwRange: 1.3
+  knockdownTicks: 30
+  animations:
+    idle: {fileID: 11400000, guid: fb18a3137411ed14394f308cbb5b107d, type: 2}
+    walkForward: {fileID: 11400000, guid: 53d6624446ef96244a96553e23af31ec, type: 2}
+    walkBack: {fileID: 11400000, guid: df49b8018febc9948abac97902dad29f, type: 2}
+    crouchDown: {fileID: 11400000, guid: 718a599d032f65249acc623930ef1f0d, type: 2}
+    crouch: {fileID: 11400000, guid: e6b3176a2301a254ea741595d5c0d745, type: 2}
+    standUp: {fileID: 11400000, guid: 06270f9fa3b829d4fb3883bfea53145b, type: 2}
+    preJump: {fileID: 11400000, guid: 42b2b090089cd8b42a451f87b6564a90, type: 2}
+    jumpRise: {fileID: 11400000, guid: dcfd19e95f2485140a8c6a9b9a552d1f, type: 2}
+    jumpFall: {fileID: 11400000, guid: e3c035e6bf2a57b4ea8b2bc56c2697b3, type: 2}
+    airJump: {fileID: 11400000, guid: 9034e2accb88e694d83392152d376065, type: 2}
+    landing: {fileID: 11400000, guid: 720ba7810cde4444b817ab5e26c74b02, type: 2}
+    run: {fileID: 11400000, guid: 1eaea93fbd88cc540ac49e14aabd881b, type: 2}
+    runBrake: {fileID: 11400000, guid: eec9852905d6e224bb11139dd98e5adb, type: 2}
+    backdash: {fileID: 11400000, guid: 934ec0139682fb94ab41fc9ac0af686f, type: 2}
+    airDashForward: {fileID: 11400000, guid: 523afda75bfd9234a8d76f70ecf3cf23, type: 2}
+    airDashBack: {fileID: 11400000, guid: 524a5c7c3d4e574459e500781678d123, type: 2}
+    guardStand: {fileID: 11400000, guid: 5cbc33df31317fd4e89e153dacff2e39, type: 2}
+    guardCrouch: {fileID: 11400000, guid: 317f30750a60c7c488e14882e6ffad65, type: 2}
+    guardAir: {fileID: 11400000, guid: b2f1f750cee6c9a42a14eefca2414d9a, type: 2}
+    hitHigh: {fileID: 11400000, guid: 7bb37bca28e32974f83eb419f0850333, type: 2}
+    hitLow: {fileID: 11400000, guid: bfaa2ad72dc4bae4d86e810daf8ac6ad, type: 2}
+    hitCrouch: {fileID: 11400000, guid: ba14f7f8ed1841f43a44ba5239877cf7, type: 2}
+    airHit: {fileID: 11400000, guid: 96d2cfe80ab5c1e4386667aa218d3ddb, type: 2}
+    knockdown: {fileID: 11400000, guid: 5f0858de864bd1940aecc66828ecc2b5, type: 2}
+    wakeup: {fileID: 11400000, guid: dea537b589ee5e445b38f3baf14c643c, type: 2}
+  moves:
+  - {fileID: 11400000, guid: 5d873c4468070b945b71f896daa2de63, type: 2}
+  - {fileID: 11400000, guid: 76276edead9800f4f994d9622009a226, type: 2}
+  - {fileID: 11400000, guid: 275f1f6efd5fa1545a69906fa9f706d8, type: 2}
+  - {fileID: 11400000, guid: 0bee387067b52b5459ae0e9259c91f40, type: 2}
+  - {fileID: 11400000, guid: be92a3ecc4e85534593041ccc9b85dc2, type: 2}
+  - {fileID: 11400000, guid: a779ea145b844bb4a8dd78d3fd276ae1, type: 2}
+  - {fileID: 11400000, guid: 50e278512bf66b143a81d46be7116d7f, type: 2}
+  - {fileID: 11400000, guid: 0d171709ed697764bb4101a213f21e5d, type: 2}
+  - {fileID: 11400000, guid: 6876e22e469b128438dd13ecef5487f9, type: 2}
+  - {fileID: 11400000, guid: 94f3c93820d487e42a57bddb44eeb904, type: 2}
+  - {fileID: 11400000, guid: 9f387711fd94a9e4aa3ad92e9c9c27fb, type: 2}
+  - {fileID: 11400000, guid: 8b3408a9ab70dfd43a77fb67593e3bf6, type: 2}
+  - {fileID: 11400000, guid: a16128755a78aa844bd4ef253d4b7270, type: 2}
+  - {fileID: 11400000, guid: 8a9a398d8d23bcd46a6514889705db2e, type: 2}

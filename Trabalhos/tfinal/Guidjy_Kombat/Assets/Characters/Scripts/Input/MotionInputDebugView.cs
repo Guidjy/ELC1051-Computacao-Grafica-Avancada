@@ -63,7 +63,7 @@ namespace Characters.InputHandling
 
             const float width = 260f;
             float x = slot == 1 ? Screen.width - width - 10f : 10f;
-            GUI.Label(new Rect(x, 10f, width, Screen.height - 20f), text.ToString(), style);
+            GUI.Label(new Rect(x, 70f, width, Screen.height - 80f), text.ToString(), style);
         }
 
         /// <summary>Groups the history into runs of identical (direction, held buttons), newest first.</summary>

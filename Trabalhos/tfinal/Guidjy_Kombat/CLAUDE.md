@@ -13,12 +13,14 @@ There is no build script, lint setup, or test assembly; building and play-testin
 ### Fighters (`Assets/Characters/`)
 Melty Blood style controls: 8-way lever, Light/Medium/Heavy, and Dash (ground run, back dash, air dash). Everything runs at a **60 Hz fixed timestep** (`ProjectSettings/TimeManager.asset`), and all windows and durations are counted in ticks. `PlayerJoinManager` switches the Input System to `ProcessEventsInFixedUpdate` at startup, so `WasPressedThisFrame` is exact per tick. Don't read fighter input in `Update`.
 
-Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` → `MotionInput.Tick(frame, facingRight)` → state machine pulls commands with `TryConsume` → write `rigidBody.linearVelocity`. Input is pushed in and commands are pulled out; a command that isn't consumed stays pending for `bufferTicks` (the input buffer).
+Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` → `MotionInput.Tick(frame, facingRight)` (runs even during hitstop, so inputs buffer for cancels) → `SpriteAnimator.Tick()` → state machine pulls commands with `TryConsume` → write `rigidBody.linearVelocity` → pick the state's animation. `CombatSystem` (execution order 100) then runs hit detection for the tick. Input is pushed in and commands are pulled out; a command that isn't consumed stays pending for `bufferTicks` (the input buffer).
 
 - `Scripts/FighterController.cs` (namespace `Characters.Movement`; renamed from `CharacterController`, keeping its GUID): drives a **3D `Rigidbody` + `Collider` with a `SpriteRenderer`**.
-  - States are in `CharacterStates.cs` (`MovementState`): Idle, Walk, Crouch, PreJump, Airborne, Run, RunBrake, Backdash, AirDash, Landing.
+  - States are in `CharacterStates.cs` (`FighterState`): Idle, Walk, Crouch, PreJump, Airborne, Run, RunBrake, Backdash, AirDash, Landing, plus Attack, Guard (proximity guard), Blockstun, Hitstun, AirHitstun (no air tech; lands into Knockdown), Knockdown and Wakeup (invulnerable).
+  - Takes a `CharacterData` (its `MovementProfile` replaces the controller's own `profile`, which is only a fallback). Requires `SpriteAnimator` and `FighterHealth`.
+  - Hitstop freezes the fighter and stores the velocity to resume with. Pushback is a separate decaying velocity added on top; a cornered defender passes it to the attacker. X is clamped to `FightingStageCamera.FightLineLeft/Right`.
   - Gravity is applied by the script (Rigidbody `useGravity` is off), so the global `-14` in `DynamicsManager.asset` doesn't affect fighters.
-  - Facing only updates while grounded and actionable (Idle/Walk/Crouch/Landing).
+  - Facing only updates while grounded and actionable (Idle/Walk/Crouch/Landing/Guard).
   - The opponent is found in `Start`, so exactly **two** fighters must be in the scene.
   - All lever reads are relative to facing (6 = forward).
 - `Scripts/MovementProfile.cs`: a per-character ScriptableObject holding speeds, tick durations, gravity, and the air jump/air dash counts (e.g. `Aoko/AokoMovement.asset`).
@@ -37,7 +39,26 @@ Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` 
   - `Gamepad`: stick or d-pad; West/North/East = L/M/H, South or RB = Dash.
   - The asset is also the project-wide actions; that copy isn't used for gameplay.
 - Each character gets its own folder (e.g. `Aoko/` with `Prefabs/` and `Assets/Sprites/`). Shared physics materials live in `Characters/Assets/`.
-- In `TohnoMansion.unity`, the second fighter's `FighterController` is disabled by a scene override (a leftover from when both fighters shared input).
+- Both fighters in `TohnoMansion.unity` are enabled; an unjoined fighter is a standing training dummy.
+
+### Combat and animation (`Assets/Characters/Scripts/Combat/`, namespace `Characters.Combat`)
+- Data model (ScriptableObjects):
+  - `FrameSequence`: frames of `{sprite, ticks, hurtboxes, hitboxes, hitIndex, velocity, invuln}`; used for movement and reaction animations.
+  - `MoveData : FrameSequence`: a normal or throw. Holds input (`button`, `stance`, `commandDir`, `isThrow`), `hits` (`HitData`: damage, guard Mid/Low/High/Unblockable, hitstop, hitstun, blockstun, pushback, launch, knockdown, proration), cancel rules, charge version and air landing rules, plus the wiki's frame data strings for reference.
+  - `CharacterData`: movement profile, health, throw range, an `AnimationSet` (one sequence per state) and the move list. Aoko's is `Aoko/Data/AokoData.asset`.
+- Box convention (`Box`, `BoxSpace`): sprite-canvas pixels as in the PNG (x right, y down, top-left origin), authored facing right and mirrored around the canvas centre (the sprite pivot) when facing left. Aoko's canvas is 256×256 at 100 PPU and prefab scale 2, so 1 px = 0.02 units.
+- Tick convention: a sequence's start tick is its tick 0, i.e. the wiki's frame 1. A move's startup frames sum to (wiki first active − 1) ticks; blockstun = active + recovery + wiki advantage; hitstun = blockstun + 4.
+- `MoveSelector`: air → j.X; a matching `commandDir` (3C, 4C) → that move; lever down → 2X; else 5X. C with 4/6 close to a throwable opponent → throw. Specials aren't implemented; their motions come out as the normal for the final direction.
+- Cancels: once the move made contact (or from its first active frame if `whiffCancel`), into a normal of the same air/ground family with `chainLevel` ≥ current and not used yet in the chain; `selfChain` moves chain into each other; `jumpCancelOnHit` allows a jump or air jump on hit. Holding the button past `chargeHoldTicks` swaps to `chargedVersion` at the same tick (4C → 4[C]).
+- `CombatSystem`: created automatically after scene load (with a `BoxDebugView`). Plain AABB tests of the attacker's hitboxes against the defender's hurtboxes, both directions computed before either is applied (trades). Guard: lever back in a guardable state; Low needs crouching, High needs standing, air guard only if `airGuardable`. Counter hit if the defender is in Attack. Damage scaling = combo proration × max(0.3, 1 − 0.08 × hits).
+- `FighterHealth`: refills when a combo ends while `trainingRefill` is on (the default).
+- `BoxDebugView`: F1 toggles boxes (green hurt, red hit, yellow throw range); F2 toggles the HUD (health, state, move + frame, combo).
+
+### Character data pipeline
+- `Tools/wiki_moves.py <saved wiki html> Tools/out/aoko_moves.json`: parses the locally saved Mizuumi page (kept in `Reference/`, git-ignored).
+- `Tools/build_aoko_spec.py`: the sprite mapping (which `aokGGFF` frames each animation/normal uses) plus the wiki frame data → `Aoko/Data/aoko_spec.json`. Boxes are generated from sprite alpha: two hurtboxes (upper/lower body, hair excluded by colour), and on active frames a hitbox around the limb tip that sticks out past a reference pose. Run with `python -I`.
+- `Tools > Guidjy Kombat > Import Aoko Data` (`Scripts/Editor/AokoDataImporter.cs`): reimports the sprite folder as single centre-pivot sprites (except `aok0000`), writes `Aoko/Data/Animations/*.asset`, `Aoko/Data/Moves/*.asset` and `AokoData.asset`, and wires the prefab. Assets with `handEdited` set are skipped.
+- `Tools > Guidjy Kombat > Box Editor` (`Scripts/Editor/FrameSequenceEditorWindow.cs`): edit boxes, ticks and frame flags; edits set `handEdited`.
 
 ### Stage (`Assets/Stages/TohnoMansion/`). See its `README.md`
 - The stage is an FBX with **PS2-style lighting baked into vertex colours** and rendered by the custom unlit shaders `PS2Stage/VertexLit` and `PS2Stage/Glow` (`Assets/Shaders/`). It does not use realtime lights, so characters must be lit separately.

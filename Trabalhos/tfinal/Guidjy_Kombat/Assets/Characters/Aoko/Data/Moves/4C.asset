@@ -1,0 +1,231 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: 4C
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: e0f83d4b7cda9b949b73c6282da2024f, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 120
+      y: 134
+      w: 27
+      h: 36
+    - x: 128
+      y: 172
+      w: 39
+      h: 46
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 57c058b4d42aa084ba952724294b477e, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 114
+      y: 132
+      w: 32
+      h: 37
+    - x: 115
+      y: 171
+      w: 28
+      h: 47
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: fab0f35a5da0c094a8efb04e1615fab9, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 113
+      y: 132
+      w: 35
+      h: 37
+    - x: 112
+      y: 171
+      w: 32
+      h: 47
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: c1b31b835d7ce574597fa0a5ebd5af84, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 122
+      y: 132
+      w: 51
+      h: 37
+    - x: 117
+      y: 171
+      w: 55
+      h: 47
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 49ceac3db22271842850da4ee45e7246, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 112
+      y: 134
+      w: 91
+      h: 36
+    - x: 126
+      y: 172
+      w: 29
+      h: 46
+    hitboxes:
+    - x: 172
+      y: 152
+      w: 36
+      h: 17
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 625134438201bb54cb08e9c3e7e416bc, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 110
+      y: 135
+      w: 92
+      h: 36
+    - x: 126
+      y: 173
+      w: 29
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 8d1a6baa94ecd3345b8bbc99bfadc57c, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 109
+      y: 134
+      w: 93
+      h: 36
+    - x: 126
+      y: 172
+      w: 32
+      h: 46
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 7635dc5fd1610d34383e1ac4cacc496a, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 116
+      y: 127
+      w: 36
+      h: 39
+    - x: 117
+      y: 168
+      w: 49
+      h: 50
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 2e5398e02001eed4db34026ff8c14106, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 120
+      y: 126
+      w: 24
+      h: 40
+    - x: 120
+      y: 168
+      w: 28
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 94dae601fed5e854db84c24a789944e5, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 119
+      y: 124
+      w: 19
+      h: 41
+    - x: 122
+      y: 167
+      w: 19
+      h: 52
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: 4C
+  button: 4
+  stance: 0
+  commandDir: 4
+  isThrow: 0
+  hits:
+  - damage: 1000
+    guard: 0
+    airGuardable: 0
+    hitstop: 11
+    hitstun: 19
+    blockstun: 15
+    pushback: 6.5
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 0.7
+  chainLevel: 3
+  normalCancel: 0
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 0
+  specialCancel: 1
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 0
+  landingRecovery: -1
+  chargedVersion: {fileID: 11400000, guid: 6876e22e469b128438dd13ecef5487f9, type: 2}
+  chargeHoldTicks: 10
+  wikiFirstActive: 15 ~ 28
+  wikiActive: 1
+  wikiRecovery: 19
+  wikiAdvantage: -5 (vs Stand.), -2 (vs. Crouch)
+  wikiCancel: SP, EX
+  wikiGuard: LH
+  notes: 'Aoko does an axe kick that hits mid. Generally used in combos to set up orb okizeme, or to fake a high mix-up by cancelling into 63214A.
+
+    ---
+
+    A charged version of 4C that becomes an overhead. Relatively slow for an overhead, but can be used alongside 63214A and partially charged 4C to set up ambiguous high/low pressure. For 100 meter you can cancel into 63214C to start a more damaging combo.'

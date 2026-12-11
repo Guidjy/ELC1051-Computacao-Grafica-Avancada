@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e045755570126c542959c026e21bf3e5, type: 3}
+  m_Name: AirJump
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.FrameSequence
+  frames:
+  - sprite: {fileID: 21300000, guid: dd06e16e552763e4e84e63efc17598ba, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 123
+      y: 139
+      w: 36
+      h: 23
+    - x: 123
+      y: 164
+      w: 31
+      h: 30
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f97fbc1a23137b448a43a8dc0c991a92, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 123
+      y: 139
+      w: 37
+      h: 22
+    - x: 125
+      y: 163
+      w: 30
+      h: 29
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: babb3a8e9bcffbf49a33cdc578cdac42, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 118
+      y: 125
+      w: 31
+      h: 36
+    - x: 116
+      y: 163
+      w: 37
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9aebfac803a79094cbf360890a2f9931, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 107
+      y: 121
+      w: 42
+      h: 42
+    - x: 106
+      y: 165
+      w: 46
+      h: 52
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9bff2cdedb6bf9f41adc0e43f3896d11, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 107
+      y: 121
+      w: 42
+      h: 42
+    - x: 106
+      y: 165
+      w: 46
+      h: 52
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: ecfe60a10fc790c47925b139f858eae3, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 107
+      y: 128
+      w: 55
+      h: 39
+    - x: 120
+      y: 169
+      w: 27
+      h: 50
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 7f96a920e88461e4399e2387acf603c7, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 107
+      y: 125
+      w: 53
+      h: 42
+    - x: 120
+      y: 169
+      w: 29
+      h: 52
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0

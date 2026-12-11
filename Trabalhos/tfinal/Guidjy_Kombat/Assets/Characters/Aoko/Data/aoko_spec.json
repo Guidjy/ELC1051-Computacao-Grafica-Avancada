@@ -1,0 +1,7917 @@
+{
+ "displayName": "Aoko",
+ "maxHealth": 11400,
+ "throwRange": 1.3,
+ "knockdownTicks": 30,
+ "animations": [
+  {
+   "name": "Idle",
+   "slot": "idle",
+   "loop": true,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok0000",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0001",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0002",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 22,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0003",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0004",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0005",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0006",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 167,
+       "w": 20,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0007",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 167,
+       "w": 20,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0008",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 167,
+       "w": 20,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0009",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 167,
+       "w": 20,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0010",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0011",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0012",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0013",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0014",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0015",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 167,
+       "w": 21,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "WalkForward",
+   "slot": "walkForward",
+   "loop": true,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2600",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 115,
+       "y": 125,
+       "w": 24,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 168,
+       "w": 20,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2601",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 127,
+       "w": 32,
+       "h": 40
+      },
+      {
+       "x": 119,
+       "y": 169,
+       "w": 18,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2602",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 128,
+       "w": 35,
+       "h": 39
+      },
+      {
+       "x": 118,
+       "y": 169,
+       "w": 18,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2603",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 130,
+       "w": 35,
+       "h": 39
+      },
+      {
+       "x": 116,
+       "y": 171,
+       "w": 19,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2604",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 131,
+       "w": 35,
+       "h": 38
+      },
+      {
+       "x": 106,
+       "y": 171,
+       "w": 35,
+       "h": 48
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2605",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 133,
+       "w": 35,
+       "h": 37
+      },
+      {
+       "x": 99,
+       "y": 172,
+       "w": 49,
+       "h": 46
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2606",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 135,
+       "w": 35,
+       "h": 35
+      },
+      {
+       "x": 96,
+       "y": 172,
+       "w": 60,
+       "h": 44
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2607",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 134,
+       "w": 35,
+       "h": 36
+      },
+      {
+       "x": 100,
+       "y": 172,
+       "w": 55,
+       "h": 46
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2608",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 132,
+       "w": 35,
+       "h": 38
+      },
+      {
+       "x": 106,
+       "y": 172,
+       "w": 39,
+       "h": 48
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2609",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 131,
+       "w": 35,
+       "h": 39
+      },
+      {
+       "x": 114,
+       "y": 172,
+       "w": 25,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "WalkBack",
+   "slot": "walkBack",
+   "loop": true,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2700",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 124,
+       "w": 27,
+       "h": 41
+      },
+      {
+       "x": 118,
+       "y": 167,
+       "w": 23,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2701",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 106,
+       "y": 125,
+       "w": 34,
+       "h": 41
+      },
+      {
+       "x": 117,
+       "y": 168,
+       "w": 22,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2702",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 126,
+       "w": 34,
+       "h": 41
+      },
+      {
+       "x": 112,
+       "y": 169,
+       "w": 25,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2703",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 127,
+       "w": 34,
+       "h": 40
+      },
+      {
+       "x": 104,
+       "y": 169,
+       "w": 39,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2704",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 130,
+       "w": 34,
+       "h": 38
+      },
+      {
+       "x": 98,
+       "y": 170,
+       "w": 55,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2705",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 130,
+       "w": 34,
+       "h": 37
+      },
+      {
+       "x": 94,
+       "y": 169,
+       "w": 60,
+       "h": 46
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2706",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 127,
+       "w": 34,
+       "h": 39
+      },
+      {
+       "x": 97,
+       "y": 168,
+       "w": 49,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2707",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 125,
+       "w": 34,
+       "h": 40
+      },
+      {
+       "x": 104,
+       "y": 167,
+       "w": 35,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2708",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 126,
+       "w": 34,
+       "h": 41
+      },
+      {
+       "x": 114,
+       "y": 169,
+       "w": 19,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2709",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 124,
+       "w": 34,
+       "h": 40
+      },
+      {
+       "x": 116,
+       "y": 166,
+       "w": 17,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "CrouchDown",
+   "slot": "crouchDown",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1900",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 160,
+       "w": 28,
+       "h": 25
+      },
+      {
+       "x": 114,
+       "y": 187,
+       "w": 35,
+       "h": 32
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1901",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 169,
+       "w": 29,
+       "h": 22
+      },
+      {
+       "x": 116,
+       "y": 193,
+       "w": 33,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1902",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 169,
+       "w": 35,
+       "h": 22
+      },
+      {
+       "x": 117,
+       "y": 193,
+       "w": 32,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "Crouch",
+   "slot": "crouch",
+   "loop": true,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok0400",
+     "ticks": 8,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 171,
+       "w": 32,
+       "h": 21
+      },
+      {
+       "x": 116,
+       "y": 194,
+       "w": 32,
+       "h": 27
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0401",
+     "ticks": 8,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 172,
+       "w": 31,
+       "h": 20
+      },
+      {
+       "x": 115,
+       "y": 194,
+       "w": 33,
+       "h": 27
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0402",
+     "ticks": 8,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 172,
+       "w": 46,
+       "h": 20
+      },
+      {
+       "x": 115,
+       "y": 194,
+       "w": 33,
+       "h": 27
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0403",
+     "ticks": 8,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 171,
+       "w": 49,
+       "h": 21
+      },
+      {
+       "x": 114,
+       "y": 194,
+       "w": 33,
+       "h": 27
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0404",
+     "ticks": 8,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 170,
+       "w": 39,
+       "h": 21
+      },
+      {
+       "x": 116,
+       "y": 193,
+       "w": 36,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "StandUp",
+   "slot": "standUp",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1902",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 169,
+       "w": 35,
+       "h": 22
+      },
+      {
+       "x": 117,
+       "y": 193,
+       "w": 32,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1901",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 169,
+       "w": 29,
+       "h": 22
+      },
+      {
+       "x": 116,
+       "y": 193,
+       "w": 33,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1900",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 160,
+       "w": 28,
+       "h": 25
+      },
+      {
+       "x": 114,
+       "y": 187,
+       "w": 35,
+       "h": 32
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "PreJump",
+   "slot": "preJump",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1701",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 158,
+       "w": 35,
+       "h": 26
+      },
+      {
+       "x": 117,
+       "y": 186,
+       "w": 32,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1702",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 162,
+       "w": 37,
+       "h": 25
+      },
+      {
+       "x": 119,
+       "y": 189,
+       "w": 33,
+       "h": 31
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "JumpRise",
+   "slot": "jumpRise",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1704",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 123,
+       "w": 28,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 166,
+       "w": 29,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1705",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 115,
+       "w": 28,
+       "h": 44
+      },
+      {
+       "x": 120,
+       "y": 161,
+       "w": 30,
+       "h": 55
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1706",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 115,
+       "w": 27,
+       "h": 44
+      },
+      {
+       "x": 120,
+       "y": 161,
+       "w": 30,
+       "h": 55
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1707",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 115,
+       "w": 28,
+       "h": 44
+      },
+      {
+       "x": 120,
+       "y": 161,
+       "w": 30,
+       "h": 55
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "JumpFall",
+   "slot": "jumpFall",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1708",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 119,
+       "w": 41,
+       "h": 43
+      },
+      {
+       "x": 120,
+       "y": 164,
+       "w": 36,
+       "h": 53
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1709",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 124,
+       "w": 49,
+       "h": 41
+      },
+      {
+       "x": 127,
+       "y": 167,
+       "w": 24,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1710",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 107,
+       "y": 124,
+       "w": 52,
+       "h": 42
+      },
+      {
+       "x": 123,
+       "y": 168,
+       "w": 28,
+       "h": 53
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1711",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 106,
+       "y": 120,
+       "w": 54,
+       "h": 44
+      },
+      {
+       "x": 120,
+       "y": 166,
+       "w": 30,
+       "h": 56
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1712",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 106,
+       "y": 120,
+       "w": 54,
+       "h": 44
+      },
+      {
+       "x": 118,
+       "y": 166,
+       "w": 32,
+       "h": 56
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1713",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 106,
+       "y": 120,
+       "w": 54,
+       "h": 44
+      },
+      {
+       "x": 120,
+       "y": 166,
+       "w": 30,
+       "h": 56
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1714",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 107,
+       "y": 140,
+       "w": 56,
+       "h": 35
+      },
+      {
+       "x": 122,
+       "y": 177,
+       "w": 23,
+       "h": 44
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "AirJump",
+   "slot": "airJump",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok8100",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 123,
+       "y": 139,
+       "w": 36,
+       "h": 23
+      },
+      {
+       "x": 123,
+       "y": 164,
+       "w": 31,
+       "h": 30
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8101",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 123,
+       "y": 139,
+       "w": 37,
+       "h": 22
+      },
+      {
+       "x": 125,
+       "y": 163,
+       "w": 30,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8102",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 125,
+       "w": 31,
+       "h": 36
+      },
+      {
+       "x": 116,
+       "y": 163,
+       "w": 37,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8103",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 107,
+       "y": 121,
+       "w": 42,
+       "h": 42
+      },
+      {
+       "x": 106,
+       "y": 165,
+       "w": 46,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8104",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 107,
+       "y": 121,
+       "w": 42,
+       "h": 42
+      },
+      {
+       "x": 106,
+       "y": 165,
+       "w": 46,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8105",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 107,
+       "y": 128,
+       "w": 55,
+       "h": 39
+      },
+      {
+       "x": 120,
+       "y": 169,
+       "w": 27,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8106",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 107,
+       "y": 125,
+       "w": 53,
+       "h": 42
+      },
+      {
+       "x": 120,
+       "y": 169,
+       "w": 29,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "Landing",
+   "slot": "landing",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1715",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 106,
+       "y": 154,
+       "w": 45,
+       "h": 28
+      },
+      {
+       "x": 124,
+       "y": 184,
+       "w": 27,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1716",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 167,
+       "w": 35,
+       "h": 22
+      },
+      {
+       "x": 112,
+       "y": 191,
+       "w": 35,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1717",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 116,
+       "y": 169,
+       "w": 27,
+       "h": 21
+      },
+      {
+       "x": 117,
+       "y": 192,
+       "w": 30,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "Run",
+   "slot": "run",
+   "loop": true,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1300",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 117,
+       "y": 164,
+       "w": 59,
+       "h": 23
+      },
+      {
+       "x": 89,
+       "y": 189,
+       "w": 67,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1301",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 117,
+       "y": 165,
+       "w": 58,
+       "h": 22
+      },
+      {
+       "x": 87,
+       "y": 189,
+       "w": 75,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1302",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 166,
+       "w": 59,
+       "h": 23
+      },
+      {
+       "x": 86,
+       "y": 191,
+       "w": 86,
+       "h": 30
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1303",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 165,
+       "w": 45,
+       "h": 24
+      },
+      {
+       "x": 92,
+       "y": 191,
+       "w": 57,
+       "h": 31
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1304",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 126,
+       "y": 160,
+       "w": 41,
+       "h": 26
+      },
+      {
+       "x": 104,
+       "y": 188,
+       "w": 37,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1305",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 155,
+       "w": 49,
+       "h": 28
+      },
+      {
+       "x": 101,
+       "y": 185,
+       "w": 64,
+       "h": 35
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1306",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 154,
+       "w": 55,
+       "h": 28
+      },
+      {
+       "x": 90,
+       "y": 184,
+       "w": 81,
+       "h": 35
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1307",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 154,
+       "w": 53,
+       "h": 29
+      },
+      {
+       "x": 87,
+       "y": 185,
+       "w": 83,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1308",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 154,
+       "w": 52,
+       "h": 29
+      },
+      {
+       "x": 86,
+       "y": 185,
+       "w": 84,
+       "h": 37
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1309",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 158,
+       "w": 46,
+       "h": 27
+      },
+      {
+       "x": 91,
+       "y": 187,
+       "w": 74,
+       "h": 35
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "RunBrake",
+   "slot": "runBrake",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1310",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 124,
+       "y": 159,
+       "w": 43,
+       "h": 27
+      },
+      {
+       "x": 112,
+       "y": 188,
+       "w": 42,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1311",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 125,
+       "y": 161,
+       "w": 48,
+       "h": 25
+      },
+      {
+       "x": 102,
+       "y": 188,
+       "w": 50,
+       "h": 32
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1312",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 149,
+       "w": 35,
+       "h": 31
+      },
+      {
+       "x": 115,
+       "y": 182,
+       "w": 38,
+       "h": 40
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1313",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 101,
+       "y": 147,
+       "w": 47,
+       "h": 30
+      },
+      {
+       "x": 125,
+       "y": 179,
+       "w": 44,
+       "h": 39
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1314",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 101,
+       "y": 147,
+       "w": 49,
+       "h": 30
+      },
+      {
+       "x": 124,
+       "y": 179,
+       "w": 46,
+       "h": 39
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1315",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 136,
+       "w": 27,
+       "h": 35
+      },
+      {
+       "x": 110,
+       "y": 173,
+       "w": 46,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1316",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 115,
+       "y": 129,
+       "w": 21,
+       "h": 38
+      },
+      {
+       "x": 115,
+       "y": 169,
+       "w": 28,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1317",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 125,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 168,
+       "w": 22,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "Backdash",
+   "slot": "backdash",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok1400",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 116,
+       "y": 143,
+       "w": 25,
+       "h": 33
+      },
+      {
+       "x": 112,
+       "y": 178,
+       "w": 32,
+       "h": 42
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1401",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 152,
+       "w": 34,
+       "h": 29
+      },
+      {
+       "x": 105,
+       "y": 183,
+       "w": 41,
+       "h": 37
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1402",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 154,
+       "w": 36,
+       "h": 28
+      },
+      {
+       "x": 104,
+       "y": 184,
+       "w": 45,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1403",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 139,
+       "w": 25,
+       "h": 35
+      },
+      {
+       "x": 116,
+       "y": 176,
+       "w": 30,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1404",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 101,
+       "y": 138,
+       "w": 33,
+       "h": 34
+      },
+      {
+       "x": 115,
+       "y": 174,
+       "w": 42,
+       "h": 44
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1405",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 97,
+       "y": 140,
+       "w": 39,
+       "h": 32
+      },
+      {
+       "x": 114,
+       "y": 174,
+       "w": 48,
+       "h": 40
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1406",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 97,
+       "y": 140,
+       "w": 39,
+       "h": 32
+      },
+      {
+       "x": 114,
+       "y": 174,
+       "w": 48,
+       "h": 40
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1407",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 97,
+       "y": 140,
+       "w": 40,
+       "h": 32
+      },
+      {
+       "x": 115,
+       "y": 174,
+       "w": 47,
+       "h": 40
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1408",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 93,
+       "y": 151,
+       "w": 49,
+       "h": 29
+      },
+      {
+       "x": 105,
+       "y": 182,
+       "w": 55,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1409",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 87,
+       "y": 155,
+       "w": 45,
+       "h": 27
+      },
+      {
+       "x": 104,
+       "y": 184,
+       "w": 55,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1410",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 139,
+       "w": 22,
+       "h": 34
+      },
+      {
+       "x": 109,
+       "y": 175,
+       "w": 41,
+       "h": 43
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1411",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 116,
+       "y": 130,
+       "w": 19,
+       "h": 38
+      },
+      {
+       "x": 117,
+       "y": 170,
+       "w": 22,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok1412",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 126,
+       "w": 17,
+       "h": 40
+      },
+      {
+       "x": 122,
+       "y": 168,
+       "w": 18,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "AirDashForward",
+   "slot": "airDashForward",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok3100",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 136,
+       "w": 42,
+       "h": 24
+      },
+      {
+       "x": 84,
+       "y": 162,
+       "w": 87,
+       "h": 31
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok3101",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 128,
+       "y": 123,
+       "w": 30,
+       "h": 27
+      },
+      {
+       "x": 80,
+       "y": 152,
+       "w": 95,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok3102",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 128,
+       "y": 123,
+       "w": 31,
+       "h": 27
+      },
+      {
+       "x": 80,
+       "y": 152,
+       "w": 95,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok3103",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 129,
+       "w": 52,
+       "h": 36
+      },
+      {
+       "x": 98,
+       "y": 167,
+       "w": 39,
+       "h": 46
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok3104",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 125,
+       "w": 58,
+       "h": 42
+      },
+      {
+       "x": 116,
+       "y": 169,
+       "w": 31,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok3105",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 106,
+       "y": 120,
+       "w": 54,
+       "h": 44
+      },
+      {
+       "x": 120,
+       "y": 166,
+       "w": 30,
+       "h": 56
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "AirDashBack",
+   "slot": "airDashBack",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok8500",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 116,
+       "y": 130,
+       "w": 38,
+       "h": 38
+      },
+      {
+       "x": 108,
+       "y": 170,
+       "w": 35,
+       "h": 48
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8501",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 116,
+       "y": 130,
+       "w": 38,
+       "h": 38
+      },
+      {
+       "x": 108,
+       "y": 170,
+       "w": 39,
+       "h": 48
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8502",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 110,
+       "y": 132,
+       "w": 52,
+       "h": 38
+      },
+      {
+       "x": 117,
+       "y": 172,
+       "w": 24,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8503",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 126,
+       "w": 50,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 169,
+       "w": 27,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "GuardStand",
+   "slot": "guardStand",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok8600",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 87,
+       "y": 123,
+       "w": 43,
+       "h": 42
+      },
+      {
+       "x": 93,
+       "y": 167,
+       "w": 70,
+       "h": 53
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8601",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 94,
+       "y": 130,
+       "w": 46,
+       "h": 39
+      },
+      {
+       "x": 100,
+       "y": 171,
+       "w": 59,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8602",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 101,
+       "y": 127,
+       "w": 38,
+       "h": 40
+      },
+      {
+       "x": 108,
+       "y": 169,
+       "w": 39,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8603",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 115,
+       "y": 125,
+       "w": 25,
+       "h": 41
+      },
+      {
+       "x": 117,
+       "y": 168,
+       "w": 25,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "GuardCrouch",
+   "slot": "guardCrouch",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok8700",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 85,
+       "y": 154,
+       "w": 43,
+       "h": 29
+      },
+      {
+       "x": 85,
+       "y": 185,
+       "w": 66,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8701",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 99,
+       "y": 163,
+       "w": 45,
+       "h": 25
+      },
+      {
+       "x": 99,
+       "y": 190,
+       "w": 52,
+       "h": 31
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8702",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 169,
+       "w": 36,
+       "h": 22
+      },
+      {
+       "x": 116,
+       "y": 193,
+       "w": 34,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok8703",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 170,
+       "w": 37,
+       "h": 21
+      },
+      {
+       "x": 117,
+       "y": 193,
+       "w": 32,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "GuardAir",
+   "slot": "guardAir",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2000",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 105,
+       "y": 126,
+       "w": 45,
+       "h": 36
+      },
+      {
+       "x": 121,
+       "y": 164,
+       "w": 26,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2001",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 105,
+       "y": 126,
+       "w": 46,
+       "h": 36
+      },
+      {
+       "x": 121,
+       "y": 164,
+       "w": 25,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "HitHigh",
+   "slot": "hitHigh",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2100",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 125,
+       "w": 31,
+       "h": 41
+      },
+      {
+       "x": 115,
+       "y": 168,
+       "w": 30,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2101",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 103,
+       "y": 128,
+       "w": 43,
+       "h": 39
+      },
+      {
+       "x": 103,
+       "y": 169,
+       "w": 45,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2102",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 97,
+       "y": 136,
+       "w": 53,
+       "h": 35
+      },
+      {
+       "x": 96,
+       "y": 173,
+       "w": 66,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2103",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 92,
+       "y": 141,
+       "w": 59,
+       "h": 33
+      },
+      {
+       "x": 94,
+       "y": 176,
+       "w": 69,
+       "h": 42
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2104",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 89,
+       "y": 145,
+       "w": 59,
+       "h": 31
+      },
+      {
+       "x": 94,
+       "y": 178,
+       "w": 70,
+       "h": 40
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2105",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 91,
+       "y": 142,
+       "w": 55,
+       "h": 33
+      },
+      {
+       "x": 94,
+       "y": 177,
+       "w": 66,
+       "h": 41
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2106",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 101,
+       "y": 128,
+       "w": 38,
+       "h": 39
+      },
+      {
+       "x": 107,
+       "y": 169,
+       "w": 37,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2107",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 125,
+       "w": 22,
+       "h": 41
+      },
+      {
+       "x": 118,
+       "y": 168,
+       "w": 25,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "HitLow",
+   "slot": "hitLow",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2200",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 149,
+       "w": 30,
+       "h": 30
+      },
+      {
+       "x": 108,
+       "y": 181,
+       "w": 44,
+       "h": 39
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2201",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 155,
+       "w": 38,
+       "h": 27
+      },
+      {
+       "x": 103,
+       "y": 184,
+       "w": 52,
+       "h": 35
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2202",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 155,
+       "w": 40,
+       "h": 27
+      },
+      {
+       "x": 102,
+       "y": 184,
+       "w": 54,
+       "h": 35
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2203",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 157,
+       "w": 41,
+       "h": 26
+      },
+      {
+       "x": 101,
+       "y": 185,
+       "w": 55,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2204",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 116,
+       "y": 152,
+       "w": 37,
+       "h": 29
+      },
+      {
+       "x": 102,
+       "y": 183,
+       "w": 51,
+       "h": 37
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2205",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 117,
+       "y": 138,
+       "w": 24,
+       "h": 35
+      },
+      {
+       "x": 113,
+       "y": 175,
+       "w": 33,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2206",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 130,
+       "w": 17,
+       "h": 38
+      },
+      {
+       "x": 118,
+       "y": 170,
+       "w": 26,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2207",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 125,
+       "w": 18,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 168,
+       "w": 23,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "HitCrouch",
+   "slot": "hitCrouch",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2300",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 167,
+       "w": 38,
+       "h": 23
+      },
+      {
+       "x": 110,
+       "y": 192,
+       "w": 38,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2301",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 101,
+       "y": 167,
+       "w": 47,
+       "h": 23
+      },
+      {
+       "x": 105,
+       "y": 192,
+       "w": 42,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2302",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 100,
+       "y": 168,
+       "w": 47,
+       "h": 22
+      },
+      {
+       "x": 100,
+       "y": 192,
+       "w": 47,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2303",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 100,
+       "y": 169,
+       "w": 47,
+       "h": 22
+      },
+      {
+       "x": 100,
+       "y": 193,
+       "w": 47,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2304",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 98,
+       "y": 168,
+       "w": 43,
+       "h": 22
+      },
+      {
+       "x": 96,
+       "y": 192,
+       "w": 52,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2305",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 168,
+       "w": 39,
+       "h": 22
+      },
+      {
+       "x": 102,
+       "y": 192,
+       "w": 46,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2306",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 168,
+       "w": 37,
+       "h": 22
+      },
+      {
+       "x": 111,
+       "y": 192,
+       "w": 37,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2307",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 169,
+       "w": 36,
+       "h": 22
+      },
+      {
+       "x": 116,
+       "y": 193,
+       "w": 32,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "AirHit",
+   "slot": "airHit",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2407",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 108,
+       "y": 128,
+       "w": 51,
+       "h": 38
+      },
+      {
+       "x": 110,
+       "y": 168,
+       "w": 46,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2408",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 91,
+       "y": 144,
+       "w": 64,
+       "h": 29
+      },
+      {
+       "x": 108,
+       "y": 175,
+       "w": 63,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2409",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 97,
+       "y": 150,
+       "w": 74,
+       "h": 19
+      },
+      {
+       "x": 94,
+       "y": 171,
+       "w": 80,
+       "h": 24
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2410",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 100,
+       "y": 151,
+       "w": 67,
+       "h": 20
+      },
+      {
+       "x": 98,
+       "y": 173,
+       "w": 60,
+       "h": 26
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2411",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 105,
+       "y": 147,
+       "w": 59,
+       "h": 23
+      },
+      {
+       "x": 101,
+       "y": 172,
+       "w": 50,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2412",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 105,
+       "y": 147,
+       "w": 59,
+       "h": 23
+      },
+      {
+       "x": 101,
+       "y": 172,
+       "w": 49,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "Knockdown",
+   "slot": "knockdown",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2413",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 158,
+       "w": 60,
+       "h": 20
+      },
+      {
+       "x": 93,
+       "y": 180,
+       "w": 85,
+       "h": 27
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2414",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 94,
+       "y": 186,
+       "w": 84,
+       "h": 17
+      },
+      {
+       "x": 93,
+       "y": 205,
+       "w": 82,
+       "h": 22
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2415",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 88,
+       "y": 199,
+       "w": 98,
+       "h": 16
+      },
+      {
+       "x": 96,
+       "y": 217,
+       "w": 84,
+       "h": 20
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2416",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 87,
+       "y": 201,
+       "w": 99,
+       "h": 18
+      },
+      {
+       "x": 96,
+       "y": 221,
+       "w": 81,
+       "h": 23
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "Wakeup",
+   "slot": "wakeup",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok2500",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 111,
+       "y": 194,
+       "w": 41,
+       "h": 11
+      },
+      {
+       "x": 76,
+       "y": 207,
+       "w": 86,
+       "h": 14
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2501",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 184,
+       "w": 42,
+       "h": 14
+      },
+      {
+       "x": 99,
+       "y": 200,
+       "w": 60,
+       "h": 19
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2502",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 183,
+       "w": 41,
+       "h": 15
+      },
+      {
+       "x": 101,
+       "y": 200,
+       "w": 57,
+       "h": 19
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2503",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 179,
+       "w": 33,
+       "h": 15
+      },
+      {
+       "x": 107,
+       "y": 196,
+       "w": 50,
+       "h": 20
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2504",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 168,
+       "w": 38,
+       "h": 22
+      },
+      {
+       "x": 104,
+       "y": 192,
+       "w": 48,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2505",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 108,
+       "y": 146,
+       "w": 39,
+       "h": 32
+      },
+      {
+       "x": 111,
+       "y": 180,
+       "w": 28,
+       "h": 40
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok2506",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 127,
+       "w": 18,
+       "h": 40
+      },
+      {
+       "x": 119,
+       "y": 169,
+       "w": 22,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "name": "5A",
+   "displayName": "5A",
+   "button": 1,
+   "stance": 0,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 350,
+     "guard": 0,
+     "airGuardable": false,
+     "hitstop": 7,
+     "hitstun": 16,
+     "blockstun": 12,
+     "pushback": 4.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 0.75
+    }
+   ],
+   "chainLevel": 1,
+   "normalCancel": true,
+   "selfChain": true,
+   "whiffCancel": true,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "5",
+   "wikiActive": "4",
+   "wikiRecovery": "5",
+   "wikiAdvantage": "3",
+   "wikiCancel": "-SE-,-N-,-SP-,-EX-, (J)",
+   "wikiGuard": "LH",
+   "notes": "A very short-ranged knee strike that's only a frame slower than 2A. It's just as plus, but it doesn't have nearly as much range and can be blocked standing. has uses as a VERY situational anti-air.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok4800",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 127,
+       "w": 27,
+       "h": 40
+      },
+      {
+       "x": 111,
+       "y": 169,
+       "w": 25,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4801",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 130,
+       "w": 60,
+       "h": 38
+      },
+      {
+       "x": 129,
+       "y": 170,
+       "w": 52,
+       "h": 49
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 150,
+       "y": 148,
+       "w": 36,
+       "h": 40
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4802",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 130,
+       "w": 61,
+       "h": 38
+      },
+      {
+       "x": 129,
+       "y": 170,
+       "w": 52,
+       "h": 49
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 151,
+       "y": 149,
+       "w": 36,
+       "h": 38
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4803",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 126,
+       "w": 33,
+       "h": 40
+      },
+      {
+       "x": 126,
+       "y": 168,
+       "w": 38,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4804",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 124,
+       "w": 22,
+       "h": 41
+      },
+      {
+       "x": 122,
+       "y": 167,
+       "w": 27,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "5B",
+   "displayName": "5B",
+   "button": 2,
+   "stance": 0,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 800,
+     "guard": 0,
+     "airGuardable": false,
+     "hitstop": 9,
+     "hitstun": 19,
+     "blockstun": 15,
+     "pushback": 5.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 0.85
+    }
+   ],
+   "chainLevel": 2,
+   "normalCancel": true,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "8",
+   "wikiActive": "5",
+   "wikiRecovery": "10",
+   "wikiAdvantage": "0",
+   "wikiCancel": "N, SP, EX, (J)",
+   "wikiGuard": "LH",
+   "notes": "Aoko's primary grounded poke due to its framedata and good reach. Overall a great normal. +/-0 on block, so it can be used for stagger pressure. Confirms into itself on CH. Useful for easy conversions off stray air counterhits or gold air throws.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok0100",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 116,
+       "y": 125,
+       "w": 24,
+       "h": 41
+      },
+      {
+       "x": 122,
+       "y": 168,
+       "w": 20,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0101",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 130,
+       "w": 47,
+       "h": 38
+      },
+      {
+       "x": 112,
+       "y": 170,
+       "w": 49,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0102",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 137,
+       "w": 37,
+       "h": 35
+      },
+      {
+       "x": 120,
+       "y": 174,
+       "w": 66,
+       "h": 45
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 155,
+       "y": 171,
+       "w": 36,
+       "h": 39
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0103",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 139,
+       "w": 36,
+       "h": 34
+      },
+      {
+       "x": 126,
+       "y": 175,
+       "w": 61,
+       "h": 44
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 156,
+       "y": 172,
+       "w": 36,
+       "h": 39
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0104",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 126,
+       "w": 20,
+       "h": 40
+      },
+      {
+       "x": 124,
+       "y": 168,
+       "w": 29,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0105",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 124,
+       "w": 19,
+       "h": 41
+      },
+      {
+       "x": 122,
+       "y": 167,
+       "w": 19,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "5C",
+   "displayName": "5C",
+   "button": 4,
+   "stance": 0,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 850,
+     "guard": 0,
+     "airGuardable": false,
+     "hitstop": 11,
+     "hitstun": 22,
+     "blockstun": 18,
+     "pushback": 6.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 1.0
+    }
+   ],
+   "chainLevel": 3,
+   "normalCancel": true,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "11 ~ 28",
+   "wikiActive": "7",
+   "wikiRecovery": "14",
+   "wikiAdvantage": "-3",
+   "wikiCancel": "N, SP, EX, (J)",
+   "wikiGuard": "LH",
+   "notes": "A long-reaching kick that can occasionally be used to anti-air opponents just outside 3C's range. You typically want to ignore this move, if you use it in a blockstring your turn is usually over. After a gold AT, you can use this move after you pick up with 5B for a bit more damage.\n---\nAoko charges up 5C and shoots a beam from her foot. The kick and the beam have distinct hitboxes with different ",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok0300",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 127,
+       "w": 27,
+       "h": 40
+      },
+      {
+       "x": 111,
+       "y": 169,
+       "w": 25,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0301",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 91,
+       "y": 136,
+       "w": 39,
+       "h": 35
+      },
+      {
+       "x": 91,
+       "y": 173,
+       "w": 43,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0302",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 86,
+       "y": 139,
+       "w": 44,
+       "h": 34
+      },
+      {
+       "x": 87,
+       "y": 175,
+       "w": 46,
+       "h": 43
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0303",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 123,
+       "y": 137,
+       "w": 51,
+       "h": 35
+      },
+      {
+       "x": 125,
+       "y": 174,
+       "w": 37,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0304",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 132,
+       "y": 130,
+       "w": 71,
+       "h": 38
+      },
+      {
+       "x": 129,
+       "y": 170,
+       "w": 47,
+       "h": 49
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 172,
+       "y": 132,
+       "w": 36,
+       "h": 46
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0305",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 132,
+       "y": 129,
+       "w": 75,
+       "h": 39
+      },
+      {
+       "x": 130,
+       "y": 170,
+       "w": 36,
+       "h": 49
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 176,
+       "y": 130,
+       "w": 36,
+       "h": 33
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0306",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 132,
+       "y": 129,
+       "w": 77,
+       "h": 39
+      },
+      {
+       "x": 131,
+       "y": 170,
+       "w": 36,
+       "h": 49
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 178,
+       "y": 129,
+       "w": 36,
+       "h": 32
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0307",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 129,
+       "y": 136,
+       "w": 64,
+       "h": 36
+      },
+      {
+       "x": 130,
+       "y": 174,
+       "w": 60,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0308",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 132,
+       "w": 55,
+       "h": 38
+      },
+      {
+       "x": 128,
+       "y": 172,
+       "w": 48,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0309",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 125,
+       "w": 31,
+       "h": 41
+      },
+      {
+       "x": 122,
+       "y": 168,
+       "w": 35,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0310",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 124,
+       "w": 20,
+       "h": 41
+      },
+      {
+       "x": 124,
+       "y": 167,
+       "w": 24,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "2A",
+   "displayName": "2A",
+   "button": 1,
+   "stance": 1,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 350,
+     "guard": 1,
+     "airGuardable": false,
+     "hitstop": 7,
+     "hitstun": 16,
+     "blockstun": 12,
+     "pushback": 4.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 0.75
+    }
+   ],
+   "chainLevel": 1,
+   "normalCancel": true,
+   "selfChain": true,
+   "whiffCancel": true,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "4",
+   "wikiActive": "4",
+   "wikiRecovery": "5",
+   "wikiAdvantage": "3",
+   "wikiCancel": "-SE-, -N-, -SP-, -EX-, (J)",
+   "wikiGuard": "L\n(Whiffs vs Air.)",
+   "notes": "A short and fast low. Because it's a low, is faster, and has slightly better reach than 5A, this is your go-to move for mashing/starting pressure. Good for staggers and tick throws. It's also your best option to confirm off of IAD j.B.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok4400",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 171,
+       "w": 39,
+       "h": 21
+      },
+      {
+       "x": 116,
+       "y": 194,
+       "w": 31,
+       "h": 27
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4401",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 105,
+       "y": 168,
+       "w": 34,
+       "h": 21
+      },
+      {
+       "x": 105,
+       "y": 191,
+       "w": 79,
+       "h": 28
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 153,
+       "y": 198,
+       "w": 36,
+       "h": 19
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4402",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 169,
+       "w": 31,
+       "h": 21
+      },
+      {
+       "x": 113,
+       "y": 192,
+       "w": 44,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4403",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 170,
+       "w": 33,
+       "h": 21
+      },
+      {
+       "x": 115,
+       "y": 193,
+       "w": 35,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "2B",
+   "displayName": "2B",
+   "button": 2,
+   "stance": 1,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 700,
+     "guard": 0,
+     "airGuardable": false,
+     "hitstop": 9,
+     "hitstun": 19,
+     "blockstun": 15,
+     "pushback": 5.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 1.0
+    }
+   ],
+   "chainLevel": 2,
+   "normalCancel": true,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "7",
+   "wikiActive": "4",
+   "wikiRecovery": "9",
+   "wikiAdvantage": "2",
+   "wikiCancel": "N, SP, EX, (J)",
+   "wikiGuard": "LH",
+   "notes": "A crouching punch that hits mid. It's +2 on block, meaning it's your best option for frame traps (into 2A/5B for example) or for tick throws. Its hurtbox also retracts a good bit after the active frames, making it even more safe. At only 20 frames of total duration, there's an argument to be made for this button being just as good as (or even better than) 5B for poking / preemptive button pressing",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok4700",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 169,
+       "w": 46,
+       "h": 22
+      },
+      {
+       "x": 118,
+       "y": 193,
+       "w": 64,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4701",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 134,
+       "y": 164,
+       "w": 67,
+       "h": 24
+      },
+      {
+       "x": 117,
+       "y": 190,
+       "w": 73,
+       "h": 31
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 170,
+       "y": 170,
+       "w": 36,
+       "h": 53
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4702",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 146,
+       "y": 163,
+       "w": 56,
+       "h": 25
+      },
+      {
+       "x": 117,
+       "y": 190,
+       "w": 76,
+       "h": 31
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 171,
+       "y": 168,
+       "w": 36,
+       "h": 55
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4703",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 146,
+       "y": 164,
+       "w": 58,
+       "h": 24
+      },
+      {
+       "x": 117,
+       "y": 190,
+       "w": 76,
+       "h": 30
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 173,
+       "y": 168,
+       "w": 36,
+       "h": 55
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4704",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 130,
+       "y": 167,
+       "w": 38,
+       "h": 23
+      },
+      {
+       "x": 116,
+       "y": 192,
+       "w": 47,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4705",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 168,
+       "w": 30,
+       "h": 22
+      },
+      {
+       "x": 117,
+       "y": 192,
+       "w": 35,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4706",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 115,
+       "y": 169,
+       "w": 35,
+       "h": 22
+      },
+      {
+       "x": 118,
+       "y": 193,
+       "w": 31,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "2C",
+   "displayName": "2C",
+   "button": 4,
+   "stance": 1,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 800,
+     "guard": 1,
+     "airGuardable": false,
+     "hitstop": 11,
+     "hitstun": 19,
+     "blockstun": 15,
+     "pushback": 6.5,
+     "launch": {
+      "x": 1.0,
+      "y": 3.0
+     },
+     "knockdown": true,
+     "proration": 0.65
+    }
+   ],
+   "chainLevel": 3,
+   "normalCancel": true,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "9",
+   "wikiActive": "5",
+   "wikiRecovery": "18",
+   "wikiAdvantage": "-8",
+   "wikiCancel": "N, SP, EX, (J)",
+   "wikiGuard": "L",
+   "notes": "Aoko's sweep, causes a hard knockdown on hit. It has surprisingly decent range, as it moves her forward, and is relatively safe when spaced out correctly. Can be used as a risky abare tool to catch slow/far away pressure resets.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok0600",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 171,
+       "w": 30,
+       "h": 19
+      },
+      {
+       "x": 113,
+       "y": 192,
+       "w": 30,
+       "h": 25
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": true,
+     "velocityX": 3.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0601",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 108,
+       "y": 163,
+       "w": 27,
+       "h": 23
+      },
+      {
+       "x": 101,
+       "y": 188,
+       "w": 34,
+       "h": 29
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": true,
+     "velocityX": 3.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0602",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 102,
+       "y": 168,
+       "w": 53,
+       "h": 20
+      },
+      {
+       "x": 104,
+       "y": 190,
+       "w": 32,
+       "h": 27
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": true,
+     "velocityX": 3.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0603",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 167,
+       "w": 73,
+       "h": 21
+      },
+      {
+       "x": 96,
+       "y": 190,
+       "w": 72,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": true,
+     "velocityX": 3.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0604",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 103,
+       "y": 166,
+       "w": 82,
+       "h": 22
+      },
+      {
+       "x": 92,
+       "y": 190,
+       "w": 84,
+       "h": 28
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 154,
+       "y": 174,
+       "w": 36,
+       "h": 25
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0605",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 106,
+       "y": 167,
+       "w": 80,
+       "h": 21
+      },
+      {
+       "x": 87,
+       "y": 190,
+       "w": 95,
+       "h": 28
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 155,
+       "y": 175,
+       "w": 36,
+       "h": 26
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0606",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 106,
+       "y": 168,
+       "w": 81,
+       "h": 21
+      },
+      {
+       "x": 87,
+       "y": 191,
+       "w": 100,
+       "h": 27
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 156,
+       "y": 176,
+       "w": 36,
+       "h": 26
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0607",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 165,
+       "w": 36,
+       "h": 22
+      },
+      {
+       "x": 99,
+       "y": 189,
+       "w": 64,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0608",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 168,
+       "w": 26,
+       "h": 22
+      },
+      {
+       "x": 120,
+       "y": 192,
+       "w": 22,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0609",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 169,
+       "w": 30,
+       "h": 21
+      },
+      {
+       "x": 117,
+       "y": 192,
+       "w": 29,
+       "h": 28
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "3C",
+   "displayName": "3C",
+   "button": 4,
+   "stance": 1,
+   "commandDir": 3,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 800,
+     "guard": 0,
+     "airGuardable": false,
+     "hitstop": 11,
+     "hitstun": 22,
+     "blockstun": 18,
+     "pushback": 6.5,
+     "launch": {
+      "x": 1.5,
+      "y": 9.0
+     },
+     "knockdown": false,
+     "proration": 0.65
+    }
+   ],
+   "chainLevel": 3,
+   "normalCancel": false,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "10",
+   "wikiActive": "3",
+   "wikiRecovery": "21",
+   "wikiAdvantage": "-6",
+   "wikiCancel": "SP, EX, (J)",
+   "wikiGuard": "LH",
+   "notes": "Aoko's launcher, and one of her few anti-air options. Moves her forward a small distance, and the pushback on block makes it safe, even if you lose your turn. Also has a clash hitbox near the top. Has some use in air-unblockable setups, as its taller hitbox can hit higher opponents than 5B. This move is more for catching people trying to escape by jumping than anti-air.\n\nCan hit OR clash but not b",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok4000",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 125,
+       "y": 143,
+       "w": 29,
+       "h": 32
+      },
+      {
+       "x": 122,
+       "y": 177,
+       "w": 27,
+       "h": 41
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": true,
+     "velocityX": 2.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4001",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 143,
+       "y": 154,
+       "w": 33,
+       "h": 27
+      },
+      {
+       "x": 128,
+       "y": 183,
+       "w": 60,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": true,
+     "velocityX": 2.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4002",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 144,
+       "y": 152,
+       "w": 33,
+       "h": 28
+      },
+      {
+       "x": 128,
+       "y": 182,
+       "w": 62,
+       "h": 35
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": true,
+     "velocityX": 2.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4003",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 153,
+       "y": 134,
+       "w": 43,
+       "h": 36
+      },
+      {
+       "x": 133,
+       "y": 172,
+       "w": 56,
+       "h": 46
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": true,
+     "velocityX": 2.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4004",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 160,
+       "y": 102,
+       "w": 33,
+       "h": 51
+      },
+      {
+       "x": 138,
+       "y": 155,
+       "w": 54,
+       "h": 63
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 162,
+       "y": 98,
+       "w": 36,
+       "h": 124
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4005",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 160,
+       "y": 100,
+       "w": 24,
+       "h": 52
+      },
+      {
+       "x": 143,
+       "y": 154,
+       "w": 47,
+       "h": 64
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 159,
+       "y": 96,
+       "w": 36,
+       "h": 126
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4006",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 161,
+       "y": 99,
+       "w": 23,
+       "h": 52
+      },
+      {
+       "x": 144,
+       "y": 153,
+       "w": 46,
+       "h": 65
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4007",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 161,
+       "y": 99,
+       "w": 22,
+       "h": 52
+      },
+      {
+       "x": 145,
+       "y": 153,
+       "w": 45,
+       "h": 65
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4008",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 140,
+       "y": 128,
+       "w": 33,
+       "h": 39
+      },
+      {
+       "x": 138,
+       "y": 169,
+       "w": 33,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4009",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 127,
+       "w": 23,
+       "h": 40
+      },
+      {
+       "x": 125,
+       "y": 169,
+       "w": 19,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4010",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 125,
+       "w": 19,
+       "h": 41
+      },
+      {
+       "x": 123,
+       "y": 168,
+       "w": 20,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "4C",
+   "displayName": "4C",
+   "button": 4,
+   "stance": 0,
+   "commandDir": 4,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 1000,
+     "guard": 0,
+     "airGuardable": false,
+     "hitstop": 11,
+     "hitstun": 19,
+     "blockstun": 15,
+     "pushback": 6.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 0.7
+    }
+   ],
+   "chainLevel": 3,
+   "normalCancel": false,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": false,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "4[C]",
+   "chargeHoldTicks": 10,
+   "wikiFirstActive": "15 ~ 28",
+   "wikiActive": "1",
+   "wikiRecovery": "19",
+   "wikiAdvantage": "-5 (vs Stand.), -2 (vs. Crouch)",
+   "wikiCancel": "SP, EX",
+   "wikiGuard": "LH",
+   "notes": "Aoko does an axe kick that hits mid. Generally used in combos to set up orb okizeme, or to fake a high mix-up by cancelling into 63214A.\n---\nA charged version of 4C that becomes an overhead. Relatively slow for an overhead, but can be used alongside 63214A and partially charged 4C to set up ambiguous high/low pressure. For 100 meter you can cancel into 63214C to start a more damaging combo.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok4300",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 134,
+       "w": 27,
+       "h": 36
+      },
+      {
+       "x": 128,
+       "y": 172,
+       "w": 39,
+       "h": 46
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4301",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 132,
+       "w": 32,
+       "h": 37
+      },
+      {
+       "x": 115,
+       "y": 171,
+       "w": 28,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4302",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 132,
+       "w": 35,
+       "h": 37
+      },
+      {
+       "x": 112,
+       "y": 171,
+       "w": 32,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4303",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 132,
+       "w": 51,
+       "h": 37
+      },
+      {
+       "x": 117,
+       "y": 171,
+       "w": 55,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4304",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 112,
+       "y": 134,
+       "w": 91,
+       "h": 36
+      },
+      {
+       "x": 126,
+       "y": 172,
+       "w": 29,
+       "h": 46
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 172,
+       "y": 152,
+       "w": 36,
+       "h": 17
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4305",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 110,
+       "y": 135,
+       "w": 92,
+       "h": 36
+      },
+      {
+       "x": 126,
+       "y": 173,
+       "w": 29,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4306",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 134,
+       "w": 93,
+       "h": 36
+      },
+      {
+       "x": 126,
+       "y": 172,
+       "w": 32,
+       "h": 46
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4307",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 116,
+       "y": 127,
+       "w": 36,
+       "h": 39
+      },
+      {
+       "x": 117,
+       "y": 168,
+       "w": 49,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4308",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 126,
+       "w": 24,
+       "h": 40
+      },
+      {
+       "x": 120,
+       "y": 168,
+       "w": 28,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4309",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 124,
+       "w": 19,
+       "h": 41
+      },
+      {
+       "x": 122,
+       "y": 167,
+       "w": 19,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "4[C]",
+   "displayName": "4C (charged)",
+   "button": 4,
+   "stance": 0,
+   "commandDir": 4,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 1100,
+     "guard": 2,
+     "airGuardable": false,
+     "hitstop": 11,
+     "hitstun": 19,
+     "blockstun": 15,
+     "pushback": 6.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 0.5
+    }
+   ],
+   "chainLevel": 3,
+   "normalCancel": false,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "25",
+   "wikiActive": "1",
+   "wikiRecovery": "16",
+   "wikiAdvantage": "-2",
+   "wikiCancel": "SP, EX, (J)",
+   "wikiGuard": "H",
+   "notes": "Aoko does an axe kick that hits mid. Generally used in combos to set up orb okizeme, or to fake a high mix-up by cancelling into 63214A.\n---\nA charged version of 4C that becomes an overhead. Relatively slow for an overhead, but can be used alongside 63214A and partially charged 4C to set up ambiguous high/low pressure. For 100 meter you can cancel into 63214C to start a more damaging combo.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok4300",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 134,
+       "w": 27,
+       "h": 36
+      },
+      {
+       "x": 128,
+       "y": 172,
+       "w": 39,
+       "h": 46
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4301",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 132,
+       "w": 32,
+       "h": 37
+      },
+      {
+       "x": 115,
+       "y": 171,
+       "w": 28,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4302",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 132,
+       "w": 35,
+       "h": 37
+      },
+      {
+       "x": 112,
+       "y": 171,
+       "w": 32,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4310",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 130,
+       "y": 133,
+       "w": 52,
+       "h": 37
+      },
+      {
+       "x": 125,
+       "y": 172,
+       "w": 28,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4311",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 135,
+       "y": 133,
+       "w": 21,
+       "h": 37
+      },
+      {
+       "x": 124,
+       "y": 172,
+       "w": 26,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4312",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 126,
+       "y": 112,
+       "w": 33,
+       "h": 47
+      },
+      {
+       "x": 124,
+       "y": 161,
+       "w": 33,
+       "h": 58
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4313",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 124,
+       "y": 111,
+       "w": 39,
+       "h": 47
+      },
+      {
+       "x": 124,
+       "y": 160,
+       "w": 31,
+       "h": 59
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4314",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 130,
+       "y": 106,
+       "w": 40,
+       "h": 49
+      },
+      {
+       "x": 125,
+       "y": 157,
+       "w": 34,
+       "h": 62
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4315",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 129,
+       "y": 130,
+       "w": 80,
+       "h": 38
+      },
+      {
+       "x": 125,
+       "y": 170,
+       "w": 82,
+       "h": 49
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 178,
+       "y": 158,
+       "w": 36,
+       "h": 21
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4316",
+     "ticks": 6,
+     "hurtboxes": [
+      {
+       "x": 134,
+       "y": 128,
+       "w": 27,
+       "h": 27
+      },
+      {
+       "x": 124,
+       "y": 169,
+       "w": 59,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4317",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 125,
+       "w": 20,
+       "h": 41
+      },
+      {
+       "x": 123,
+       "y": 168,
+       "w": 30,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4318",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 124,
+       "w": 19,
+       "h": 42
+      },
+      {
+       "x": 121,
+       "y": 168,
+       "w": 20,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "j.A",
+   "displayName": "j.A",
+   "button": 1,
+   "stance": 2,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 250,
+     "guard": 2,
+     "airGuardable": true,
+     "hitstop": 7,
+     "hitstun": 16,
+     "blockstun": 12,
+     "pushback": 4.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 0.75
+    }
+   ],
+   "chainLevel": 1,
+   "normalCancel": true,
+   "selfChain": true,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "5",
+   "wikiActive": "4",
+   "wikiRecovery": "10, Until Landing+0",
+   "wikiAdvantage": "-",
+   "wikiCancel": "SE, N, SP, EX, (J)",
+   "wikiGuard": "HA",
+   "notes": "Aoko's fastest air-to-air button, but with very short range. Mainly used as combo fodder or to confirm/fish for stray air hits. Because of its relatively poor hitbox, it's not as reliable as other j.As. Can be used to tick throw in the air.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok0700",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 124,
+       "y": 127,
+       "w": 26,
+       "h": 38
+      },
+      {
+       "x": 108,
+       "y": 167,
+       "w": 33,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0701",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 123,
+       "y": 126,
+       "w": 27,
+       "h": 37
+      },
+      {
+       "x": 111,
+       "y": 165,
+       "w": 32,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0702",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 125,
+       "y": 133,
+       "w": 67,
+       "h": 34
+      },
+      {
+       "x": 92,
+       "y": 169,
+       "w": 100,
+       "h": 44
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 161,
+       "y": 144,
+       "w": 36,
+       "h": 30
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0703",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 123,
+       "y": 140,
+       "w": 72,
+       "h": 30
+      },
+      {
+       "x": 84,
+       "y": 172,
+       "w": 109,
+       "h": 39
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 164,
+       "y": 150,
+       "w": 36,
+       "h": 27
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0704",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 140,
+       "w": 73,
+       "h": 30
+      },
+      {
+       "x": 82,
+       "y": 172,
+       "w": 113,
+       "h": 38
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 164,
+       "y": 152,
+       "w": 36,
+       "h": 27
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0705",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 136,
+       "w": 68,
+       "h": 36
+      },
+      {
+       "x": 107,
+       "y": 174,
+       "w": 43,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0706",
+     "ticks": 5,
+     "hurtboxes": [
+      {
+       "x": 109,
+       "y": 128,
+       "w": 58,
+       "h": 41
+      },
+      {
+       "x": 121,
+       "y": 171,
+       "w": 29,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "j.B",
+   "displayName": "j.B",
+   "button": 2,
+   "stance": 2,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 700,
+     "guard": 2,
+     "airGuardable": true,
+     "hitstop": 9,
+     "hitstun": 19,
+     "blockstun": 15,
+     "pushback": 5.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 0.9
+    }
+   ],
+   "chainLevel": 2,
+   "normalCancel": true,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": true,
+   "landingRecovery": 0,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "7",
+   "wikiActive": "4",
+   "wikiRecovery": "Until Landing+0",
+   "wikiAdvantage": "-",
+   "wikiCancel": "N, SP, EX, (J)",
+   "wikiGuard": "HA",
+   "notes": "Another air-to-air button. It has more range than j.A, but is harder to confirm on reaction. It also has a lower hitbox than j.A, making it a better air-to-air against opponents that are underneath Aoko. The lower hitbox also makes it useful in IAD pressure.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok0800",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 119,
+       "y": 132,
+       "w": 51,
+       "h": 33
+      },
+      {
+       "x": 90,
+       "y": 167,
+       "w": 69,
+       "h": 41
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0801",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 118,
+       "w": 52,
+       "h": 35
+      },
+      {
+       "x": 98,
+       "y": 155,
+       "w": 57,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0802",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 103,
+       "y": 104,
+       "w": 81,
+       "h": 44
+      },
+      {
+       "x": 100,
+       "y": 150,
+       "w": 52,
+       "h": 56
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 153,
+       "y": 100,
+       "w": 36,
+       "h": 44
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0803",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 85,
+       "y": 118,
+       "w": 84,
+       "h": 39
+      },
+      {
+       "x": 85,
+       "y": 159,
+       "w": 65,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0804",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 86,
+       "y": 119,
+       "w": 83,
+       "h": 38
+      },
+      {
+       "x": 86,
+       "y": 159,
+       "w": 64,
+       "h": 48
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0805",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 91,
+       "y": 130,
+       "w": 82,
+       "h": 33
+      },
+      {
+       "x": 120,
+       "y": 165,
+       "w": 30,
+       "h": 41
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0806",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 103,
+       "y": 135,
+       "w": 49,
+       "h": 29
+      },
+      {
+       "x": 120,
+       "y": 166,
+       "w": 50,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok0807",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 107,
+       "y": 126,
+       "w": 50,
+       "h": 38
+      },
+      {
+       "x": 120,
+       "y": 166,
+       "w": 33,
+       "h": 49
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "j.C",
+   "displayName": "j.C",
+   "button": 4,
+   "stance": 2,
+   "commandDir": 0,
+   "isThrow": false,
+   "hits": [
+    {
+     "damage": 1000,
+     "guard": 2,
+     "airGuardable": true,
+     "hitstop": 11,
+     "hitstun": 22,
+     "blockstun": 18,
+     "pushback": 6.5,
+     "launch": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "knockdown": false,
+     "proration": 0.9
+    }
+   ],
+   "chainLevel": 3,
+   "normalCancel": false,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": true,
+   "specialCancel": true,
+   "recoveryUntilLanding": true,
+   "landingRecovery": 0,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "9",
+   "wikiActive": "4",
+   "wikiRecovery": "Until Landing+0",
+   "wikiAdvantage": "-",
+   "wikiCancel": "SP, EX, (J)",
+   "wikiGuard": "HA",
+   "notes": "Aoko's primary jump-in button. Difficult to contest from the ground once its active (depending on the matchup), but its long startup at 9f means it's a little susceptible to getting counterhit. Great combo starter, and on ground CH you can double airdash j.C again for even more damage.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok4600",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 124,
+       "y": 125,
+       "w": 26,
+       "h": 40
+      },
+      {
+       "x": 103,
+       "y": 167,
+       "w": 37,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4601",
+     "ticks": 4,
+     "hurtboxes": [
+      {
+       "x": 125,
+       "y": 124,
+       "w": 25,
+       "h": 40
+      },
+      {
+       "x": 104,
+       "y": 166,
+       "w": 36,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4602",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 115,
+       "y": 131,
+       "w": 70,
+       "h": 33
+      },
+      {
+       "x": 111,
+       "y": 166,
+       "w": 70,
+       "h": 42
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 154,
+       "y": 150,
+       "w": 36,
+       "h": 43
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4603",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 105,
+       "y": 132,
+       "w": 82,
+       "h": 27
+      },
+      {
+       "x": 101,
+       "y": 161,
+       "w": 83,
+       "h": 34
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 156,
+       "y": 151,
+       "w": 36,
+       "h": 19
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4604",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 100,
+       "y": 133,
+       "w": 88,
+       "h": 26
+      },
+      {
+       "x": 98,
+       "y": 161,
+       "w": 86,
+       "h": 33
+      }
+     ],
+     "hitboxes": [
+      {
+       "x": 157,
+       "y": 150,
+       "w": 36,
+       "h": 19
+      }
+     ],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4605",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 103,
+       "y": 134,
+       "w": 55,
+       "h": 29
+      },
+      {
+       "x": 114,
+       "y": 165,
+       "w": 55,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok4606",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 108,
+       "y": 126,
+       "w": 49,
+       "h": 40
+      },
+      {
+       "x": 119,
+       "y": 168,
+       "w": 34,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "Throw",
+   "displayName": "Throw",
+   "button": 4,
+   "stance": 0,
+   "commandDir": 0,
+   "isThrow": true,
+   "hits": [
+    {
+     "damage": 1000,
+     "guard": 3,
+     "airGuardable": false,
+     "hitstop": 12,
+     "hitstun": 22,
+     "blockstun": 18,
+     "pushback": 6.5,
+     "launch": {
+      "x": 1.0,
+      "y": 8.0
+     },
+     "knockdown": true,
+     "proration": 0.35
+    }
+   ],
+   "chainLevel": 3,
+   "normalCancel": false,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": false,
+   "specialCancel": false,
+   "recoveryUntilLanding": false,
+   "landingRecovery": -1,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "3",
+   "wikiActive": "1",
+   "wikiRecovery": "22",
+   "wikiAdvantage": "-",
+   "wikiCancel": "-",
+   "wikiGuard": "U",
+   "notes": "Aoko launches the opponent in the air toward the desired direction. Ground techable. In the corner you can punish techs on reaction with 2C. See the okizeme section about ground throw (located further down in the page) for a more detailed description of your options post-throw.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok7000",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 138,
+       "w": 27,
+       "h": 36
+      },
+      {
+       "x": 109,
+       "y": 176,
+       "w": 38,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7001",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 123,
+       "y": 154,
+       "w": 51,
+       "h": 29
+      },
+      {
+       "x": 101,
+       "y": 185,
+       "w": 66,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7002",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 123,
+       "y": 159,
+       "w": 51,
+       "h": 26
+      },
+      {
+       "x": 101,
+       "y": 187,
+       "w": 67,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7003",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 155,
+       "w": 41,
+       "h": 28
+      },
+      {
+       "x": 97,
+       "y": 185,
+       "w": 74,
+       "h": 36
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7004",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 108,
+       "y": 153,
+       "w": 44,
+       "h": 29
+      },
+      {
+       "x": 94,
+       "y": 184,
+       "w": 83,
+       "h": 38
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7005",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 103,
+       "y": 151,
+       "w": 46,
+       "h": 30
+      },
+      {
+       "x": 93,
+       "y": 183,
+       "w": 83,
+       "h": 38
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7006",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 86,
+       "y": 133,
+       "w": 40,
+       "h": 38
+      },
+      {
+       "x": 94,
+       "y": 173,
+       "w": 81,
+       "h": 48
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7007",
+     "ticks": 2,
+     "hurtboxes": [
+      {
+       "x": 85,
+       "y": 133,
+       "w": 41,
+       "h": 38
+      },
+      {
+       "x": 94,
+       "y": 173,
+       "w": 80,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7008",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 84,
+       "y": 141,
+       "w": 46,
+       "h": 34
+      },
+      {
+       "x": 103,
+       "y": 177,
+       "w": 49,
+       "h": 43
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7009",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 117,
+       "y": 128,
+       "w": 14,
+       "h": 40
+      },
+      {
+       "x": 112,
+       "y": 170,
+       "w": 28,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7010",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 118,
+       "y": 125,
+       "w": 16,
+       "h": 41
+      },
+      {
+       "x": 113,
+       "y": 168,
+       "w": 25,
+       "h": 52
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7011",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 138,
+       "w": 27,
+       "h": 36
+      },
+      {
+       "x": 109,
+       "y": 176,
+       "w": 38,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7012",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 86,
+       "y": 155,
+       "w": 81,
+       "h": 27
+      },
+      {
+       "x": 81,
+       "y": 184,
+       "w": 79,
+       "h": 35
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7013",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 82,
+       "y": 157,
+       "w": 86,
+       "h": 26
+      },
+      {
+       "x": 81,
+       "y": 185,
+       "w": 79,
+       "h": 34
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7014",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 81,
+       "y": 158,
+       "w": 87,
+       "h": 26
+      },
+      {
+       "x": 81,
+       "y": 186,
+       "w": 78,
+       "h": 33
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7015",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 120,
+       "y": 146,
+       "w": 34,
+       "h": 31
+      },
+      {
+       "x": 98,
+       "y": 179,
+       "w": 57,
+       "h": 40
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7016",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 122,
+       "y": 132,
+       "w": 20,
+       "h": 38
+      },
+      {
+       "x": 114,
+       "y": 172,
+       "w": 28,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7017",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 121,
+       "y": 126,
+       "w": 16,
+       "h": 40
+      },
+      {
+       "x": 118,
+       "y": 168,
+       "w": 24,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  },
+  {
+   "name": "AirThrow",
+   "displayName": "AirThrow",
+   "button": 4,
+   "stance": 2,
+   "commandDir": 0,
+   "isThrow": true,
+   "hits": [
+    {
+     "damage": 1600,
+     "guard": 3,
+     "airGuardable": false,
+     "hitstop": 12,
+     "hitstun": 22,
+     "blockstun": 18,
+     "pushback": 6.5,
+     "launch": {
+      "x": 0.5,
+      "y": -6.0
+     },
+     "knockdown": true,
+     "proration": 0.3
+    }
+   ],
+   "chainLevel": 3,
+   "normalCancel": false,
+   "selfChain": false,
+   "whiffCancel": false,
+   "jumpCancelOnHit": false,
+   "specialCancel": false,
+   "recoveryUntilLanding": true,
+   "landingRecovery": 12,
+   "chargedVersion": "",
+   "chargeHoldTicks": 0,
+   "wikiFirstActive": "2",
+   "wikiActive": "1",
+   "wikiRecovery": "Until Landing+12",
+   "wikiAdvantage": "-",
+   "wikiCancel": "(Any if Raw)",
+   "wikiGuard": "U",
+   "notes": "Aoko smacks her opponent to the ground. Ground bounces and pulls you toward the opponent when done raw, causes an untechable knockdown and pulls you away as a combo ender, leaving you with a bit of advantage.",
+   "loop": false,
+   "loopFrom": 0,
+   "frames": [
+    {
+     "sprite": "aok7100",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 94,
+       "y": 125,
+       "w": 83,
+       "h": 37
+      },
+      {
+       "x": 69,
+       "y": 164,
+       "w": 110,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7101",
+     "ticks": 1,
+     "hurtboxes": [
+      {
+       "x": 97,
+       "y": 125,
+       "w": 81,
+       "h": 38
+      },
+      {
+       "x": 78,
+       "y": 165,
+       "w": 98,
+       "h": 47
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": 0,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7102",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 98,
+       "y": 121,
+       "w": 78,
+       "h": 40
+      },
+      {
+       "x": 84,
+       "y": 163,
+       "w": 92,
+       "h": 50
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7103",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 108,
+       "y": 134,
+       "w": 58,
+       "h": 34
+      },
+      {
+       "x": 104,
+       "y": 170,
+       "w": 49,
+       "h": 43
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7104",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 132,
+       "w": 42,
+       "h": 35
+      },
+      {
+       "x": 119,
+       "y": 169,
+       "w": 41,
+       "h": 44
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7105",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 131,
+       "w": 38,
+       "h": 35
+      },
+      {
+       "x": 120,
+       "y": 168,
+       "w": 41,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7106",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 113,
+       "y": 131,
+       "w": 36,
+       "h": 35
+      },
+      {
+       "x": 121,
+       "y": 168,
+       "w": 41,
+       "h": 45
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7107",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 114,
+       "y": 131,
+       "w": 40,
+       "h": 33
+      },
+      {
+       "x": 114,
+       "y": 166,
+       "w": 26,
+       "h": 41
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    },
+    {
+     "sprite": "aok7108",
+     "ticks": 3,
+     "hurtboxes": [
+      {
+       "x": 108,
+       "y": 124,
+       "w": 50,
+       "h": 41
+      },
+      {
+       "x": 120,
+       "y": 167,
+       "w": 28,
+       "h": 51
+      }
+     ],
+     "hitboxes": [],
+     "hitIndex": -1,
+     "setVelocityX": false,
+     "velocityX": 0.0,
+     "strikeInvuln": false,
+     "throwInvuln": false
+    }
+   ]
+  }
+ ]
+}

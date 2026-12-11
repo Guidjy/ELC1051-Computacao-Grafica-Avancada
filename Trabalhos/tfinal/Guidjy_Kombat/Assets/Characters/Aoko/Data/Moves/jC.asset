@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: jC
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: 4d502e157ea479542b9682f70590cd25, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 124
+      y: 125
+      w: 26
+      h: 40
+    - x: 103
+      y: 167
+      w: 37
+      h: 50
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f0cc9dfb9de0e9f4fbd81236e7892580, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 125
+      y: 124
+      w: 25
+      h: 40
+    - x: 104
+      y: 166
+      w: 36
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: e9b08d0d239708f43844e4120769b19e, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 115
+      y: 131
+      w: 70
+      h: 33
+    - x: 111
+      y: 166
+      w: 70
+      h: 42
+    hitboxes:
+    - x: 154
+      y: 150
+      w: 36
+      h: 43
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: a8329e86140a8ff4391ff4ac2b47eeb4, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 105
+      y: 132
+      w: 82
+      h: 27
+    - x: 101
+      y: 161
+      w: 83
+      h: 34
+    hitboxes:
+    - x: 156
+      y: 151
+      w: 36
+      h: 19
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: c8963c051198ff747b842b8025a4133d, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 100
+      y: 133
+      w: 88
+      h: 26
+    - x: 98
+      y: 161
+      w: 86
+      h: 33
+    hitboxes:
+    - x: 157
+      y: 150
+      w: 36
+      h: 19
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 977354e3652d9f448a400e4ab30d9e01, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 103
+      y: 134
+      w: 55
+      h: 29
+    - x: 114
+      y: 165
+      w: 55
+      h: 36
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: c9d30b7c90bf2fc478bfc9c8555d500b, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 108
+      y: 126
+      w: 49
+      h: 40
+    - x: 119
+      y: 168
+      w: 34
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: j.C
+  button: 4
+  stance: 2
+  commandDir: 0
+  isThrow: 0
+  hits:
+  - damage: 1000
+    guard: 2
+    airGuardable: 1
+    hitstop: 11
+    hitstun: 22
+    blockstun: 18
+    pushback: 6.5
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 0.9
+  chainLevel: 3
+  normalCancel: 0
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 1
+  specialCancel: 1
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 1
+  landingRecovery: 0
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 9
+  wikiActive: 4
+  wikiRecovery: Until Landing+0
+  wikiAdvantage: '-'
+  wikiCancel: SP, EX, (J)
+  wikiGuard: HA
+  notes: Aoko's primary jump-in button. Difficult to contest from the ground once its active (depending on the matchup), but its long startup at 9f means it's a little susceptible to getting counterhit. Great combo starter, and on ground CH you can double airdash j.C again for even more damage.

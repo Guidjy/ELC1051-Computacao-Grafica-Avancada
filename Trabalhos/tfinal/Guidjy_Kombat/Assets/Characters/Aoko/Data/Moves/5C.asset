@@ -1,0 +1,256 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: 5C
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: ca609977a3046064597c78fff1a7232f, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 109
+      y: 127
+      w: 27
+      h: 40
+    - x: 111
+      y: 169
+      w: 25
+      h: 50
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d9c274a2302d1d047a05166470985743, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 91
+      y: 136
+      w: 39
+      h: 35
+    - x: 91
+      y: 173
+      w: 43
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 42707adf3b06a8345a3852c258b9ce70, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 86
+      y: 139
+      w: 44
+      h: 34
+    - x: 87
+      y: 175
+      w: 46
+      h: 43
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: e631da4d4035f7b4a94a12af05457bfb, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 123
+      y: 137
+      w: 51
+      h: 35
+    - x: 125
+      y: 174
+      w: 37
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 6a2520dc9739a1f45bba60c3bb9c67b1, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 132
+      y: 130
+      w: 71
+      h: 38
+    - x: 129
+      y: 170
+      w: 47
+      h: 49
+    hitboxes:
+    - x: 172
+      y: 132
+      w: 36
+      h: 46
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 79a832107edf3e84fb5e829f40264062, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 132
+      y: 129
+      w: 75
+      h: 39
+    - x: 130
+      y: 170
+      w: 36
+      h: 49
+    hitboxes:
+    - x: 176
+      y: 130
+      w: 36
+      h: 33
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 477431dd82d7b4644a4a5059049a8f91, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 132
+      y: 129
+      w: 77
+      h: 39
+    - x: 131
+      y: 170
+      w: 36
+      h: 49
+    hitboxes:
+    - x: 178
+      y: 129
+      w: 36
+      h: 32
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f49fab5f19422c34898624a9572fff7d, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 129
+      y: 136
+      w: 64
+      h: 36
+    - x: 130
+      y: 174
+      w: 60
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: fb5934e29e9a99242813d75e2d6e28fb, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 119
+      y: 132
+      w: 55
+      h: 38
+    - x: 128
+      y: 172
+      w: 48
+      h: 47
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 0caeaf1dc7557564dbe357817590eab9, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 118
+      y: 125
+      w: 31
+      h: 41
+    - x: 122
+      y: 168
+      w: 35
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 2de000aaf0b827b4297023b78d9045e5, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 121
+      y: 124
+      w: 20
+      h: 41
+    - x: 124
+      y: 167
+      w: 24
+      h: 52
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: 5C
+  button: 4
+  stance: 0
+  commandDir: 0
+  isThrow: 0
+  hits:
+  - damage: 850
+    guard: 0
+    airGuardable: 0
+    hitstop: 11
+    hitstun: 22
+    blockstun: 18
+    pushback: 6.5
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 1
+  chainLevel: 3
+  normalCancel: 1
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 1
+  specialCancel: 1
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 0
+  landingRecovery: -1
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 11 ~ 28
+  wikiActive: 7
+  wikiRecovery: 14
+  wikiAdvantage: -3
+  wikiCancel: N, SP, EX, (J)
+  wikiGuard: LH
+  notes: 'A long-reaching kick that can occasionally be used to anti-air opponents just outside 3C''s range. You typically want to ignore this move, if you use it in a blockstring your turn is usually over. After a gold AT, you can use this move after you pick up with 5B for a bit more damage.
+
+    ---
+
+    Aoko charges up 5C and shoots a beam from her foot. The kick and the beam have distinct hitboxes with different '

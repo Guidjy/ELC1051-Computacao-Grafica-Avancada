@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e045755570126c542959c026e21bf3e5, type: 3}
+  m_Name: Crouch
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.FrameSequence
+  frames:
+  - sprite: {fileID: 21300000, guid: 228c7adc8a7860a4d9bc4524438ac56c, type: 3}
+    ticks: 8
+    hurtboxes:
+    - x: 113
+      y: 171
+      w: 32
+      h: 21
+    - x: 116
+      y: 194
+      w: 32
+      h: 27
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: e1cd47c6352e24445847bcd942cb4279, type: 3}
+    ticks: 8
+    hurtboxes:
+    - x: 114
+      y: 172
+      w: 31
+      h: 20
+    - x: 115
+      y: 194
+      w: 33
+      h: 27
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 48b89ee2bfd67d045a7588309eff8c98, type: 3}
+    ticks: 8
+    hurtboxes:
+    - x: 118
+      y: 172
+      w: 46
+      h: 20
+    - x: 115
+      y: 194
+      w: 33
+      h: 27
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: a00353b3fee5cdc4e83ddb0932e68291, type: 3}
+    ticks: 8
+    hurtboxes:
+    - x: 118
+      y: 171
+      w: 49
+      h: 21
+    - x: 114
+      y: 194
+      w: 33
+      h: 27
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 1bcd36b6df18f144784eb786c7b2c650, type: 3}
+    ticks: 8
+    hurtboxes:
+    - x: 114
+      y: 170
+      w: 39
+      h: 21
+    - x: 116
+      y: 193
+      w: 36
+      h: 28
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 1
+  loopFrom: 0
+  handEdited: 0

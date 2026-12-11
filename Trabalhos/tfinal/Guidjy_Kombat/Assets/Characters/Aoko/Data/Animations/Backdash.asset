@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e045755570126c542959c026e21bf3e5, type: 3}
+  m_Name: Backdash
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.FrameSequence
+  frames:
+  - sprite: {fileID: 21300000, guid: 851931fe85d560a4da4697c7562e71b6, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 116
+      y: 143
+      w: 25
+      h: 33
+    - x: 112
+      y: 178
+      w: 32
+      h: 42
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 3072da087a1c5714bb2b34951d425667, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 114
+      y: 152
+      w: 34
+      h: 29
+    - x: 105
+      y: 183
+      w: 41
+      h: 37
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9adba0b5ad86df141b2e42dcd8152e41, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 112
+      y: 154
+      w: 36
+      h: 28
+    - x: 104
+      y: 184
+      w: 45
+      h: 36
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 97494bdc90ff0e64682d3668b64b9aff, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 109
+      y: 139
+      w: 25
+      h: 35
+    - x: 116
+      y: 176
+      w: 30
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: cad1a624e7b6c2c4ea8f1ef6ee6c1ca2, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 101
+      y: 138
+      w: 33
+      h: 34
+    - x: 115
+      y: 174
+      w: 42
+      h: 44
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: df46fbba587153443a21a14db6a70192, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 97
+      y: 140
+      w: 39
+      h: 32
+    - x: 114
+      y: 174
+      w: 48
+      h: 40
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 1c69893898597ff46989b2fd7f96ac63, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 97
+      y: 140
+      w: 39
+      h: 32
+    - x: 114
+      y: 174
+      w: 48
+      h: 40
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: cab58d821ff12724c9058c0d5b7753c4, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 97
+      y: 140
+      w: 40
+      h: 32
+    - x: 115
+      y: 174
+      w: 47
+      h: 40
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 4d1ee788df6bcbd47a7ad95d6059bbe9, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 93
+      y: 151
+      w: 49
+      h: 29
+    - x: 105
+      y: 182
+      w: 55
+      h: 36
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d7053a29b505bfd49bf63e17e868d523, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 87
+      y: 155
+      w: 45
+      h: 27
+    - x: 104
+      y: 184
+      w: 55
+      h: 34
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: dd57a429aceae1147a76a7a5c46a07b0, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 111
+      y: 139
+      w: 22
+      h: 34
+    - x: 109
+      y: 175
+      w: 41
+      h: 43
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 5c0ef41bab51202469b07e8e8a8d4b86, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 116
+      y: 130
+      w: 19
+      h: 38
+    - x: 117
+      y: 170
+      w: 22
+      h: 49
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 4f078326c1b8c214fa71c53871434461, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 119
+      y: 126
+      w: 17
+      h: 40
+    - x: 122
+      y: 168
+      w: 18
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0

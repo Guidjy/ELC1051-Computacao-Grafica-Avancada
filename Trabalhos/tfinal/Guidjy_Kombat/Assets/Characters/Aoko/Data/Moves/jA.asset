@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: jA
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: d5a4da52c0eb9f54a9fdd8192793efc0, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 124
+      y: 127
+      w: 26
+      h: 38
+    - x: 108
+      y: 167
+      w: 33
+      h: 47
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: ae99dd874b899404b97c1ad8304555d2, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 123
+      y: 126
+      w: 27
+      h: 37
+    - x: 111
+      y: 165
+      w: 32
+      h: 47
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: c6e4b01de01b5764798ecc09bdc57b5c, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 125
+      y: 133
+      w: 67
+      h: 34
+    - x: 92
+      y: 169
+      w: 100
+      h: 44
+    hitboxes:
+    - x: 161
+      y: 144
+      w: 36
+      h: 30
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: b72d44a6ebcb984499ea089771f459a2, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 123
+      y: 140
+      w: 72
+      h: 30
+    - x: 84
+      y: 172
+      w: 109
+      h: 39
+    hitboxes:
+    - x: 164
+      y: 150
+      w: 36
+      h: 27
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f41c6604ef4368a4b81618713756df87, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 122
+      y: 140
+      w: 73
+      h: 30
+    - x: 82
+      y: 172
+      w: 113
+      h: 38
+    hitboxes:
+    - x: 164
+      y: 152
+      w: 36
+      h: 27
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: e9daf39b270741948a65e69012eb3db2, type: 3}
+    ticks: 5
+    hurtboxes:
+    - x: 113
+      y: 136
+      w: 68
+      h: 36
+    - x: 107
+      y: 174
+      w: 43
+      h: 45
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 1e1620bb51de2e24482111db97efa80d, type: 3}
+    ticks: 5
+    hurtboxes:
+    - x: 109
+      y: 128
+      w: 58
+      h: 41
+    - x: 121
+      y: 171
+      w: 29
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: j.A
+  button: 1
+  stance: 2
+  commandDir: 0
+  isThrow: 0
+  hits:
+  - damage: 250
+    guard: 2
+    airGuardable: 1
+    hitstop: 7
+    hitstun: 16
+    blockstun: 12
+    pushback: 4.5
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 0.75
+  chainLevel: 1
+  normalCancel: 1
+  selfChain: 1
+  whiffCancel: 0
+  jumpCancelOnHit: 1
+  specialCancel: 1
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 0
+  landingRecovery: -1
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 5
+  wikiActive: 4
+  wikiRecovery: 10, Until Landing+0
+  wikiAdvantage: '-'
+  wikiCancel: SE, N, SP, EX, (J)
+  wikiGuard: HA
+  notes: Aoko's fastest air-to-air button, but with very short range. Mainly used as combo fodder or to confirm/fish for stray air hits. Because of its relatively poor hitbox, it's not as reliable as other j.As. Can be used to tick throw in the air.
