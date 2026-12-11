@@ -13,6 +13,9 @@ GameObject:
   - component: {fileID: 4550732893661977290}
   - component: {fileID: 3213179303157480295}
   - component: {fileID: 2185791789463472507}
+  - component: {fileID: 8416032751934410101}
+  - component: {fileID: 8416032751934410102}
+  - component: {fileID: 8416032751934410103}
   m_Layer: 0
   m_Name: Aoko
   m_TagString: Untagged
@@ -57,10 +60,10 @@ Rigidbody:
     m_Bits: 0
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
-  m_UseGravity: 1
+  m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 1
-  m_Constraints: 104
+  m_Constraints: 120
   m_CollisionDetection: 0
 --- !u!212 &4550732893661977290
 SpriteRenderer:
@@ -133,14 +136,12 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cb71943ad4485b44d98e2e0ea67c421a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CharacterController
-  movementSpeed: 3
-  jumpSpeed: 7
-  stickMove: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  buttonPress: {fileID: 1120369429361536294, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Movement.FighterController
+  profile: {fileID: 11400000, guid: b1e382c59894441ba94774441f7b2218, type: 2}
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
+  spriteFacesLeft: 0
 --- !u!136 &2185791789463472507
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -164,3 +165,47 @@ CapsuleCollider:
   m_Height: 0.85
   m_Direction: 1
   m_Center: {x: 0, y: -0.5, z: 0}
+--- !u!114 &8416032751934410101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6938253470464175146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88ff3a726264097ac816df2941101aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.InputHandling.FighterInput
+  actionsAsset: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  stickThreshold: 0.4
+--- !u!114 &8416032751934410102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6938253470464175146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cf87833874e43af9b2532fd30326d9b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.InputHandling.MotionInput
+  historyLength: 64
+  bufferTicks: 6
+  logCommands: 0
+--- !u!114 &8416032751934410103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6938253470464175146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28abb09fd76a42d187e7e81a88dc69ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.InputHandling.MotionInputDebugView
+  maxRows: 16
+  commandRows: 4
+  fontSize: 14
