@@ -133,7 +133,9 @@ TextureImporter:
     indices: 
     edges: []
     weights: []
-    secondaryTextures: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 087c77008a63c2340a7485281ec3826a, type: 3}
+      name: _IndexTex
     spriteCustomMetadata:
       entries: []
     nameFileIdTable: {}

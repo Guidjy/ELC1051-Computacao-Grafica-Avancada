@@ -79,7 +79,9 @@ namespace Characters.Combat
             SpriteRenderer ownerRenderer = owner.GetComponent<SpriteRenderer>();
             if (ownerRenderer != null)
             {
-                spriteRenderer.sharedMaterial = ownerRenderer.sharedMaterial;
+                // Effects aren't indexed sprites, so they use the owner's material from before the palette swap.
+                spriteRenderer.sharedMaterial = owner.TryGetComponent(out FighterPalette palette) && palette.BaseMaterial != null
+                    ? palette.BaseMaterial : ownerRenderer.sharedMaterial;
                 spriteRenderer.sortingLayerID = ownerRenderer.sortingLayerID;
                 spriteRenderer.sortingOrder = ownerRenderer.sortingOrder + data.sortingOffset;
             }

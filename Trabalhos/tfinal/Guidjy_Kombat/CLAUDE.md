@@ -6,12 +6,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Guidjy Kombat: a 2.5D fighting game (2D sprite fighters in a 3D stage) built in **Unity 6000.6.7f1** with **URP 17** and the **new Input System**. Final project for UFSM course ELC1051 (Advanced Computer Graphics). The git root is the course repo two levels up (`C:/UFSM/ELC1051-Computacao-Grafica-Avancada`), so git paths are prefixed with `Trabalhos/tfinal/Guidjy_Kombat/`.
 
-There is no build script, lint setup, or test assembly; building and play-testing happen in the Unity Editor (the `unity-cli` skill can drive a running Editor). The main scene is `Assets/Stages/TohnoMansion/TohnoMansion.unity`. Note: `ProjectSettings/EditorBuildSettings.asset` still lists a nonexistent `Assets/Scenes/SampleScene.unity`.
+There is no build script, lint setup, or test assembly; building and play-testing happen in the Unity Editor (the `unity-cli` skill can drive a running Editor). The build boots into `Assets/Menus/Menus.unity` (main menu and character select), then loads the fight scene `Assets/Stages/TohnoMansion/TohnoMansion.unity`. The fight scene can still be played directly for testing (press-to-join, no menus).
 
 ## Architecture
 
 ### Fighters (`Assets/Characters/`)
-Melty Blood style controls: 8-way lever, Light/Medium/Heavy, and Dash (ground run, back dash, air dash). Everything runs at a **60 Hz fixed timestep** (`ProjectSettings/TimeManager.asset`), and all windows and durations are counted in ticks. `PlayerJoinManager` switches the Input System to `ProcessEventsInFixedUpdate` at startup, so `WasPressedThisFrame` is exact per tick. Don't read fighter input in `Update`.
+Melty Blood style controls: 8-way lever, Light/Medium/Heavy, and Dash (ground run, back dash, air dash). Everything runs at a **60 Hz fixed timestep** (`ProjectSettings/TimeManager.asset`), and all windows and durations are counted in ticks. `PlayerJoinManager` switches the Input System to `ProcessEventsInFixedUpdate` at startup, so `WasPressedThisFrame` is exact per tick. Don't read fighter input in `Update`. Menus and the pause screen switch to `ProcessEventsInDynamicUpdate` (`InputUpdateMode.SetMenu`), because pausing sets `Time.timeScale` to 0 and FixedUpdate stops.
 
 Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` → `MotionInput.Tick(frame, facingRight)` (runs even during hitstop, so inputs buffer for cancels) → `SpriteAnimator.Tick()` → state machine pulls commands with `TryConsume` → write `rigidBody.linearVelocity` → pick the state's animation. `CombatSystem` (execution order 100) then runs hit detection for the tick. Input is pushed in and commands are pulled out; a command that isn't consumed stays pending for `bufferTicks` (the input buffer).
 
@@ -28,18 +28,20 @@ Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` 
   - `Numpad`: direction helpers and bitmasks (bit n = direction n).
   - `InputFrame`, `InputBuffer`: per-tick input in a ring buffer, where age 0 is the newest frame.
   - `FighterInput`: one player's actions. While unbound it returns neutral frames, so the fighter acts as a dummy.
-  - `PlayerJoinManager`: press-to-join. A gamepad joins with the `Gamepad` scheme; a key joins with whichever of `KeyboardLeft`/`KeyboardRight` binds it. Each player gets a cloned actions asset restricted with `devices` and `bindingMask`. The manager is created automatically after the first scene loads if the scene has fighters.
+  - `PlayerJoinManager`: when the fight comes from the menus (`Menus.GameSession.HasSession`), binds the slots chosen on character select and applies their palettes; nobody can join mid-fight. Opened directly, it falls back to press-to-join: a gamepad joins with the `Gamepad` scheme; a key joins with whichever of `KeyboardLeft`/`KeyboardRight` binds it. The manager is created on every scene load (`SceneManager.sceneLoaded`, like `CombatSystem` and `PauseController`) if the scene has fighters.
+  - `PlayerActions`: per-player copies of the template (`InputSystem.actions`) restricted with `devices` and `bindingMask`, scheme detection for a pressed key, and `InputUpdateMode`.
+  - `BindingSettings`: remaps saved to PlayerPrefs as binding-override JSON. `Instantiate` doesn't copy runtime overrides, so every copy gets them through `ApplyTo`, and live copies are updated after a remap.
   - `MotionPattern`, `MotionLibrary`, `MotionInput`: motion recognition by backward scan from the trigger, as in the critpoints.net article.
     - Each pattern is a list of checkpoint steps (direction mask plus a tick window), with a trigger (button press or direction entered) and a priority. The highest priority wins: DP > QCF.
     - Steps marked `contiguous` (used by 66/44) fail on foreign directions, so 6236 isn't read as 66.
   - `MotionInputDebugView`: an OnGUI input history with recent commands (P1 on the left, P2 on the right).
-- Input actions (`Assets/InputSystem_Actions.inputactions`, `Player` map): `Move`, `Light`, `Medium`, `Heavy`, `Dash`.
+- Input actions (`Assets/InputSystem_Actions.inputactions`, `Player` map): `Move`, `Light`, `Medium`, `Heavy`, `Dash`, `Pause` (Esc for KeyboardLeft, Backspace for KeyboardRight, Start on gamepads).
   - `KeyboardLeft`: WASD, J/K/L, Space.
   - `KeyboardRight`: arrows, Numpad 1/2/3/0 or , . / RightShift.
   - `Gamepad`: stick or d-pad; West/North/East = L/M/H, South or RB = Dash.
   - The asset is also the project-wide actions; that copy isn't used for gameplay.
 - Each character gets its own folder (e.g. `Aoko/` with `Prefabs/` and `Assets/Sprites/`). Shared physics materials live in `Characters/Assets/`.
-- Both fighters in `TohnoMansion.unity` are enabled; an unjoined fighter is a standing training dummy.
+- Both fighters in `TohnoMansion.unity` are enabled; an unjoined fighter (or the CPU) is a standing training dummy.
 
 ### Combat and animation (`Assets/Characters/Scripts/Combat/`, namespace `Characters.Combat`)
 - Data model (ScriptableObjects):
@@ -73,6 +75,21 @@ Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` 
     - `heldDormant` (421: harmless while any attack is held, explodes on release, but not before `minDetonateAge`).
   - Projectile pushback follows the projectile's facing.
   - `SpawnData.offset` is in the owner's canvas pixels (x forward, y up) to the effect image's centre; `count`/`interval`/`step` make waves.
+
+### Palettes
+- The character sprites are 8-bit indexed PNGs that share one palette (`palettes/01.pal`). `Tools/make_index_textures.py <sprites> <palettes> <out>` writes `Aoko/Assets/PaletteData/Indexed/*_idx.png` (R8, value = palette index) and `PaletteData/Palettes/*.png` (256×1 RGBA from the RIFF `.pal` files; alpha from the sprites' tRNS). `PaletteTexturePostprocessor` sets their import settings by path.
+- `Tools > Guidjy Kombat > Import Aoko Palettes` (`Scripts/Editor/PaletteImporter.cs`, also run by Import Aoko Data): attaches each index texture as the sprite's `_IndexTex` secondary texture, builds `Aoko/Data/AokoPalettes.asset` (`CharacterPalettes`, set on `CharacterData.palettes`) and the materials in `Assets/Characters/Shaders/`, and adds `FighterPalette` to the prefab.
+- Shaders: `Guidjy Kombat/Palette Sprite` (SpriteRenderer; `_IndexTex` is bound automatically) and `Guidjy Kombat/Palette UI` (UI `Image`; `PalettePreview` sets `_IndexTex` per frame). Both look up `_PaletteTex` with a hand-made 4-tap bilinear filter (`PaletteLookup.hlsl`), so palette 01 matches the original sprites.
+- `FighterPalette` swaps the renderer to the palette material at runtime and sets `_PaletteTex` with a property block. Projectiles use its `BaseMaterial` (effects aren't indexed).
+
+### Menus (`Assets/Menus/`, namespace `Menus`)
+- UI is uGUI + TextMeshPro, built from code (`MenuUI`, colours in `MenuStyle`). `Tools > Guidjy Kombat > Setup Menus` (`Menus/Editor/MenuSetup.cs`) sets the art/music import settings, recreates `Menus.unity` (a camera and `MenusRoot`) and the build scene list.
+- `MenusRoot` builds `MainMenuScreen` (Play, Training, Settings, Exit) and `CharacterSelectScreen`, and loops `Music/main_theme.wav`, which stops when the fight scene loads.
+- Character select: the first fight button pressed joins as P1 (Medium/Pause with nobody joined goes back). Players use their own fight controls: Left/Right colour, Light confirm, Medium back. Heavy (P1) switches P2 between CPU and Player; a second device joins as P2. P1 picks the CPU's colour. The result goes to `GameSession` (mode, per-slot device/scheme/palette), and `SceneFlow` loads the fight. `GameMode.Training` plays like Versus for now.
+- `MenuOverlay` (DontDestroyOnLoad, created on first use) owns the EventSystem with fixed menu bindings (separate from the remappable fight controls), `SettingsWindow` (tabs; only Controls, `ControlsTab`), `PauseMenu` and `ConfirmDialog`.
+- `MenuPanel` is a stack: the top panel owns the selection and receives Cancel, and only it is interactable (CanvasGroup), so navigation can't leave a pop-up. Input is ignored briefly after a panel opens or regains focus.
+- `PauseController` (created in fight scenes) reads `FighterInput.PausePressed` in FixedUpdate. The pause menu's Character Select and Main Menu ask for confirmation. The OnGUI debug views don't draw while `Time.timeScale` is 0.
+- Testing from the CLI: with the Editor unfocused, the Input System drops keyboard events (`backgroundBehavior`). Drive uGUI with `ExecuteEvents` instead, or set `IgnoreFocus` temporarily (in memory).
 
 ### Character data pipeline
 - `Tools/wiki_moves.py <saved wiki html> Tools/out/aoko_moves.json`: parses the locally saved Mizuumi page (kept in `Reference/`, git-ignored).

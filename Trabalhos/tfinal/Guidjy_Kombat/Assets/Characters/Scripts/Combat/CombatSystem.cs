@@ -97,7 +97,17 @@ namespace Characters.Combat
             public int ticksLeft;
         }
 
-        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+        private static void HookSceneLoads()
+        {
+            // Every scene load, not just the first: the game now boots into the menus.
+            UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnSceneLoaded;
+            UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnSceneLoaded;
+        }
+
+        private static void OnSceneLoaded(UnityEngine.SceneManagement.Scene scene,
+            UnityEngine.SceneManagement.LoadSceneMode mode) => EnsureExists();
+
         private static void EnsureExists()
         {
             if (FindAnyObjectByType<CombatSystem>() != null) return;

@@ -42,6 +42,7 @@ namespace Characters.InputHandling
 
         private void OnGUI()
         {
+            if (Time.timeScale == 0f) return; // paused: OnGUI would draw over the pause menu and settings
             style ??= new GUIStyle(GUI.skin.label) { fontSize = fontSize, richText = false };
 
             text.Clear();
@@ -49,7 +50,8 @@ namespace Characters.InputHandling
             text.Append(slot >= 0 ? $"P{slot + 1}" : name);
             if (fighterInput != null)
             {
-                text.Append(fighterInput.IsBound ? $"  [{fighterInput.ControlScheme}]" : "  (press a button to join)");
+                text.Append(fighterInput.IsBound ? $"  [{fighterInput.ControlScheme}]"
+                    : Menus.GameSession.HasSession ? "  (CPU)" : "  (press a button to join)");
             }
             text.Append('\n');
 

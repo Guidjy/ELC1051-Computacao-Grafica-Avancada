@@ -86,6 +86,7 @@ namespace Characters.Combat
         {
             CombatSystem combat = CombatSystem.Instance;
             if (combat == null) return;
+            if (Time.timeScale == 0f) return; // paused: OnGUI would draw over the pause menu and settings
             style ??= new GUIStyle(GUI.skin.label) { fontSize = fontSize, richText = false };
 
             Camera cam = Camera.main;

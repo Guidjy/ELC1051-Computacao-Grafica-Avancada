@@ -22,6 +22,7 @@ namespace Characters.InputHandling
         private InputAction mediumAction;
         private InputAction heavyAction;
         private InputAction dashAction;
+        private InputAction pauseAction;
 
         public InputActionAsset ActionsAsset => actionsAsset != null ? actionsAsset : InputSystem.actions;
 
@@ -31,6 +32,9 @@ namespace Characters.InputHandling
         public string ControlScheme { get; private set; }
         public InputActionAsset BoundActions { get; private set; }
 
+        /// <summary>The Pause button went down this tick (read from FixedUpdate during play, or Update while paused).</summary>
+        public bool PausePressed => pauseAction != null && pauseAction.WasPressedThisFrame();
+
         public void Bind(InputActionAsset playerActions, string controlScheme)
         {
             InputActionMap map = playerActions.FindActionMap("Player", throwIfNotFound: true);
@@ -39,6 +43,7 @@ namespace Characters.InputHandling
             mediumAction = map.FindAction("Medium", throwIfNotFound: true);
             heavyAction = map.FindAction("Heavy", throwIfNotFound: true);
             dashAction = map.FindAction("Dash", throwIfNotFound: true);
+            pauseAction = map.FindAction("Pause");
             map.Enable();
 
             BoundActions = playerActions;
@@ -50,7 +55,7 @@ namespace Characters.InputHandling
             BoundActions?.FindActionMap("Player")?.Disable();
             BoundActions = null;
             ControlScheme = null;
-            moveAction = lightAction = mediumAction = heavyAction = dashAction = null;
+            moveAction = lightAction = mediumAction = heavyAction = dashAction = pauseAction = null;
         }
 
         /// <summary>

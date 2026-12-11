@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: 3914243506223558381}
   - component: {fileID: 5411810632585112610}
   - component: {fileID: 8587771802570767124}
+  - component: {fileID: 4763659004152887893}
   m_Layer: 0
   m_Name: Aoko
   m_TagString: Untagged
@@ -269,3 +270,17 @@ MonoBehaviour:
   max: 300
   current: 0
   infinite: 0
+--- !u!114 &4763659004152887893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6938253470464175146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43a36948d804baf458f9c133c92c685b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.FighterPalette
+  palettes: {fileID: 11400000, guid: 29d36e0232ee56b4abc504cac99c80b7, type: 2}
+  paletteIndex: 0

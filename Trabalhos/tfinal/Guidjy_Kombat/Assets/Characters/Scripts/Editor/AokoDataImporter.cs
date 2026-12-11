@@ -269,6 +269,9 @@ namespace Characters.EditorTools
             Debug.Log($"Aoko import: {spec.animations.Count} animations, {spec.moves.Count} moves, " +
                       $"{spec.projectiles.Count} projectiles" +
                       (skipped > 0 ? $" ({skipped} hand-edited assets kept)." : "."));
+
+            // Palettes (secondary index textures, palette asset, FighterPalette on the prefab).
+            if (AssetDatabase.IsValidFolder(Root + "/Assets/PaletteData/Indexed")) PaletteImporter.Import();
         }
 
         // ---------------------------------------------------------------- sprites
