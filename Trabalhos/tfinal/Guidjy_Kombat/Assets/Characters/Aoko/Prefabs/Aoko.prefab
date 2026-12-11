@@ -238,6 +238,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.SpriteAnimator
   spriteRenderer: {fileID: 0}
+  canvasSize: {x: 256, y: 256}
 --- !u!114 &5411810632585112610
 MonoBehaviour:
   m_ObjectHideFlags: 0

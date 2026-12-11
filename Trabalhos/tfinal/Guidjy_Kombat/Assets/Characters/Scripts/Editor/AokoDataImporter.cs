@@ -29,6 +29,7 @@ namespace Characters.EditorTools
         private const string PrefabPath = Root + "/Prefabs/Aoko.prefab";
         // aok0000 is already a sprite (Multiple mode) referenced by the prefab; leave it alone.
         private const string KeepAsIs = "aok0000";
+        private const float CanvasCentre = 128f;
 
         // ---------------------------------------------------------------- JSON shape
 
@@ -169,10 +170,26 @@ namespace Characters.EditorTools
                 if (Path.GetFileNameWithoutExtension(path) == KeepAsIs) continue;
                 if (AssetImporter.GetAtPath(path) is not TextureImporter importer) continue;
 
+                // The pivot is the shared canvas centre, pixel (128, 128) from the top-left. That is the image
+                // centre for the usual 256x256 frames, but a few frames are bigger (aok2416 is 256x512, with the
+                // extra rows below the canvas), so it's computed from the image size.
+                // Effects (in subfolders) come in many sizes with no shared canvas, so they keep a centre pivot.
+                bool characterFrame = Path.GetDirectoryName(path).Replace('\\', '/') == SpritesFolder;
+                importer.GetSourceTextureWidthAndHeight(out int width, out int height);
+                var pivot = characterFrame ? new Vector2(CanvasCentre / width, 1f - CanvasCentre / height)
+                    : new Vector2(0.5f, 0.5f);
+                var current = new TextureImporterSettings();
+                importer.ReadTextureSettings(current);
+                Vector2 currentPivot = current.spriteAlignment == (int)SpriteAlignment.Center
+                    ? new Vector2(0.5f, 0.5f) : current.spritePivot;
+
                 bool ok = importer.textureType == TextureImporterType.Sprite &&
                           importer.spriteImportMode == SpriteImportMode.Single &&
                           Mathf.Approximately(importer.spritePixelsPerUnit, 100f) &&
-                          !importer.mipmapEnabled;
+                          !importer.mipmapEnabled &&
+                          (current.spriteAlignment == (int)SpriteAlignment.Center ||
+                           current.spriteAlignment == (int)SpriteAlignment.Custom) &&
+                          Vector2.Distance(currentPivot, pivot) < 1e-4f;
                 if (ok) continue;
 
                 importer.textureType = TextureImporterType.Sprite;
@@ -184,7 +201,9 @@ namespace Characters.EditorTools
                 importer.alphaIsTransparency = true;
                 var settings = new TextureImporterSettings();
                 importer.ReadTextureSettings(settings);
-                settings.spriteAlignment = (int)SpriteAlignment.Center;
+                bool centred = Vector2.Distance(pivot, new Vector2(0.5f, 0.5f)) < 1e-4f;
+                settings.spriteAlignment = (int)(centred ? SpriteAlignment.Center : SpriteAlignment.Custom);
+                settings.spritePivot = pivot;
                 settings.spriteMeshType = SpriteMeshType.FullRect;
                 settings.spriteGenerateFallbackPhysicsShape = false;
                 importer.SetTextureSettings(settings);

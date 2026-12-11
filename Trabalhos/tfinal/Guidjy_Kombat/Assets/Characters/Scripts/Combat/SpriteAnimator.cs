@@ -25,15 +25,15 @@ namespace Characters.Combat
         public SequenceFrame CurrentFrame =>
             Sequence != null && Sequence.frames.Count > 0 ? Sequence.frames[FrameIndex] : null;
 
-        /// <summary>Canvas size of the current sprite in pixels (256x256 for Aoko).</summary>
-        public Vector2 CanvasSize
-        {
-            get
-            {
-                Sprite s = CurrentFrame?.sprite != null ? CurrentFrame.sprite : spriteRenderer.sprite;
-                return s != null ? s.rect.size : new Vector2(256, 256);
-            }
-        }
+        /// <summary>
+        /// Size of the shared sprite canvas in pixels; boxes are relative to its centre (the sprite pivot). It's
+        /// fixed rather than read from the sprite, because a few frames are larger images (e.g. aok2416 is
+        /// 256x512) whose pivot still sits at the canvas centre.
+        /// </summary>
+        public Vector2 CanvasSize => canvasSize;
+
+        [SerializeField, Tooltip("Shared sprite canvas in pixels; the pivot is its centre.")]
+        private Vector2 canvasSize = new Vector2(256, 256);
 
         /// <summary>World units per canvas pixel.</summary>
         public float UnitsPerPixel

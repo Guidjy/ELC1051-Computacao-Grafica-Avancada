@@ -1088,7 +1088,19 @@ namespace Characters.Movement
             Bounds bounds = characterCollider.bounds;
             // Starts just above the character's feet so the ray doesn't begin inside the floor
             Vector3 origin = new Vector3(bounds.center.x, bounds.min.y + 0.01f, bounds.center.z);
-            return Physics.Raycast(origin, Vector3.down, groundCheckDistance + 0.01f, groundLayer);
+            int count = Physics.RaycastNonAlloc(origin, Vector3.down, groundHits, groundCheckDistance + 0.01f,
+                groundLayer, QueryTriggerInteraction.Ignore);
+            for (int i = 0; i < count; i++)
+            {
+                // Fighters aren't ground: landing on the other fighter's head would otherwise count as landing.
+                Rigidbody body = groundHits[i].rigidbody;
+                if (body != null && body != rigidBody && body.GetComponent<FighterController>() != null) continue;
+                if (groundHits[i].collider == characterCollider) continue;
+                return true;
+            }
+            return false;
         }
+
+        private readonly RaycastHit[] groundHits = new RaycastHit[8];
     }
 }
