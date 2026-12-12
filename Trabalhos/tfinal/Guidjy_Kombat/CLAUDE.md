@@ -41,7 +41,16 @@ Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` 
   - `Gamepad`: stick or d-pad; West/North/East = L/M/H, South or RB = Dash.
   - The asset is also the project-wide actions; that copy isn't used for gameplay.
 - Each character gets its own folder (e.g. `Aoko/` with `Prefabs/` and `Assets/Sprites/`). Shared physics materials live in `Characters/Assets/`.
-- Both fighters in `TohnoMansion.unity` are enabled; an unjoined fighter (or the CPU) is a standing training dummy.
+- Both fighters in `TohnoMansion.unity` are enabled; an unjoined fighter (or the CPU slot in Training) is a standing training dummy.
+
+### CPU opponent (`Assets/Characters/Scripts/AI/`, namespace `Characters.AI`)
+- Decisions are made by a finite state machine only (no utility scoring or behaviour trees). `CpuController` implements `IInputSource` (`Input/IInputSource.cs`). While `FighterInput.Source` is set, `FighterInput.Sample()` returns the CPU's frame instead of the device's, so the CPU goes through motion detection, the buffer and cancel rules like a pad. It runs inside the fighter's FixedUpdate and has no update loop of its own.
+- Each tick: `CpuSenses.Capture` records a `CpuSnapshot`, then the FSM reads the one from `CpuProfile.reactionTicks` ago (own state is read live). Global transitions come first (KO/lock → Inactive, hit → Hurt, Blockstun → Block, a noticed threat → Block, jump in → AntiAir, punishable recovery → Punish). Then the state's own tick runs. Output is the playing `InputScript`, else the state's lever and buttons, all relative to facing.
+- States (`CpuState`): Inactive, Neutral (the hub; weighted roll by range band), Approach, Retreat, Zone, JumpIn, Poke, Pressure, Combo, Throw, AntiAir, Block, Punish, Hurt, WakeupChoice, Okizeme. Randomness only picks between transitions, with one roll per opponent move, jump or projectile (not per tick).
+- `InputScript.Notation("236B")` turns numpad notation into lever/button steps. `StartScript` adds neutral or held-down ticks first, so 236 isn't read as 623/41236, 214 as 421/63214, or 2A > 2B as 22B.
+- `CpuMoveBook` measures each move's startup and reach from its hitboxes, and lists the moves used for each role, plus combo routes (on hit) and blockstrings (on block) by `displayName`. Names the character doesn't have are skipped. Chains press the next move after `confirmTicks` of contact, once hitstop ends (an earlier press would expire from the buffer).
+- Difficulty: `CpuProfile.For(CpuDifficulty)` (Easy/Normal/Hard), from `GameSession.CpuDifficulty` (Normal; there's no menu option yet). `PlayerJoinManager.BindSession` attaches the CPU to non-human slots in Versus only. When the fight scene is opened directly, F4 toggles a CPU on the last unjoined slot (F3 is fill meter), and joining that slot replaces it. `CpuDebugView` shows the state and last transition with the F2 HUD; `logTransitions` logs them.
+- Testing from the CLI: add the CPU only after Play mode has really started. An attach that runs while Play mode is still starting adds the components to the Edit-mode scene.
 
 ### Combat and animation (`Assets/Characters/Scripts/Combat/`, namespace `Characters.Combat`)
 - Data model (ScriptableObjects):

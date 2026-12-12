@@ -145,6 +145,11 @@ namespace Characters.Movement
         /// <summary>Ticks since the current move started (0 on its first tick).</summary>
         public int MoveTick => animator.TicksElapsed;
         public bool InHitstop => hitstop > 0;
+        /// <summary>The current move has hit or been blocked (its cancel window is open).</summary>
+        public bool MoveContacted => State == FighterState.Attack && moveContacted;
+        /// <summary>The current move has hit (not just been blocked).</summary>
+        public bool MoveHit => State == FighterState.Attack && moveHit;
+        public int AirJumpsLeft => airJumpsLeft;
 
         /// <summary>Hits taken in the current combo (0 when not being comboed).</summary>
         public int ComboHits { get; private set; }

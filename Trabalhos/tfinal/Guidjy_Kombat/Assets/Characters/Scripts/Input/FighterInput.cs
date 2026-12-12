@@ -7,7 +7,8 @@ namespace Characters.InputHandling
     /// Reads one player's controls and turns them into an <see cref="InputFrame"/> once per fixed tick.
     /// The actions are bound at runtime by <see cref="PlayerJoinManager"/>, which gives every player
     /// its own copy of the actions asset, restricted to that player's device and control scheme.
-    /// While unbound, the fighter receives neutral input (acts as a dummy).
+    /// While unbound, the fighter receives neutral input (acts as a dummy), unless an <see cref="IInputSource"/>
+    /// (the CPU) drives it.
     /// </summary>
     [DisallowMultipleComponent]
     public class FighterInput : MonoBehaviour
@@ -31,6 +32,14 @@ namespace Characters.InputHandling
         public bool IsBound => moveAction != null;
         public string ControlScheme { get; private set; }
         public InputActionAsset BoundActions { get; private set; }
+
+        /// <summary>
+        /// When set, this source drives the fighter instead of the bound device (the CPU, see
+        /// <see cref="Characters.AI.CpuController"/>). It goes through the same path as a pad: motion detection,
+        /// the input buffer and cancel rules all apply.
+        /// </summary>
+        public IInputSource Source { get; set; }
+        public bool IsCpu => Source != null;
 
         /// <summary>The Pause button went down this tick (read from FixedUpdate during play, or Update while paused).</summary>
         public bool PausePressed => pauseAction != null && pauseAction.WasPressedThisFrame();
@@ -64,6 +73,7 @@ namespace Characters.InputHandling
         /// </summary>
         public InputFrame Sample()
         {
+            if (Source != null) return Source.Sample();
             if (!IsBound) return InputFrame.Neutral;
 
             InputFrame frame = default;

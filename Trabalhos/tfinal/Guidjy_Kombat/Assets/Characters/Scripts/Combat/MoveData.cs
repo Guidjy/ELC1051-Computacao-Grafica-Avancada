@@ -186,6 +186,27 @@ namespace Characters.Combat
             }
         }
 
+        /// <summary>
+        /// The next hit at or after <paramref name="tick"/> (from the move's start) and how many ticks away its frame
+        /// starts (0 if it is active now), or null if the move has no more hits.
+        /// </summary>
+        public HitData NextHitFrom(int tick, out int ticksUntil)
+        {
+            int start = 0;
+            foreach (SequenceFrame f in frames)
+            {
+                int end = start + Mathf.Max(1, f.ticks);
+                if (end > tick && f.HasHit && f.hitIndex < hits.Count)
+                {
+                    ticksUntil = Mathf.Max(0, start - tick);
+                    return hits[f.hitIndex];
+                }
+                start = end;
+            }
+            ticksUntil = -1;
+            return null;
+        }
+
         /// <summary>Tick right after the last frame with a hitbox, or -1.</summary>
         public int LastActiveTickExclusive
         {

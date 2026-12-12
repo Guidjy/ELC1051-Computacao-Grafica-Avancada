@@ -29,14 +29,16 @@ namespace Menus
 
     /// <summary>
     /// What the menus hand to the fight scene: the mode and, per slot, who plays it and with which palette.
-    /// A slot that isn't human is the CPU (for now, a standing dummy). Players can't join during the fight;
-    /// joining happens again on the character select screen.
+    /// A slot that isn't human is the CPU: in Versus it is driven by <see cref="Characters.AI.CpuController"/>, in
+    /// Training it is a standing dummy. Players can't join during the fight; joining happens again on the
+    /// character select screen.
     /// </summary>
     public static class GameSession
     {
         /// <summary>False when the fight scene was opened directly (Editor testing): it then uses press-to-join.</summary>
         public static bool HasSession { get; private set; }
         public static GameMode Mode { get; set; } = GameMode.Versus;
+        public static Characters.AI.CpuDifficulty CpuDifficulty { get; set; } = Characters.AI.CpuDifficulty.Normal;
         public static readonly PlayerSlot[] Slots = { new(), new() };
 
         public static void Begin() => HasSession = true;
@@ -47,6 +49,7 @@ namespace Menus
         {
             Clear();
             Mode = GameMode.Versus;
+            CpuDifficulty = Characters.AI.CpuDifficulty.Normal;
         }
 
         public static void Clear()

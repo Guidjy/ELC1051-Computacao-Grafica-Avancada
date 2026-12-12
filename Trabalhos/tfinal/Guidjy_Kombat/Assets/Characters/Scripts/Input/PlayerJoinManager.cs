@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using Characters.AI;
 using Characters.Combat;
 using Menus;
 using UnityEngine;
@@ -47,6 +48,7 @@ namespace Characters.InputHandling
 
         private readonly List<JoinedPlayer> joined = new();
         private IDisposable anyButtonListener;
+        private bool f4WasDown;
 
         public int JoinedCount => joined.Count;
         public IReadOnlyList<FighterInput> Fighters => fighters;
@@ -132,7 +134,49 @@ namespace Characters.InputHandling
                 PlayerSlot slot = GameSession.Slots[i];
                 if (fighters[i].TryGetComponent(out FighterPalette palette)) palette.SetPalette(slot.palette);
                 if (slot.human && slot.device != null && slot.device.added) BindSlot(i, slot.device, slot.scheme);
+                // The CPU plays in Versus; in Training an unbound slot stays a standing dummy.
+                else if (!slot.human && GameSession.Mode == GameMode.Versus) AttachCpu(i, GameSession.CpuDifficulty);
             }
+        }
+
+        private void Update()
+        {
+            // Opened directly (testing): F4 toggles the CPU on the last slot nobody has joined.
+            if (GameSession.HasSession) return;
+            Keyboard keyboard = Keyboard.current;
+            bool f4 = keyboard != null && keyboard.f4Key.isPressed;
+            if (f4 && !f4WasDown)
+            {
+                for (int slot = fighters.Length - 1; slot >= 0; slot--)
+                {
+                    if (joined.Any(p => p.slot == slot)) continue;
+                    if (fighters[slot].TryGetComponent(out CpuController _)) DetachCpu(slot);
+                    else AttachCpu(slot, GameSession.CpuDifficulty);
+                    break;
+                }
+            }
+            f4WasDown = f4;
+        }
+
+        private void AttachCpu(int slot, CpuDifficulty difficulty)
+        {
+            GameObject fighter = fighters[slot].gameObject;
+            if (!fighter.TryGetComponent(out CpuController cpu)) cpu = fighter.AddComponent<CpuController>();
+            cpu.Difficulty = difficulty;
+            if (fighter.GetComponent<CpuDebugView>() == null) fighter.AddComponent<CpuDebugView>();
+            if (logJoins) Debug.Log($"P{slot + 1} is the CPU ({difficulty}) -> {fighter.name}", fighter);
+        }
+
+        private void DetachCpu(int slot)
+        {
+            GameObject fighter = fighters[slot].gameObject;
+            if (fighter.TryGetComponent(out CpuDebugView view)) Destroy(view);
+            if (fighter.TryGetComponent(out CpuController cpu))
+            {
+                cpu.enabled = false; // releases the input source now; Destroy happens at the end of the frame
+                Destroy(cpu);
+            }
+            if (logJoins) Debug.Log($"P{slot + 1} is no longer the CPU", fighter);
         }
 
         private void OnDestroy()
@@ -169,6 +213,7 @@ namespace Characters.InputHandling
                 if (player.device == device && (scheme == GamepadScheme || player.scheme == scheme)) return false;
             }
 
+            if (fighters[slot].TryGetComponent(out CpuController _)) DetachCpu(slot);  // a player takes over from the CPU
             InputActionAsset copy = PlayerActions.CreateFor(actions, device, scheme, $"P{slot + 1}");
             fighters[slot].Bind(copy, scheme);
             joined.Add(new JoinedPlayer { device = device, scheme = scheme, actions = copy, slot = slot });

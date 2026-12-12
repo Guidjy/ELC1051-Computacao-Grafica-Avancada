@@ -50,8 +50,9 @@ namespace Characters.InputHandling
             text.Append(slot >= 0 ? $"P{slot + 1}" : name);
             if (fighterInput != null)
             {
-                text.Append(fighterInput.IsBound ? $"  [{fighterInput.ControlScheme}]"
-                    : Menus.GameSession.HasSession ? "  (CPU)" : "  (press a button to join)");
+                text.Append(fighterInput.IsCpu ? "  (CPU)"
+                    : fighterInput.IsBound ? $"  [{fighterInput.ControlScheme}]"
+                    : Menus.GameSession.HasSession ? "  (dummy)" : "  (press a button to join, F4: CPU)");
             }
             text.Append('\n');
 
