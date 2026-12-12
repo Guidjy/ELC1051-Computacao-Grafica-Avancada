@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using Characters.Audio;
 using Characters.Combat;
 using Characters.InputHandling;
 using Characters.States;
@@ -142,6 +143,9 @@ namespace Characters.Movement
         public FighterMeter Meter => meter;
 
         public MoveData CurrentMove => State == FighterState.Attack ? currentMove : null;
+        /// <summary>A move started (from neutral or as a cancel). Not raised for charged or whiff branches,
+        /// which continue the move that started. Used for voice lines.</summary>
+        public event Action<MoveData> MoveStarted;
         /// <summary>Ticks since the current move started (0 on its first tick).</summary>
         public int MoveTick => animator.TicksElapsed;
         public bool InHitstop => hitstop > 0;
@@ -198,6 +202,7 @@ namespace Characters.Movement
             animator = GetComponent<SpriteAnimator>();
             health = GetComponent<FighterHealth>();
             meter = GetComponent<FighterMeter>();
+            if (!TryGetComponent(out FighterAudio _)) gameObject.AddComponent<FighterAudio>();
 
             if (character != null && character.movement != null) profile = character.movement;
             if (profile == null)
@@ -704,6 +709,7 @@ namespace Characters.Movement
             Enter(FighterState.Attack);
             animator.Play(move, restart: true, startTick);
             restartAnimation = false;
+            MoveStarted?.Invoke(move);   // before the first frame's events, so the voice precedes the projectile sound
             ProcessFrameEvents();
             ApplyFrameVelocity();
         }

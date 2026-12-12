@@ -65,6 +65,7 @@ namespace Menus
             if (IsPaused) return;
             IsPaused = true;
             Time.timeScale = 0f;
+            AudioListener.pause = true; // fighter sounds; the stage music ignores it
             InputUpdateMode.SetMenu(true);
             subtitle.text = slot >= 0 ? $"Paused by P{slot + 1}" : "";
             transform.SetAsFirstSibling(); // below Settings and dialogs
@@ -77,6 +78,7 @@ namespace Menus
             IsPaused = false;
             if (panel.IsOpen) panel.Close();
             Time.timeScale = 1f;
+            AudioListener.pause = false;
             InputUpdateMode.SetMenu(false);
         }
 
@@ -85,6 +87,7 @@ namespace Menus
         {
             IsPaused = false;
             Time.timeScale = 1f;
+            AudioListener.pause = false;
             if (panel.IsOpen) panel.Close();
             gameObject.SetActive(false);
         }

@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5233a32c7f525f644998d59a1a492b40, type: 3}
+  m_Name: AokoSounds
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Audio.CharacterSounds
+  moves:
+  - moves:
+    - 5A
+    - j.A
+    voice: {fileID: 8300000, guid: f4099390c147ae849871e1e9f8845747, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 5B
+    - j.B
+    voice: {fileID: 8300000, guid: bbaf479a6ea1cb944a1f9b052d583bfb, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 5C
+    - 4C
+    - j.C
+    voice: {fileID: 8300000, guid: 34cec5ff90eba6741a640deef40d772d, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 2A
+    voice: {fileID: 8300000, guid: 30a452b428b39b841926f34781d7ee98, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 2B
+    voice: {fileID: 8300000, guid: ce29a2992e36d7d4dbe7b84b02f04187, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 2C
+    voice: {fileID: 8300000, guid: 56de3873e7c1e72439846b72edfad39a, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 3C
+    voice: {fileID: 8300000, guid: 9b97e0fbfc0b7ad4fa0b4e3681efc277, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 236A
+    - 236B
+    - 236C
+    voice: {fileID: 8300000, guid: e5b3c044275f1314db7c9d0c25e092d5, type: 3}
+    projectile: {fileID: 8300000, guid: debec10ad2ebfd440acdf664d65915e2, type: 3}
+  - moves:
+    - 214A
+    - 214B
+    - 214C
+    - j.214A
+    - j.214B
+    - j.214C
+    voice: {fileID: 8300000, guid: b901b16ce741e1b4c96cae4dd17d8b8d, type: 3}
+    projectile: {fileID: 8300000, guid: 375a073e26cf00245b055f121cbd8721, type: 3}
+  - moves:
+    - 22A
+    - 22B
+    - 22C
+    voice: {fileID: 8300000, guid: 2e8973d16392b74498be0026538a1000, type: 3}
+    projectile: {fileID: 8300000, guid: 41ed3e887bcc49042a788afd5279b5b8, type: 3}
+  - moves:
+    - 421A
+    - 421B
+    - 421C
+    voice: {fileID: 8300000, guid: fb9b45347ceec044ba9572dae16c5992, type: 3}
+    projectile: {fileID: 8300000, guid: 29cc0a210e811604a8d7d181550ba542, type: 3}
+  - moves:
+    - 623A
+    - 623B
+    - 623C
+    - j.623A
+    - j.623B
+    - j.623C
+    voice: {fileID: 8300000, guid: 69d6eccd34a94974dbd1d450df550cd1, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 63214A
+    - 63214B
+    - 63214C
+    voice: {fileID: 8300000, guid: 12982a38cf3c27c4ab5a2ef5087b3daf, type: 3}
+    projectile: {fileID: 0}
+  - moves:
+    - 41236C
+    - 41236C (whiff)
+    voice: {fileID: 8300000, guid: 0c91da3009a9342498567f7ec21c6cae, type: 3}
+    projectile: {fileID: 8300000, guid: 838e8f5c401c86d4a9e8a1ba63ff4266, type: 3}
+  lightHit: {fileID: 8300000, guid: f9d56062447615b48a80b1b286724a4e, type: 3}
+  mediumHit: {fileID: 8300000, guid: 6a768197a6f538a4183e8a1b169f936b, type: 3}
+  heavyHit: {fileID: 8300000, guid: a3a2c500bbcc3c249b83ab2cd3b32cdb, type: 3}
+  guardHit: {fileID: 8300000, guid: 3d90ece293cfce847a0e9ec3d9d6433b, type: 3}
+  throwHit: {fileID: 8300000, guid: 5c5723dfe38951948ab7a74c4496f78a, type: 3}
+  throwSuccessVoice: {fileID: 8300000, guid: b2ffe7ea1d6ff6a478ff6040f24a557f, type: 3}
+  throwWhiffVoice: {fileID: 8300000, guid: 99b3ad6d81d7d5149a5703cc46080f5b, type: 3}
+  voiceVolume: 1
+  effectsVolume: 0.8

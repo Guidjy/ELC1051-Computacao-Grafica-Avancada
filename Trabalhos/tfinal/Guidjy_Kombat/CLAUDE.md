@@ -85,6 +85,12 @@ Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` 
   - Projectile pushback follows the projectile's facing.
   - `SpawnData.offset` is in the owner's canvas pixels (x forward, y up) to the effect image's centre; `count`/`interval`/`step` make waves.
 
+### Audio
+- `Tools > Guidjy Kombat > Setup Audio` (`Scripts/Editor/AudioSetup.cs`): sets import settings (Aoko's clips decompress on load, battle themes stream as Vorbis), builds `Aoko/Data/AokoSounds.asset` from the clip file names in `Aoko/Assets/Audio/` (the move → clip table is `MoveVoices`) and sets it on `CharacterData.sounds`, and puts a `StageMusic` object with every clip in `Assets/Stages/Assets/Music/` into `TohnoMansion.unity`. Rerun it after adding clips.
+- `CharacterSounds` (`Scripts/Audio/`, namespace `Characters.Audio`): per-move voice line and projectile sound matched by `displayName`, plus the hit sounds (light/medium/heavy, guard, throw) and the throw connect/whiff voices.
+- `FighterAudio` is added by `FighterController.Awake`. It plays the voice on `FighterController.MoveStarted` (one voice at a time), projectile sounds on `CombatSystem.SpawnStarted`, and the attacker's hit sounds on `HitResolved` (`HitEvent.Move`; strength from the move's button, EX/Arc Drive heavy, counter hit +1). Beam sounds (`vanishWhenOwnerHit`) stop when the owner is hit.
+- `StageMusic` (`Assets/Stages/Scripts/`) picks a random battle theme when the fight scene starts (so each match and rematch), never the same one twice in a row, and loops it across rounds. Pausing sets `AudioListener.pause` (fighter sounds); the music ignores it and only gets quieter.
+
 ### Palettes
 - The character sprites are 8-bit indexed PNGs that share one palette (`palettes/01.pal`). `Tools/make_index_textures.py <sprites> <palettes> <out>` writes `Aoko/Assets/PaletteData/Indexed/*_idx.png` (R8, value = palette index) and `PaletteData/Palettes/*.png` (256×1 RGBA from the RIFF `.pal` files; alpha from the sprites' tRNS). `PaletteTexturePostprocessor` sets their import settings by path.
 - `Tools > Guidjy Kombat > Import Aoko Palettes` (`Scripts/Editor/PaletteImporter.cs`, also run by Import Aoko Data): attaches each index texture as the sprite's `_IndexTex` secondary texture, builds `Aoko/Data/AokoPalettes.asset` (`CharacterPalettes`, set on `CharacterData.palettes`) and the materials in `Assets/Characters/Shaders/`, and adds `FighterPalette` to the prefab.

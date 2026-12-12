@@ -24,6 +24,7 @@ namespace Menus
         private void Awake()
         {
             Time.timeScale = 1f;
+            AudioListener.pause = false;
             InputUpdateMode.SetMenu(true);
             MenuOverlay.Instance.CloseAll();
 

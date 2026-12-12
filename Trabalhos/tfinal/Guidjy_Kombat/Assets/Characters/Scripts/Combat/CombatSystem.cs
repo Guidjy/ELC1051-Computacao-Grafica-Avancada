@@ -18,10 +18,15 @@ namespace Characters.Combat
         public readonly bool CounterHit;
         public readonly bool Throw;
         public readonly int Damage;
+        /// <summary>The attacker's move, or the move that fired the projectile (null if unknown).</summary>
+        public readonly MoveData Move;
+        public readonly bool FromProjectile;
 
         public HitEvent(FighterController attacker, FighterController defender, Vector2 point, bool blocked,
-            bool counterHit, bool isThrow, int damage)
+            bool counterHit, bool isThrow, int damage, MoveData move = null, bool fromProjectile = false)
         {
+            Move = move;
+            FromProjectile = fromProjectile;
             Attacker = attacker;
             Defender = defender;
             Point = point;
@@ -74,6 +79,8 @@ namespace Characters.Combat
         public int SuperflashLength { get; private set; }
         public FighterController SuperflashOwner { get; private set; }
         public event Action<HitEvent> HitResolved;
+        /// <summary>A move created a projectile spawn (once per spawn, not per projectile of a wave). For sounds.</summary>
+        public event Action<FighterController, MoveData, SpawnData> SpawnStarted;
 
         private struct PendingHit
         {
@@ -235,6 +242,7 @@ namespace Characters.Combat
         public void Spawn(FighterController owner, SpawnData spawn, MoveData move)
         {
             if (spawn?.projectile == null) return;
+            SpawnStarted?.Invoke(owner, move, spawn);
             Vector2 origin = owner.transform.position;
             for (int i = 0; i < Mathf.Max(1, spawn.count); i++)
             {
@@ -488,7 +496,7 @@ namespace Characters.Combat
                 Contact(p, false, hit.hitstop);
                 if (defenderCornered && projectile == null) attacker.AddPush(-away * hit.pushback);
                 GainMeter(attacker, defender, gain, blocked: true);
-                HitResolved?.Invoke(new HitEvent(attacker, defender, p.point, true, false, false, 0));
+                HitResolved?.Invoke(new HitEvent(attacker, defender, p.point, true, false, false, 0, p.move, projectile != null));
                 return;
             }
 
@@ -502,7 +510,7 @@ namespace Characters.Combat
             if (defenderCornered && projectile == null && hit.launch == Vector2.zero) attacker.AddPush(-away * hit.pushback);
             GainMeter(attacker, defender, gain, blocked: false);
 
-            HitResolved?.Invoke(new HitEvent(attacker, defender, p.point, false, counter, isThrow, damage));
+            HitResolved?.Invoke(new HitEvent(attacker, defender, p.point, false, counter, isThrow, damage, p.move, projectile != null));
         }
 
         private static void Contact(PendingHit p, bool hit, int hitstopTicks)

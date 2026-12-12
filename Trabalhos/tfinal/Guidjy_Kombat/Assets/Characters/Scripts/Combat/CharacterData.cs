@@ -45,6 +45,8 @@ namespace Characters.Combat
         public MeterProfile meter;
         [Tooltip("Colour palettes, picked on the character select screen.")]
         public CharacterPalettes palettes;
+        [Tooltip("Voice lines and sound effects (Tools > Guidjy Kombat > Setup Audio builds Aoko's).")]
+        public Characters.Audio.CharacterSounds sounds;
         public int maxHealth = 11400;
         [Tooltip("Max horizontal distance between fighters for a throw to connect.")]
         public float throwRange = 1.3f;

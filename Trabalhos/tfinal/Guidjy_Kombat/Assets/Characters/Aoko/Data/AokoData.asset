@@ -16,6 +16,7 @@ MonoBehaviour:
   movement: {fileID: 11400000, guid: b1e382c59894441ba94774441f7b2218, type: 2}
   meter: {fileID: 11400000, guid: 4b320b84ee79d9b4c94097d5af21baa8, type: 2}
   palettes: {fileID: 11400000, guid: 29d36e0232ee56b4abc504cac99c80b7, type: 2}
+  sounds: {fileID: 11400000, guid: 0cdf67b3ba8a34448b8ad9a375d90740, type: 2}
   maxHealth: 11400
   throwRange: 1.3
   knockdownTicks: 30
