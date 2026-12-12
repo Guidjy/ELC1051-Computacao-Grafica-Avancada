@@ -167,8 +167,12 @@ namespace Characters.EditorTools
 
         private static void SetupStageMusic()
         {
-            List<AudioClip> themes = Clips(MusicFolder).Select(AssetDatabase.LoadAssetAtPath<AudioClip>)
-                .Where(c => c != null).ToList();
+            List<string> paths = Clips(MusicFolder).ToList();
+            List<AudioClip> themes = paths.Select(AssetDatabase.LoadAssetAtPath<AudioClip>).ToList();
+            // Even out loudness: the quietest theme plays at full volume, louder ones are turned down to match.
+            // (The themes already peak near 0 dBFS, so the quiet ones can't be boosted without clipping.)
+            List<float?> loudness = paths.Select(MeasureLoudnessDb).ToList();
+            float quietest = loudness.Where(l => l.HasValue).Select(l => l.Value).DefaultIfEmpty(0f).Min();
 
             Scene scene = SceneManager.GetSceneByPath(FightScenePath);
             bool openedHere = !scene.isLoaded;
@@ -185,10 +189,21 @@ namespace Characters.EditorTools
             }
 
             var so = new SerializedObject(music);
-            SerializedProperty list = so.FindProperty("battleThemes");
+            SerializedProperty list = so.FindProperty("themes");
             list.arraySize = themes.Count;
-            for (int i = 0; i < themes.Count; i++) list.GetArrayElementAtIndex(i).objectReferenceValue = themes[i];
+            var report = new List<string>();
+            for (int i = 0; i < themes.Count; i++)
+            {
+                float gain = loudness[i].HasValue ? Mathf.Pow(10f, (quietest - loudness[i].Value) / 20f) : 1f;
+                SerializedProperty element = list.GetArrayElementAtIndex(i);
+                element.FindPropertyRelative("clip").objectReferenceValue = themes[i];
+                element.FindPropertyRelative("volume").floatValue = Mathf.Clamp01(gain);
+                report.Add($"{Path.GetFileNameWithoutExtension(paths[i])} " +
+                           (loudness[i].HasValue ? $"{loudness[i].Value:F1} dBFS -> volume {gain:F2}" : "(not measured)"));
+            }
+            so.FindProperty("volume").floatValue = 1f;
             so.ApplyModifiedPropertiesWithoutUndo();
+            Debug.Log("Setup Audio: theme loudness: " + string.Join(", ", report));
             EditorSceneManager.MarkSceneDirty(scene);
 
             // Save unless the scene already had unsaved edits of the user's (then leave saving to them).
@@ -197,6 +212,70 @@ namespace Characters.EditorTools
             if (openedHere) EditorSceneManager.CloseScene(scene, true);
 
             Debug.Log($"Setup Audio: StageMusic with {themes.Count} battle themes.");
+        }
+
+        /// <summary>
+        /// Loudness of a 16-bit PCM WAV in dBFS: the mean RMS of its loudest 30% of 0.4 s windows, so quiet intros
+        /// and breaks don't count. Null for files it can't read (other formats).
+        /// </summary>
+        private static float? MeasureLoudnessDb(string assetPath)
+        {
+            try
+            {
+                using var reader = new BinaryReader(File.OpenRead(assetPath));
+                if (new string(reader.ReadChars(4)) != "RIFF") return null;
+                reader.ReadInt32();
+                if (new string(reader.ReadChars(4)) != "WAVE") return null;
+
+                int channels = 0, rate = 0, bits = 0, format = 0;
+                while (reader.BaseStream.Position + 8 <= reader.BaseStream.Length)
+                {
+                    string id = new string(reader.ReadChars(4));
+                    int size = reader.ReadInt32();
+                    long next = reader.BaseStream.Position + size + (size & 1);
+                    if (id == "fmt ")
+                    {
+                        format = reader.ReadInt16();
+                        channels = reader.ReadInt16();
+                        rate = reader.ReadInt32();
+                        reader.ReadInt32();
+                        reader.ReadInt16();
+                        bits = reader.ReadInt16();
+                    }
+                    else if (id == "data")
+                    {
+                        if (format != 1 || bits != 16 || channels <= 0 || rate <= 0) return null;
+                        byte[] data = reader.ReadBytes(size);
+                        int samples = data.Length / 2;
+                        int window = (int)(rate * 0.4f) * channels;
+                        const int stride = 8;   // every 8th sample is plenty for an average
+                        var rms = new List<double>();
+                        for (int start = 0; start + window <= samples; start += window)
+                        {
+                            double sum = 0;
+                            int n = 0;
+                            for (int s = start; s < start + window; s += stride)
+                            {
+                                double v = (short)(data[2 * s] | (data[2 * s + 1] << 8)) / 32768.0;
+                                sum += v * v;
+                                n++;
+                            }
+                            rms.Add(System.Math.Sqrt(sum / n));
+                        }
+                        if (rms.Count == 0) return null;
+                        rms.Sort();
+                        List<double> loudest = rms.Skip((int)(rms.Count * 0.7)).ToList();
+                        double mean = loudest.Average();
+                        return mean > 0 ? (float)(20 * System.Math.Log10(mean)) : null;
+                    }
+                    reader.BaseStream.Position = next;
+                }
+            }
+            catch (IOException e)
+            {
+                Debug.LogWarning($"Setup Audio: couldn't measure {assetPath}: {e.Message}");
+            }
+            return null;
         }
     }
 }

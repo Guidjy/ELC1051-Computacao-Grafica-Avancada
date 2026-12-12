@@ -304,14 +304,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b63acfeab9f93804dacdbd4e94c9e586, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageMusic
-  battleThemes:
-  - {fileID: 8300000, guid: 33fd1d259b5d0d64a9dc0a468cbd9062, type: 3}
-  - {fileID: 8300000, guid: 6408b9e432d96614abaf2b86a3643d29, type: 3}
-  - {fileID: 8300000, guid: 8a48ef58b17b74145b48fb37fc2a1283, type: 3}
-  - {fileID: 8300000, guid: 62703cd5d88dcb94197a1d700a9a8037, type: 3}
-  - {fileID: 8300000, guid: ce0fc6a092d1b5444ba473acc4962d1c, type: 3}
-  - {fileID: 8300000, guid: f6f77b85286cc244aa956d66b7cc47b1, type: 3}
-  volume: 0.55
+  themes:
+  - clip: {fileID: 8300000, guid: 33fd1d259b5d0d64a9dc0a468cbd9062, type: 3}
+    volume: 0.38575047
+  - clip: {fileID: 8300000, guid: 6408b9e432d96614abaf2b86a3643d29, type: 3}
+    volume: 0.7712954
+  - clip: {fileID: 8300000, guid: 8a48ef58b17b74145b48fb37fc2a1283, type: 3}
+    volume: 1
+  - clip: {fileID: 8300000, guid: 62703cd5d88dcb94197a1d700a9a8037, type: 3}
+    volume: 0.8935992
+  - clip: {fileID: 8300000, guid: ce0fc6a092d1b5444ba473acc4962d1c, type: 3}
+    volume: 0.9010704
+  - clip: {fileID: 8300000, guid: f6f77b85286cc244aa956d66b7cc47b1, type: 3}
+    volume: 0.43503097
+  volume: 1
   pausedVolume: 0.4
 --- !u!4 &409494021
 Transform:
