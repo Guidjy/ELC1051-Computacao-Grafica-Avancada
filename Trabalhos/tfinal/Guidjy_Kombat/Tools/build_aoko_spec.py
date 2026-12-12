@@ -85,6 +85,10 @@ REFERENCE = {STAND: "aok0000", CROUCH: "aok0400", AIR: "aok1706"}
 #   wiki: (anchor, version index)
 #   startup / active / recovery: sprite lists
 #   velocity: {phase: vx} forward speed (units/s) while in that phase
+# 3C: the wiki's box starts 40 px ahead of her pivot, past a point-blank opponent's hurtbox (the pushbox
+# keeps them ~28 px apart), so the arm box reaches back to her chest. The fist box is the wiki's.
+LAUNCHER_BOX = [{"x": 138, "y": 145, "w": 57, "h": 47}, {"x": 185, "y": 109, "w": 10, "h": 36}]
+
 NORMALS = {
     "5A": dict(wiki=("5A", 0), button=LIGHT, stance=STAND,
                startup=frames(48, 0), active=frames(48, 1, 2), recovery=frames(48, 3, 4)),
@@ -101,7 +105,7 @@ NORMALS = {
                velocity={"startup": 3.0}, knockdown=True, launch=(1.5, 5.5)),
     "3C": dict(wiki=("3C", 0), button=HEAVY, stance=CROUCH, commandDir=3,
                startup=frames(40, (0, 3)), active=frames(40, 4, 5), recovery=frames(40, (6, 10)),
-               velocity={"startup": 2.0}, launch=(1.5, 12.5)),
+               velocity={"startup": 2.0}, launch=(0.8, 10.5), hitbox=LAUNCHER_BOX),
     "4C": dict(wiki=("4C", 0), button=HEAVY, stance=STAND, commandDir=4,
                startup=frames(43, (0, 3)), active=frames(43, 4), recovery=frames(43, (5, 9)),
                charged="4[C]", chargeHold=10),
@@ -358,6 +362,8 @@ def build_move(name, spec, wiki_moves):
                 f["hitboxes"] = wiki_box["hitboxes"] or f["hitboxes"]
                 if s == wiki_box["sprite"]:
                     f["hurtboxes"] = wiki_box["hurtboxes"] or f["hurtboxes"]
+            if hit_index >= 0 and not is_throw and spec.get("hitbox"):
+                f["hitboxes"] = spec["hitbox"]
             out_frames.append(f)
 
     c = cancels(v["cancel"]) if not is_throw else dict(

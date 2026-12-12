@@ -117,7 +117,7 @@ Per-tick flow (inside `FighterController.FixedUpdate`): `FighterInput.Sample()` 
   - Damage, proration and Circuit strings are split per hit. Proration only applies to the hits it lists.
   - `place()` computes spawn offsets from where the effect's visible content should land.
   - The Arc Drive's wiki row is hardcoded (`ARC_DRIVE_WIKI`), since `wiki_moves.py` skips the Arc Drive sections.
-  - Specials whose generated hitbox is wrong get a `hitbox=` override (the Moonsault and sweep boxes).
+  - Specials and normals whose generated or wiki hitbox is wrong get a `hitbox=` override (the Moonsault and sweep boxes; 3C's `LAUNCHER_BOX`, which reaches back so it hits at point blank).
 - `Tools/sprite_sheets.py <sprite folder> <out dir> [group ...]`: contact sheets of sprite groups, used to map frames to moves.
 - `Tools > Guidjy Kombat > Import Aoko Data` (`Scripts/Editor/AokoDataImporter.cs`): reimports the sprite folder as single centre-pivot sprites (except `aok0000`), writes `Aoko/Data/Animations/*.asset`, `Moves/*.asset`, `Specials/*.asset`, `Projectiles/*.asset`, `AokoData.asset` and `Aoko/AokoMeter.asset`, and wires the prefab (adding `FighterMeter`). Assets with `handEdited` set are skipped. Run `AssetDatabase.Refresh()` first when calling it from script eval, or it reads a stale `aoko_spec.json`.
 - `Tools > Guidjy Kombat > Box Editor` (`Scripts/Editor/FrameSequenceEditorWindow.cs`): edit boxes, ticks and frame flags; edits set `handEdited`.

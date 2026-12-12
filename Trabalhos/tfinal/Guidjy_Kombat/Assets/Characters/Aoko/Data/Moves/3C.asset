@@ -105,9 +105,9 @@ MonoBehaviour:
       w: 54
       h: 63
     hitboxes:
-    - x: 168
+    - x: 138
       y: 145
-      w: 27
+      w: 57
       h: 47
     - x: 185
       y: 109
@@ -141,9 +141,9 @@ MonoBehaviour:
       w: 5
       h: 20
     hitboxes:
-    - x: 168
+    - x: 138
       y: 145
-      w: 27
+      w: 57
       h: 47
     - x: 185
       y: 109
@@ -283,7 +283,7 @@ MonoBehaviour:
     hitstun: 22
     blockstun: 18
     pushback: 6.5
-    launch: {x: 1.5, y: 12.5}
+    launch: {x: 0.8, y: 10.5}
     knockdown: 0
     proration: 0.65
     meterGain: 8.1

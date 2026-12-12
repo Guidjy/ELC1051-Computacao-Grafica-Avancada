@@ -43,10 +43,6 @@ namespace Menus
             Image rule = MenuUI.Image("Rule", rt, MenuStyle.Yellow);
             MenuUI.Place(rule.rectTransform, new Vector2(0, 1), new Vector2(460, 5), new Vector2(114, -292));
 
-            TextMeshProUGUI subtitle = MenuUI.Text("Subtitle", rt, "A  2.5D  FIGHTING  GAME", 28, MenuStyle.LightBlue);
-            subtitle.characterSpacing = 8;
-            MenuUI.Place(subtitle.rectTransform, new Vector2(0, 1), new Vector2(800, 40), new Vector2(114, -312));
-
             RectTransform list = MenuUI.Rect("Options", rt);
             MenuUI.Place(list, new Vector2(0, 1), new Vector2(520, 4 * 84), new Vector2(90, -470));
             var layout = list.gameObject.AddComponent<VerticalLayoutGroup>();
