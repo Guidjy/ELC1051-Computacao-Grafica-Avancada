@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dd424d3751df474e823cee5b98d186c, type: 3}
+  m_Name: AokoData
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.CharacterData
+  displayName: Aoko
+  movement: {fileID: 11400000, guid: b1e382c59894441ba94774441f7b2218, type: 2}
+  meter: {fileID: 11400000, guid: 4b320b84ee79d9b4c94097d5af21baa8, type: 2}
+  palettes: {fileID: 11400000, guid: 29d36e0232ee56b4abc504cac99c80b7, type: 2}
+  sounds: {fileID: 11400000, guid: 0cdf67b3ba8a34448b8ad9a375d90740, type: 2}
+  maxHealth: 11400
+  throwRange: 1.3
+  knockdownTicks: 30
+  animations:
+    idle: {fileID: 11400000, guid: fb18a3137411ed14394f308cbb5b107d, type: 2}
+    walkForward: {fileID: 11400000, guid: 53d6624446ef96244a96553e23af31ec, type: 2}
+    walkBack: {fileID: 11400000, guid: df49b8018febc9948abac97902dad29f, type: 2}
+    crouchDown: {fileID: 11400000, guid: 718a599d032f65249acc623930ef1f0d, type: 2}
+    crouch: {fileID: 11400000, guid: e6b3176a2301a254ea741595d5c0d745, type: 2}
+    standUp: {fileID: 11400000, guid: 06270f9fa3b829d4fb3883bfea53145b, type: 2}
+    preJump: {fileID: 11400000, guid: 42b2b090089cd8b42a451f87b6564a90, type: 2}
+    jumpRise: {fileID: 11400000, guid: dcfd19e95f2485140a8c6a9b9a552d1f, type: 2}
+    jumpFall: {fileID: 11400000, guid: e3c035e6bf2a57b4ea8b2bc56c2697b3, type: 2}
+    airJump: {fileID: 11400000, guid: 9034e2accb88e694d83392152d376065, type: 2}
+    landing: {fileID: 11400000, guid: 720ba7810cde4444b817ab5e26c74b02, type: 2}
+    run: {fileID: 11400000, guid: 1eaea93fbd88cc540ac49e14aabd881b, type: 2}
+    runBrake: {fileID: 11400000, guid: eec9852905d6e224bb11139dd98e5adb, type: 2}
+    backdash: {fileID: 11400000, guid: 934ec0139682fb94ab41fc9ac0af686f, type: 2}
+    airDashForward: {fileID: 11400000, guid: 523afda75bfd9234a8d76f70ecf3cf23, type: 2}
+    airDashBack: {fileID: 11400000, guid: 524a5c7c3d4e574459e500781678d123, type: 2}
+    guardStand: {fileID: 11400000, guid: 5cbc33df31317fd4e89e153dacff2e39, type: 2}
+    guardCrouch: {fileID: 11400000, guid: 317f30750a60c7c488e14882e6ffad65, type: 2}
+    guardAir: {fileID: 11400000, guid: b2f1f750cee6c9a42a14eefca2414d9a, type: 2}
+    hitHigh: {fileID: 11400000, guid: 7bb37bca28e32974f83eb419f0850333, type: 2}
+    hitLow: {fileID: 11400000, guid: bfaa2ad72dc4bae4d86e810daf8ac6ad, type: 2}
+    hitCrouch: {fileID: 11400000, guid: ba14f7f8ed1841f43a44ba5239877cf7, type: 2}
+    airHit: {fileID: 11400000, guid: 96d2cfe80ab5c1e4386667aa218d3ddb, type: 2}
+    knockdown: {fileID: 11400000, guid: 5f0858de864bd1940aecc66828ecc2b5, type: 2}
+    wakeup: {fileID: 11400000, guid: dea537b589ee5e445b38f3baf14c643c, type: 2}
+  moves:
+  - {fileID: 11400000, guid: 5d873c4468070b945b71f896daa2de63, type: 2}
+  - {fileID: 11400000, guid: 76276edead9800f4f994d9622009a226, type: 2}
+  - {fileID: 11400000, guid: 275f1f6efd5fa1545a69906fa9f706d8, type: 2}
+  - {fileID: 11400000, guid: 0bee387067b52b5459ae0e9259c91f40, type: 2}
+  - {fileID: 11400000, guid: be92a3ecc4e85534593041ccc9b85dc2, type: 2}
+  - {fileID: 11400000, guid: a779ea145b844bb4a8dd78d3fd276ae1, type: 2}
+  - {fileID: 11400000, guid: 50e278512bf66b143a81d46be7116d7f, type: 2}
+  - {fileID: 11400000, guid: 0d171709ed697764bb4101a213f21e5d, type: 2}
+  - {fileID: 11400000, guid: 6876e22e469b128438dd13ecef5487f9, type: 2}
+  - {fileID: 11400000, guid: 94f3c93820d487e42a57bddb44eeb904, type: 2}
+  - {fileID: 11400000, guid: 9f387711fd94a9e4aa3ad92e9c9c27fb, type: 2}
+  - {fileID: 11400000, guid: 8b3408a9ab70dfd43a77fb67593e3bf6, type: 2}
+  - {fileID: 11400000, guid: a16128755a78aa844bd4ef253d4b7270, type: 2}
+  - {fileID: 11400000, guid: 8a9a398d8d23bcd46a6514889705db2e, type: 2}
+  - {fileID: 11400000, guid: ac950832eb4cc0249a641ddfecc4a71b, type: 2}
+  - {fileID: 11400000, guid: a31c58f27b490fa4097974421e62d41c, type: 2}
+  - {fileID: 11400000, guid: 1939bb3946e11ca49b4ab147af9310dd, type: 2}
+  - {fileID: 11400000, guid: 5f2777b53b3026b4485fc630fc21f653, type: 2}
+  - {fileID: 11400000, guid: fba6b1fa372521246a2779d4ca4fe1d0, type: 2}
+  - {fileID: 11400000, guid: 2e8ab549ef1a2eb4aaa56ace5389c6ff, type: 2}
+  - {fileID: 11400000, guid: 43feebbcc5dcd7e439fbb115ea0b0a04, type: 2}
+  - {fileID: 11400000, guid: b5b504f9207744848a395308b42b87a2, type: 2}
+  - {fileID: 11400000, guid: a504865ddaf54374f9d2d62f2fcc8726, type: 2}
+  - {fileID: 11400000, guid: 1412a3f461b71d34a957658d8eedf5c7, type: 2}
+  - {fileID: 11400000, guid: d47360958bc99b946b2c9f5811c02093, type: 2}
+  - {fileID: 11400000, guid: 079726ff1bf9afd4485f3937e2bab530, type: 2}
+  - {fileID: 11400000, guid: 17eb8fac80abf534da356a472874f536, type: 2}
+  - {fileID: 11400000, guid: 638dc8e1cf7a3544ea38b5d073705d4a, type: 2}
+  - {fileID: 11400000, guid: da33f6a8f87b025478fe5ee4ee871d4d, type: 2}
+  - {fileID: 11400000, guid: 37e5c7011c6bfe64f800a3829b2a7403, type: 2}
+  - {fileID: 11400000, guid: e0dda6e1d8374aa4aaa55fc717797060, type: 2}
+  - {fileID: 11400000, guid: 2e9c022bb6f275b49ab0430575bfa043, type: 2}
+  - {fileID: 11400000, guid: a0350971743916f4a98f0443b6a82ac8, type: 2}
+  - {fileID: 11400000, guid: 41dcdc82c4780aa4580145cc480d2744, type: 2}
+  - {fileID: 11400000, guid: 91f4523f7413dde40a8709594651104a, type: 2}
+  - {fileID: 11400000, guid: 8bf86dc10a375404b8f432faf13180da, type: 2}
+  - {fileID: 11400000, guid: 3128cc0e1d59fa34cb69e0222ca389c8, type: 2}
+  - {fileID: 11400000, guid: 1e46cb3c501c6c74c8fd4844c6b8c1c7, type: 2}
+  - {fileID: 11400000, guid: 93bce6386295bd84d8d7f5dfe2086bae, type: 2}
+  - {fileID: 11400000, guid: 158fdc28d50ec1a49bc1532eacffb6d7, type: 2}
+  - {fileID: 11400000, guid: a8a5eeba56333ed4cbd83443ee90c9ee, type: 2}

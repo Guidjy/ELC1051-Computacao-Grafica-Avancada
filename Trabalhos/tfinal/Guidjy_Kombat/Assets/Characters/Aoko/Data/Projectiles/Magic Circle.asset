@@ -1,0 +1,442 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31c21061912faa344ae92b191707e330, type: 3}
+  m_Name: Magic Circle
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.ProjectileData
+  frames:
+  - sprite: {fileID: 21300000, guid: 03bc7928b9dafeb4aa7f6dacbd171cda, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: ea7feadee3cb17f4e91a036a2dde89a7, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: e77e1b9c80459494f8090c0bae5b702a, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: be7562b3f1d8d1a429251de1e6be07dd, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9f2fcf045ddf72e4c90d6ba56fb97265, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 88
+      y: 129
+      w: 133
+      h: 86
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 64c7cdd703dc22c44924b3a2f20ba37f, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 89
+      y: 133
+      w: 137
+      h: 91
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 035ace16571e4184990138a63d5b1671, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes:
+    - x: 89
+      y: 142
+      w: 139
+      h: 83
+    hitIndex: 0
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f9ddf69216dc6954784dbf47e0aeabeb, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 1d47ea6bfab5eff458caa467232c1df2, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 43feeb4f677fd134fb527c9bc9e9890a, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 06b0ebed9860b594a8d4cee9a0c539ba, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 6c03e85153ccd6c4996049a400e81fc6, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: abf6023afde9d5f4ca43d35c63ee1de1, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: f89426b5ed61d4c41a763145d138794c, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 55a62980b4ca2a646a6435747c9cf55a, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: aafdd3b383a154d4d875589dad6d1f4f, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 7c55f99d7857bd74d82ab8cac508adb8, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d7b0b468ed95af4438e5c6f8e8761434, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 73b64b36edc537041b407b78cb23e8ef, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9263ddf60f0b2054db42ccce1a36dd90, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 433488e446bcf0e47be5e85281e1a5db, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 0809734cc875b3541b129a11d531064f, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 2ef4d8ab9c828df42b412502170bc214, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: a8e6aa49c5e83c74f93a649d20c047a2, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 24e2922f821f22f42a6049a103afacfd, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 22b1aad436b00bd438f30197cd3ab09c, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 32cd67e939c9bc647910ee03b5c863d5, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: de13cf89d3a917648b997e599633e495, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d203c6384c187eb43923ca8899e74054, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: b76eb3a02b257a245a33acfd3f951df4, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 19a213295ddf14c46885da757db57452, type: 3}
+    ticks: 2
+    hurtboxes: []
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: Magic Circle
+  hits:
+  - damage: 100
+    guard: 0
+    airGuardable: 1
+    hitstop: 4
+    hitstun: 24
+    blockstun: 20
+    pushback: 4
+    launch: {x: 0, y: 0}
+    knockdown: 0
+    proration: 1
+    meterGain: -1
+  maxHits: 1
+  hitInterval: 6
+  destroyWhenSpent: 1
+  strength: 2
+  velocity: {x: 0, y: 0}
+  lifetimeTicks: 0
+  followOwner: 0
+  vanishWhenOwnerHit: 0
+  maxPerOwner: 0
+  detonateInto: {fileID: 0}
+  detectRadius: 0
+  detonateDelay: 8
+  detectAfterTicks: 0
+  detonateOnExpire: 0
+  heldDormant: 0
+  maxHoldTicks: 0
+  minDetonateAge: 0
+  pushWhileHeld: 0
+  pushVelocity: {x: 0, y: 0}
+  child: {fileID: 11400000, guid: 2d34a3e5dbda9ec4bb950bf01a840d02, type: 2}
+  childDelay: 10
+  childInterval: 7
+  childCount: 5
+  childOffset: {x: 10, y: 0}
+  canvasFromSprite: 1
+  scale: 1.5
+  sortingOffset: 1

@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 308e5f9aa67e2a04eacfddbe5386afc2, type: 3}
+  m_Name: AokoPalettes
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.CharacterPalettes
+  spriteMaterial: {fileID: 2100000, guid: b8f4413a0c547ed43b5164615eb4bde0, type: 2}
+  uiMaterial: {fileID: 2100000, guid: 7a3b9a13c1a694e43aecfebcfc2d5030, type: 2}
+  palettes:
+  - name: 01
+    texture: {fileID: 2800000, guid: d0c9565242b748a46bb8b5c0696ef351, type: 3}
+  - name: 02
+    texture: {fileID: 2800000, guid: 500cb7009dd4c0c4796229af7294e64a, type: 3}
+  - name: 03
+    texture: {fileID: 2800000, guid: c2d5d825ceb39d1419975177d86a4cf1, type: 3}
+  - name: 04
+    texture: {fileID: 2800000, guid: 15743c809c5573f49a939733c572490d, type: 3}
+  - name: 05
+    texture: {fileID: 2800000, guid: bd7f4c9e6d88ba8448cf928a785af65a, type: 3}
+  - name: 06
+    texture: {fileID: 2800000, guid: 457f523f5e7d37446ab48496e31fb482, type: 3}
+  - name: 06ac
+    texture: {fileID: 2800000, guid: 8f3a05693ad05344c93def90567ca95c, type: 3}
+  - name: 07
+    texture: {fileID: 2800000, guid: 6766b45df731ed540ae54ee7f99c001a, type: 3}
+  - name: 08
+    texture: {fileID: 2800000, guid: 8dcfa656e5a532141baa30c6382aeea3, type: 3}
+  - name: 09
+    texture: {fileID: 2800000, guid: 9acd4a68292a5854996c75d859850a66, type: 3}
+  - name: 10
+    texture: {fileID: 2800000, guid: 91d8ad846cfb2fe4ba165cae47947cd2, type: 3}
+  - name: 11
+    texture: {fileID: 2800000, guid: e895d34457f6bbd44b2c300312e2caf3, type: 3}
+  - name: 12
+    texture: {fileID: 2800000, guid: 887527e8fc90fa245b60b20a66c3d533, type: 3}
+  - name: 13
+    texture: {fileID: 2800000, guid: 7ea34d54554c49d439232e962355dc6e, type: 3}
+  - name: 14
+    texture: {fileID: 2800000, guid: ceacc939ae3d93945949b800d828d50c, type: 3}
+  - name: 15
+    texture: {fileID: 2800000, guid: 333d2828f91b42449a78a59ab74d843f, type: 3}
+  - name: 15ac
+    texture: {fileID: 2800000, guid: acd1037a7991bf346a860cd89f980521, type: 3}
+  - name: 16
+    texture: {fileID: 2800000, guid: 0bad7ac27438ba64185f099227359e9b, type: 3}
+  - name: 17
+    texture: {fileID: 2800000, guid: ece6aee05babf0c4e8dd0d22aafa7fdd, type: 3}
+  - name: 18
+    texture: {fileID: 2800000, guid: b58c69621e7b8744f9cd49793c5fab5e, type: 3}
+  - name: 19
+    texture: {fileID: 2800000, guid: 0d0cc278c69a89a498738e1f63e5720e, type: 3}
+  - name: 20
+    texture: {fileID: 2800000, guid: f5b1f3e0279438640ad6adb95a98d217, type: 3}
+  - name: 21
+    texture: {fileID: 2800000, guid: 862a9c514e92fcc48b02d7b666808f86, type: 3}
+  - name: 22
+    texture: {fileID: 2800000, guid: 6022d7d159ad3d740be02c67f0644967, type: 3}
+  - name: 23
+    texture: {fileID: 2800000, guid: 000acacdc3b589f4fbcd5bd2f5d04e6e, type: 3}
+  - name: 24
+    texture: {fileID: 2800000, guid: 16ad76ccaa8991949bd7392f15aac508, type: 3}
+  - name: 25
+    texture: {fileID: 2800000, guid: 8224b09490628034ca587533317866a4, type: 3}
+  - name: 26
+    texture: {fileID: 2800000, guid: cedb3f227d71a744f92f3dd625783c25, type: 3}
+  - name: 27
+    texture: {fileID: 2800000, guid: 1b0183bc4a34b904785906f07cd676e9, type: 3}
+  - name: 28
+    texture: {fileID: 2800000, guid: 6a96c0242d8158b41a9bcd68f091a799, type: 3}
+  - name: 29
+    texture: {fileID: 2800000, guid: 9ed739dc360a22b4a91e7cdc43e286af, type: 3}
+  - name: 30
+    texture: {fileID: 2800000, guid: d1a6f83e19ee08a49b63ebb88247d772, type: 3}
+  - name: 31
+    texture: {fileID: 2800000, guid: cce2944c33e650445a2ac51c5cc53bfa, type: 3}
+  - name: 32
+    texture: {fileID: 2800000, guid: f731874131051484c84a6ef5c2851983, type: 3}
+  - name: 33
+    texture: {fileID: 2800000, guid: 37899022a45a9e74dacb96d869f8a7a0, type: 3}
+  - name: 34
+    texture: {fileID: 2800000, guid: a20fe7bbc7954f44da5e30fccbfca9f1, type: 3}
+  - name: 35
+    texture: {fileID: 2800000, guid: 517446d234d5c5f44a21b7089090dbe5, type: 3}
+  - name: 36
+    texture: {fileID: 2800000, guid: b7a2c72d72b63724ea4fb93e61bcc90a, type: 3}

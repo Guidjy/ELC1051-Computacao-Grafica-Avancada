@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d0679e7107a684bbe1276013ab155b, type: 3}
+  m_Name: 421B
+  m_EditorClassIdentifier: Assembly-CSharp::Characters.Combat.MoveData
+  frames:
+  - sprite: {fileID: 21300000, guid: b1d482d2906245b4faf219414ab1008c, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 115
+      y: 143
+      w: 32
+      h: 34
+    - x: 102
+      y: 179
+      w: 59
+      h: 44
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: e8d8dd0ce694d874b9676bec60986b6a, type: 3}
+    ticks: 4
+    hurtboxes:
+    - x: 115
+      y: 143
+      w: 32
+      h: 34
+    - x: 102
+      y: 179
+      w: 59
+      h: 44
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 3b29441c08ceacf429c8f54214b33f92, type: 3}
+    ticks: 3
+    hurtboxes:
+    - x: 115
+      y: 143
+      w: 32
+      h: 34
+    - x: 102
+      y: 179
+      w: 59
+      h: 44
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: d342d0a91164fa042b3993f217077a6e, type: 3}
+    ticks: 2
+    hurtboxes:
+    - x: 111
+      y: 126
+      w: 62
+      h: 41
+    - x: 107
+      y: 169
+      w: 51
+      h: 51
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: 0
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 904f12463914b8c4d8ac7a8b04a3867a, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 112
+      y: 125
+      w: 61
+      h: 41
+    - x: 107
+      y: 168
+      w: 51
+      h: 52
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 9d5a59e7a09fbe84db02bc7c49c3a775, type: 3}
+    ticks: 1
+    hurtboxes:
+    - x: 112
+      y: 125
+      w: 61
+      h: 41
+    - x: 107
+      y: 168
+      w: 51
+      h: 52
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 2debd2ef0f121df4db0ce0390ddbde7b, type: 3}
+    ticks: 13
+    hurtboxes:
+    - x: 113
+      y: 120
+      w: 58
+      h: 43
+    - x: 107
+      y: 165
+      w: 51
+      h: 55
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 70f97f75ffed8cd489a01ec618afda48, type: 3}
+    ticks: 12
+    hurtboxes:
+    - x: 113
+      y: 120
+      w: 58
+      h: 43
+    - x: 107
+      y: 165
+      w: 51
+      h: 55
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  - sprite: {fileID: 21300000, guid: 5a4fae037ccbd6a49882e2888c8c2b30, type: 3}
+    ticks: 12
+    hurtboxes:
+    - x: 113
+      y: 120
+      w: 58
+      h: 43
+    - x: 107
+      y: 165
+      w: 51
+      h: 55
+    hitboxes: []
+    hitIndex: -1
+    setVelocityX: 0
+    velocityX: 0
+    setVelocityY: 0
+    velocityY: 0
+    spawn: -1
+    strikeInvuln: 0
+    throwInvuln: 0
+  loop: 0
+  loopFrom: 0
+  handEdited: 0
+  displayName: 421B
+  button: 2
+  stance: 0
+  commandDir: 0
+  isThrow: 0
+  kind: 1
+  motion: 6
+  meterCost: 0
+  fallback: {fileID: 0}
+  superflashAtTick: -1
+  superflashTicks: 0
+  spawns:
+  - projectile: {fileID: 11400000, guid: c591e7e5bea3e35418d569c69cbb2910, type: 2}
+    offset: {x: 163.2, y: 28.8}
+    count: 1
+    interval: 0
+    step: {x: 0, y: 0}
+  continueOnLanding: 0
+  branchIfNoHit: {fileID: 0}
+  branchAtTick: -1
+  hits: []
+  chainLevel: 4
+  normalCancel: 0
+  selfChain: 0
+  whiffCancel: 0
+  jumpCancelOnHit: 0
+  specialCancel: 0
+  exCancel: 0
+  alsoCancelInto: []
+  neverCancelInto: []
+  recoveryUntilLanding: 0
+  landingRecovery: -1
+  chargedVersion: {fileID: 0}
+  chargeHoldTicks: 0
+  wikiFirstActive: 12
+  wikiActive: X
+  wikiRecovery: 41
+  wikiAdvantage: '-'
+  wikiCancel: '-'
+  wikiGuard: LHA
+  notes: damage -; proration -; circuit -; invuln -
