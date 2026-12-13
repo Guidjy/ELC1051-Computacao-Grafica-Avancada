@@ -31,3 +31,6 @@ __obj/
 *.rar
 *.7z
 *.ppm
+
+# Unity build output (too large for GitHub)
+/Trabalhos/tfinal/Build/
